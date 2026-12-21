@@ -1,0 +1,2141 @@
+{
+"meta": {
+"name": "Magyar",
+"code": "hu",
+"review": true
+},
+"views": {
+"domov": "Áttekintés",
+"domacnost": "Háztartás",
+"audit": "Felmérés",
+"zasoby": "Készletek",
+"vybava": "Felszerelés",
+"batoh": "Hátizsák",
+"rozhodovac": "Maradni / menni",
+"plan": "Terv",
+"karty": "Kártyák és számok",
+"dusa": "Lelki jóllét",
+"tlac": "Nyomtatás",
+"archiv": "Hírek",
+"nomad": "Offline könyvtár",
+"data": "Adatok és mentés"
+},
+"ui": {
+"skip": "Ugrás a tartalomhoz",
+"home_aria": "Buď v chille, kezdőlap",
+"nav_aria": "Fő navigáció",
+"lang": "Nyelv",
+"less": "Kevesebb",
+"more": "Több",
+"yes": "Igen",
+"cancel": "Mégse",
+"copy": "Másolás",
+"copied": "Másolva",
+"copy_na": "A másolás nem elérhető",
+"file_ready": "A fájl elkészült",
+"dl_cancel": "A letöltés megszakadt",
+"dl_na": "A letöltés itt nem működik. Használd a Megjelenítés gombot, és mentsd PDF-ként a nyomtatással (Ctrl+P), vagy a Másolás gombot.",
+"one_person": "Legalább egy személynek maradnia kell",
+"pick_card": "Válassz legalább egy kártyát",
+"answer_first": "Előbb válaszolj legalább egy kérdésre",
+"review_note": "A fordítást még anyanyelvi lektor ellenőrzi.",
+"feed_lang": "A hírek összefoglalói szlovák nyelvűek.",
+"footer_t": "Független, ingyenes projekt. Nem az állam hivatalos oldala. A hatóságok utasításai az elsők.",
+"footer_mv": "Az MV SR brosúrája",
+"footer_shmu": "SHMÚ figyelmeztetések",
+"persons": "Személyek: {n}",
+"animals": "Állatok: {n}",
+"days_goal": "cél: {d} nap",
+"days": "{d} nap",
+"save_fail": "Az adatokat nem sikerült menteni ebben a böngészőben. Tölts le egy mentést.",
+"menu": "Minden rész",
+"close": "Bezárás",
+"sos_l": "Segélyhívó számok",
+"next": "Következő lépés",
+"row": "Kártyák, lapozz oldalra",
+"fs": "Nagyobb betű",
+"print_hint": "A nyomtatási ablakban válaszd a Mentés PDF-ként lehetőséget.",
+"read": "Olvashatóság",
+"sp": "Nagyobb térköz",
+"calm": "Nyugodt háttér"
+},
+"home": {
+"pill": "Teljesen ingyenes · regisztráció nélkül · az adatok nálad maradnak",
+"h1": "Ha baj van, maradj nyugodt.",
+"lead": "Válsághelyzetre felkészülés az egész háztartásnak egy helyen: felmérés, készletkalkulátor, felszerelés, menekülőcsomag, döntéssegítő, személyes terv, nyomtatható kártyák és brosúrák. Nyugodtan, lépésről lépésre.",
+"cta1": "Kezdés: a háztartás beállítása",
+"cta2": "Gyors felmérés (4 perc)",
+"note": "Az MV SR (szlovák belügyminisztérium) és a polgári védelem ajánlásaira épül. A hatóságok és a mentőszolgálatok utasításai mindig az elsők.",
+"art": "Bauhaus kompozíció: piros paprika, a nyugalom sárga köre és kék négyzet, alattuk SOS morzejelekkel",
+"state": "Felkészültséged állapota",
+"news": "Friss hírek az intézményektől",
+"news_all": "Minden hír és archívum",
+"news_upd": "Frissítve: {d}",
+"rule": "A hármas szabály",
+"r1": [
+"3 perc",
+"levegő nélkül"
+],
+"r2": [
+"3 óra",
+"hő nélkül fagyban"
+],
+"r3": [
+"3 nap",
+"víz nélkül"
+],
+"r4": [
+"3 hét",
+"étel nélkül"
+],
+"rule_p": "Ezért először a biztonság és a meleg jön, aztán a víz, és csak utána az étel.",
+"sirens": "Ha megszólal a sziréna",
+"t_hh": "Háztartás",
+"t_audit": "Felmérés",
+"t_audit_s": "Felkészültség {p} %, {a}/{t} válasz",
+"t_audit_0": "Még nincs kitöltve",
+"t_food": "Készletek",
+"t_food_s": "{d} napból {f} napra elég",
+"t_gear": "Felszerelés",
+"t_gear_s": "{p} % kész",
+"t_bag": "Hátizsák",
+"t_bag_s": "{p} % bepakolva",
+"t_plan": "Terv",
+"t_plan_s": "{p} % kész",
+"t_dec": "Maradni / menni",
+"t_dec_s": "Döntéssegítő válsághelyzetre",
+"t_mind": "Lelki jóllét",
+"t_mind_s": "Légzés, földelés, segélyvonalak",
+"t_print": "Nyomtatás",
+"t_print_s": "Brosúrák, A4 összefoglalók, családi lap, füzet",
+"lead2": "Pár perc alatt megtudod, hogyan áll a háztartásod, és konkrét listát kapsz arról, mit vegyél és mit pakolj be.",
+"cta_go": "Kezdd el 3 perc alatt",
+"cta_cont": "Folytatás: {s}",
+"cta_done": "Nyomtasd ki az anyagaidat",
+"trust": "Ingyenes, regisztráció nélkül. Az adatok csak a böngésződben maradnak.",
+"j_title": "Utad 3 lépésben",
+"j1": "Háztartás",
+"j2": "Felmérés",
+"j3": "Készletek",
+"j1_s0": "Kezdd itt, egy percig tart",
+"j2_s": "{t} kérdésből {a}",
+"j2_s0": "20 kérdés, kb. 4 perc",
+"j3_s": "{d} napból {f} napra elég",
+"done": "Kész",
+"more_t": "További eszközök",
+"src_open": "Forrás megnyitása",
+"now_t": "Most történik?",
+"now1": "Életveszély, tűz vagy sérülés: hívd a 112-t. A hívás ingyenes, SMS is küldhető.",
+"now2": "Megszólalt a sziréna: menj be, csukd be az ablakokat és ajtókat, kapcsold be a rádiót vagy a tévét, és várd az utasításokat.",
+"now3": "Lélegezz lassan. Először a biztonság és a meleg, aztán a víz, csak utána az étel.",
+"now_sir": "Mit jelentenek a szirénák",
+"now_calm": "Nyugodj meg"
+},
+"hh": {
+"h1": "A háztartásod",
+"lead": "Mondd el, ki él veletek. Az adatokat a készletek, a felszerelés, a hátizsák, a terv és a nyomtatványok is használják.",
+"who": "Ki él veletek",
+"home": "Lakhatás és körülmények",
+"living": "Lakhatás",
+"flat": "Lakás",
+"house": "Ház",
+"heat": "Fűtés",
+"days": "Hány napra készülsz",
+"days_s": "Áramszünet esetére az MV SR legalább 14 napot ajánl",
+"days_own": "Saját napszám",
+"med": "Valaki áramról működő orvosi eszközt használ",
+"note": "A főzést, az étrendet és a terhelést a készletkalkulátorban állíthatod be.",
+"done_btn": "Tovább a felméréshez"
+},
+"people": [
+[
+"Felnőttek",
+"18–64 év"
+],
+[
+"Idősek",
+"65 év felett"
+],
+[
+"Tizenévesek",
+"11–17 év"
+],
+[
+"Gyerekek",
+"4–10 év"
+],
+[
+"Kisgyerekek",
+"1–3 év"
+],
+[
+"Csecsemők",
+"1 év alatt, tej és bébiétel külön"
+],
+[
+"Kutyák",
+"táp és víz"
+],
+[
+"Macskák",
+"táp és víz"
+]
+],
+"heat": {
+"plyn": "Gázkazán",
+"elektrina": "Elektromos",
+"tuhe": "Szilárd tüzelés, kandalló, kályha",
+"cent": "Távfűtés (CZT)",
+"tc": "Hőszivattyú"
+},
+"audit": {
+"h1": "Személyes felkészültségi felmérés",
+"lead": "A gyors felmérés 20 kérdés, kb. 4 perc, a teljes 39 kérdés. A válaszok csak nálad tárolódnak, és bármelyik kérdést kihagyhatod.",
+"quick": "Gyors (20)",
+"full": "Teljes (39)",
+"reset": "Újrakezdés",
+"reset_q": "Törlöd a felmérés összes válaszát?",
+"result": "Értékelés",
+"back": "Vissza",
+"next": "Tovább",
+"eval": "Értékelés",
+"ready": "Felkészültség",
+"vuln": "Sérülékenység",
+"vuln_n": "Minél alacsonyabb, annál jobb. Számít az egészség, a lakás, a mozgás és a körülötted élők.",
+"answers": "{t} válaszból {a}",
+"areas": "Területek",
+"risks": "Kockázatok együtt",
+"first": "Mit tegyél először",
+"noweak": "A megválaszolt területeken nincs gyenge pontod. Tartsd fenn a készleteket, és rendszeresen ellenőrizd őket.",
+"sl": "Maradni vagy menni",
+"open_dec": "Döntéssegítő megnyitása",
+"open_plan": "Személyes terv megnézése",
+"lv": [
+"Sérülékeny",
+"Kezdő",
+"Úton",
+"Jól felkészült"
+],
+"hint_stay": "Komoly válságban jó esélyed van otthon maradni, amíg a hatóságok ki nem hirdetik a kitelepítést.",
+"hint_leave": "Hosszabb válságban valószínűleg hamarabb el kell menned. Készítsd elő a hátizsákot, és tudd, hová mész.",
+"hint_mid": "Néhány napig otthon maradhatsz. Erősítsd a víz- és hőtartalékot, és legyen kész a hátizsák."
+},
+"areas": {
+"zd": "Egészség",
+"fy": "Erőnlét",
+"ps": "Lelkiállapot",
+"zr": "Készségek",
+"by": "Lakhatás",
+"sl": "Szolgáltatások",
+"za": "Készletek",
+"pl": "Terv",
+"fi": "Pénzügyek",
+"do": "Közlekedés",
+"lu": "Emberek körülötted"
+},
+"yn": [
+"Igen",
+"Részben",
+"Nem"
+],
+"aq": {
+"zd1": [
+"Szedsz rendszeresen gyógyszert? Ha igen, van belőle tartalékod?",
+[
+"Nem szedek",
+"Igen, 2+ hétre",
+"Igen, csak pár napra"
+],
+"Beszélj az orvossal legalább 14 napos gyógyszertartalékról, és legyenek papíron a receptjeid."
+],
+"zd2": [
+"Szüksége van valakinek a háztartásban áramról működő eszközre (oxigén, dialízis, szívókészülék)?",
+[
+"Nem",
+"Igen, tartalék áramforrással",
+"Igen, tartalék nélkül"
+],
+"Gondoskodj tartalék áramforrásról (UPS, feltöltött akkumulátor, aggregátor), és jelentsd be magad az áramszolgáltatónál érzékeny fogyasztóként."
+],
+"zd3": [
+"Elvégeztél elsősegély-tanfolyamot az elmúlt 5 évben?",
+[
+"Igen",
+"Nagyon régen",
+"Nem"
+],
+"Jelentkezz elsősegély-tanfolyamra (Vöröskereszt, autósiskolák, munkáltató)."
+],
+"zd4": [
+"Fel van töltve az elsősegélydobozod érvényes gyógyszerekkel?",
+null,
+"Nézd át az elsősegélydobozt és a lejárati dátumokat, pótold a kötszert, a fertőtlenítőt, a láz- és fájdalomcsillapítót."
+],
+"zd5": [
+"Van a háztartásban mozgásában korlátozott személy?",
+[
+"Nem",
+"Igen, van tervünk",
+"Igen, terv nélkül"
+],
+"Tervezd meg, ki és hogyan segít az indulásnál, és beszélj meg segítséget a szomszédokkal."
+],
+"fy1": [
+"Meg tudsz tenni 10 km-t egy 10 kg-os hátizsákkal?",
+[
+"Igen",
+"Nehezen",
+"Nem"
+],
+"Számolj autóval vagy fuvarral, és könnyíts a hátizsákon. A rendszeres séta segít."
+],
+"fy2": [
+"Haza tudsz vinni 20 liter vizet?",
+null,
+"Legyenek kisebb edényeid (5 l), amelyeket elbírsz, vagy előre megbeszélt segítség."
+],
+"ps1": [
+"Hogyan reagálsz stresszben?",
+[
+"Nyugodt maradok",
+"Kicsit pánikolok, aztán cselekszem",
+"Lefagyok"
+],
+"Próbáld ki a 4-4-4-4 légzést a Lelki jóllét részben, és legyen leírt terved, hogy ne kelljen gondolkodnod."
+],
+"ps2": [
+"Meg tudsz nyugodni légzéssel vagy más technikával?",
+null,
+"Tanulj meg egy nyugtató technikát, még mielőtt szükséged lenne rá."
+],
+"ps3": [
+"Van kivel beszélned, ha nehéz?",
+null,
+"Mentsd el a segélyvonalakat (IPčko 0800 500 333, Nezábudka 0800 800 566)."
+],
+"zr1": [
+"El tudod zárni a vizet, a gázt és az áramot a lakásban vagy a házban?",
+null,
+"Keresd meg a főelzárókat, jelöld meg őket címkével, és mutasd meg az egész háztartásnak."
+],
+"zr2": [
+"Tudsz ivóvizet készíteni (forralás, tabletta, szűrő)?",
+null,
+"Forrald a vizet legalább 1 percig, vagy legyen víztisztító tablettád vagy szűrőd."
+],
+"zr3": [
+"Tudsz biztonságosan főzni és világítani áram nélkül?",
+null,
+"Legyen gázfőződ kartusokkal, elemes lámpáid, és mindig szellőztess."
+],
+"zr4": [
+"Ismered a szirénák figyelmeztető jeleit?",
+null,
+"Nézd meg a szirénákat a Kártyák és számok részben, és nyomtasd ki a kártyát a hűtőre."
+],
+"by1": [
+"Mekkora az árvízveszély a lakóhelyeden?",
+[
+"Alacsony",
+"Nem tudom",
+"Magas"
+],
+"Nézd meg az árvízveszélyességi térképeket, és legyen terved magasabb helyre menni."
+],
+"by2": [
+"Ki tudod fűteni az otthonodat áram nélkül?",
+[
+"Igen (kandalló, kályha)",
+"Részben",
+"Nem"
+],
+"Készíts elő egy meleg szobát: takarók, hálózsákok, szigetelt ablakok, biztonságos tartalék hőforrás."
+],
+"by3": [
+"Hol laksz?",
+[
+"Ház vagy földszint",
+"4. emeletig",
+"Magasabban, lifttől függve"
+],
+"Magas emeleten tarts vízkészletet fent, és legyen megbeszélt segítség a cipeléshez."
+],
+"by4": [
+"Van füstérzékelőd (és CO-érzékelőd, ha gázzal vagy szilárd tüzelővel fűtesz)?",
+null,
+"Vegyél füst- és CO-érzékelőt. Pár euróba kerül, és életeket ment."
+],
+"by5": [
+"Vegyi üzem, atomerőmű vagy veszélyes szállítmányok útja közelében laksz?",
+[
+"Nem",
+"Nem tudom",
+"Igen"
+],
+"Kérdezd meg a községi hivatalban, milyen kockázatok vannak, és hogyan figyelmeztetnek."
+],
+"sl1": [
+"Gyalog elérhető a gyógyszertár és az orvos?",
+null,
+"Nézd meg, melyik a legközelebbi, gyalog elérhető gyógyszertár és ügyelet."
+],
+"sl2": [
+"Tudod, hol van a községben a gyülekezőhely vagy az óvóhely?",
+null,
+"Kérdezz rá a községi hivatalban a kitelepítési gyülekezőhelyekre és óvóhelyekre."
+],
+"za1": [
+"Hány napra van olyan ételed, amelyet nem kell hűteni?",
+[
+"14 vagy több",
+"7–13",
+"3–6",
+"Kevesebb"
+],
+"Állíts össze legalább 14 napos élelmiszerkészletet a készletkalkulátorban."
+],
+"za2": [
+"Mennyi ivóvized van?",
+[
+"4 l/fő/nap 7+ napra",
+"3 napra",
+"Szinte semmi"
+],
+"Tárolj 4 l vizet fejenként naponta. Kezdd 3 nappal, aztán 14."
+],
+"za3": [
+"Tudsz főzni áram nélkül?",
+null,
+"Vegyél gázfőzőt és kartusokat, vagy használj szeszfőzőt, illetve grillezz kint."
+],
+"za4": [
+"Van világításod és tartalék elemed?",
+null,
+"Mindenkinek egy fejlámpa és egy készlet elem."
+],
+"za5": [
+"Van elemes vagy tekerős rádiód?",
+null,
+"Áramszünetben az elemes rádió a legmegbízhatóbb hírforrás."
+],
+"za6": [
+"Be van pakolva a menekülőcsomagod?",
+null,
+"Pakold be a hátizsákot a Hátizsák rész listája alapján."
+],
+"pl1": [
+"Van megbeszélt találkozóhelyetek arra az esetre, ha nem működik a telefon?",
+null,
+"Beszéljetek meg két helyet: egyet a ház közelében, egyet a környéken kívül. Írd be őket a tervbe."
+],
+"pl2": [
+"Megvannak papíron a fontos elérhetőségek?",
+null,
+"Töltsd ki a családi lapot a Nyomtatás részben, és tartsd a hűtőn és a hátizsákban is."
+],
+"pl3": [
+"Van másolatod az iratokról (személyi, útlevél, biztosítás) és fotó a mobilodon?",
+null,
+"Fényképezd le az iratokat, és tedd a másolatokat vízálló tasakba."
+],
+"pl4": [
+"Tudod, hová mentek, ha el kell indulni?",
+null,
+"Beszéld meg a városon kívül élő rokonokkal vagy barátokkal, hogy hozzájuk mehettek."
+],
+"fi1": [
+"Van készpénzed kisebb címletekben?",
+[
+"Igen, legalább 2 hétre",
+"Egy kevés",
+"Nem"
+],
+"Tarts készpénzt kb. a szokásos heti kiadásaid kétszereséig, kisebb címletekben."
+],
+"fi2": [
+"Van 3 havi pénzügyi tartalékod?",
+null,
+"Fokozatosan építs tartalékot. Rendszeresen egy kis összeg is segít."
+],
+"do1": [
+"Van autód vagy biztos fuvarod?",
+[
+"Igen, saját",
+"Meg tudom oldani",
+"Nem"
+],
+"Beszélj meg fuvart a szomszédokkal vagy a családdal, és nézz utána a község kitelepítési járatainak."
+],
+"do2": [
+"Tankolsz, amikor félig van a tank?",
+[
+"Mindig",
+"Néha",
+"Nem figyelem"
+],
+"Ne hagyd félig alá menni a tankot. Válságban sorban állnak a benzinkutaknál."
+],
+"lu1": [
+"Egyedül élsz?",
+[
+"Nem",
+"Igen, de vannak közel emberek",
+"Igen, közeli emberek nélkül"
+],
+"Beszélj meg egy szomszéddal vagy ismerőssel kölcsönös ellenőrzést válság idejére."
+],
+"lu2": [
+"Gondoskodsz valakiről (gyerekek, idősek, állat)?",
+[
+"Nem",
+"Igen, tervvel",
+"Igen, terv nélkül"
+],
+"Vedd bele a gyerekek, az idősek és az állatok szükségleteit a tervbe és a hátizsákba."
+],
+"lu3": [
+"Ismersz olyan szomszédokat, akikhez fordulhatsz?",
+null,
+"Cserélj telefonszámot legalább két szomszéddal."
+],
+"lu4": [
+"Van családi jelszavatok a klónozott hangú csalások ellen?",
+null,
+"Beszéljetek meg egy titkos családi szót. Ha valaki bajban hív és pénzt kér, kérdezzetek rá."
+]
+},
+"risks": {
+"med": "Áramról működő orvosi eszköz tartalék áramforrás nélkül. Áramszünetben ez a háztartás legnagyobb kockázata.",
+"alone": "Egyedül élsz, és korlátozott a mozgásod. Beszélj meg rendszeres ellenőrzést egy szomszéddal.",
+"flood": "Magas árvízveszély és nincs közlekedési lehetőség. Nézz utána a kitelepítési járatoknak, és beszélj meg fuvart előre.",
+"heat": "A fűtés áramtól függ, és nincs tartalék hőforrásod. Télen az otthon pár napon belül lakhatatlanná válhat.",
+"water": "Szinte semmi vízkészlet. A víz fontosabb, mint az étel.",
+"cash": "Kevés készpénz és rövid élelmiszerkészlet. Áramszünetben nem működnek a kártyák és az automaták.",
+"floor": "Magas emelet, áramszünetben lift nélkül, és nehezen bírod a vizet. Tarts vízkészletet fent.",
+"care": "Terv nélkül gondoskodsz valakiről. Az ő szükségleteit (gyógyszer, pelenka, táp) vedd bele a készletekbe és a hátizsákba."
+},
+"food": {
+"h1": "Készletkalkulátor",
+"lead": "Az energia, a fehérje és a víz kiszámítása aszerint, ki él veletek, és hány napra készülsz. A víz felnőttenként napi 4 liter (gyerekeknek kevesebb) (2 l ivásra, 2 l főzésre és tisztálkodásra), ahogy az MV SR áramszünetre ajánlja. A mintakészlet és a teljes katalógus ingyenes.",
+"cook": "Főzés",
+"c_var": "Tudok főzni",
+"c_voda": "Csak forró víz",
+"c_nie": "Főzés nélkül",
+"diet": "Étrend",
+"d_all": "Minden",
+"d_veg": "Vegetáriánus",
+"d_vegan": "Vegán",
+"cold": "Hideg vagy fizikai munka (+15 % energia)",
+"hh": "Háztartás: {n} fő, {d} nap.",
+"change": "Háztartás módosítása",
+"have": "1. Ami otthon van",
+"buy": "2. Amit meg kell venni",
+"auto": "Mintabevásárlás kitöltése",
+"clear": "Bevásárlólista törlése",
+"auto_ok": "A bevásárlás a háztartás alapján kiszámolva",
+"hint_have": "Írd be, milyen kiszerelések vannak már otthon. Beszámítanak a mérlegbe, és nem kerülnek a bevásárlásba.",
+"hint_buy": "Add hozzá, mit szeretnél venni, vagy hagyd, hogy a mintakészlet kiszámolja a hiányzó mennyiséget. Jobbra találod a bevásárlólistát.",
+"kcal": "kcal",
+"prot": "g fehérje",
+"l": "l",
+"mismatch": "nem illik a beállításhoz",
+"remind": "Ne felejtsd el: só, fűszer, konzervnyitó{b}{p}. A tápértékek tájékoztató jellegűek, a pontosat a csomagoláson találod.",
+"remind_b": ", tápszer és bébiétel",
+"remind_p": ", állateledel",
+"lasts": "A készlet ennyire elég",
+"goal": "cél {d} nap · napi {k} kcal és {w} l",
+"energy": "Energia",
+"protein": "Fehérje",
+"water": "Víz",
+"of": "{v} / {n} {u}",
+"miss": "hiányzik {m} {u}",
+"shop": "Bevásárlólista",
+"empty": "Még üres.",
+"athome": "Ebből otthon: {k} kcal, {w} l víz",
+"shop_t": "Bevásárlólista (Buď v chille)",
+"auto_partial": "A háztartás nagyon nagy, a mintakészlet csak egy részét fedte le. A többit töltsd ki kézzel.",
+"lead_s": "Tudd meg, hány napra elég az ételed és a vized, és mit kell még venni.",
+"how": "Hogyan számolunk"
+},
+"foodg": {
+"w": "Víz",
+"b": "Fehérje: hús, hal, hüvelyesek",
+"m": "Tejtermékek és növényi italok",
+"s": "Köretek és gabonák",
+"t": "Zsírok, diófélék, krémek",
+"o": "Zöldség és gyümölcs",
+"k": "Energia és édesség"
+},
+"fi": {
+"voda6": [
+"Palackozott víz 6 × 1,5 l",
+"csomag 9 l"
+],
+"voda5": [
+"Víz kannában 5 l",
+"kanna 5 l"
+],
+"tuna": [
+"Tonhal saját lében",
+"konzerv 160 g"
+],
+"sard": [
+"Szardínia olajban",
+"konzerv 125 g"
+],
+"mak": [
+"Makréla paradicsomszószban",
+"konzerv 170 g"
+],
+"lanc": [
+"Húskonzerv (löncshús)",
+"konzerv 300 g"
+],
+"past": [
+"Pástétom",
+"100 g"
+],
+"gul": [
+"Készétel hússal",
+"konzerv 400 g"
+],
+"cicer": [
+"Csicseriborsó konzerv",
+"konzerv 400 g"
+],
+"faz": [
+"Vörösbab konzerv",
+"konzerv 400 g"
+],
+"fazp": [
+"Bab paradicsomszószban",
+"konzerv 420 g"
+],
+"sos": [
+"Szárított lencse",
+"500 g"
+],
+"syr": [
+"Ömlesztett vagy tartós sajt",
+"200 g"
+],
+"mlt": [
+"Tartós tej 1,5 %",
+"1 l"
+],
+"mls": [
+"Tejpor",
+"400 g"
+],
+"soj": [
+"Tartós szójaital",
+"1 l"
+],
+"ryza": [
+"Rizs",
+"1 kg"
+],
+"cest": [
+"Tészta",
+"500 g"
+],
+"kus": [
+"Kuszkusz",
+"500 g"
+],
+"zem": [
+"Instant burgonyapüré",
+"4 adag 160 g"
+],
+"vloc": [
+"Zabpehely",
+"500 g"
+],
+"knac": [
+"Knäckebrot, kétszersült",
+"250 g"
+],
+"susb": [
+"Keksz, kréker",
+"250 g"
+],
+"torti": [
+"Tortilla",
+"6 db 370 g"
+],
+"inst": [
+"Instant tészta",
+"70 g"
+],
+"pol": [
+"Zacskós leves",
+"4 tányérra való"
+],
+"arm": [
+"Mogyoróvaj",
+"350 g"
+],
+"orech": [
+"Diófélék, magvak",
+"200 g"
+],
+"olej": [
+"Olaj",
+"1 l"
+],
+"pesto": [
+"Pesto, olajos aszalt paradicsom",
+"190 g"
+],
+"kuk": [
+"Kukorica, borsó konzerv",
+"konzerv 340 g"
+],
+"parad": [
+"Paradicsomkonzerv",
+"konzerv 400 g"
+],
+"komp": [
+"Gyümölcsbefőtt",
+"üveg 410 g"
+],
+"suso": [
+"Aszalt gyümölcs",
+"200 g"
+],
+"zelz": [
+"Burgonya, sárgarépa, káposzta",
+"2 kg"
+],
+"dzem": [
+"Lekvár",
+"340 g"
+],
+"med": [
+"Méz",
+"500 g"
+],
+"cok": [
+"Csokoládé",
+"100 g"
+],
+"tyc": [
+"Fehérje- vagy müzliszelet",
+"5 × 40 g"
+],
+"cukor": [
+"Cukor",
+"1 kg"
+],
+"kakao": [
+"Instant kakaó, tea, kávé",
+"csomag"
+]
+},
+"gear": {
+"h1": "A háztartás felszerelése",
+"lead": "A lista igazodik a lakáshoz, a fűtéshez és a háztartásban élőkhöz. Minden tételnél írd be, mennyi van. Az élelmiszert és a vizet a készletkalkulátor kezeli.",
+"A": "Alap",
+"B": "Ajánlott",
+"C": "Bővített",
+"tA": "alap",
+"tB": "ajánlott",
+"tC": "bővített",
+"need": "Kell: {q}",
+"enough": "elég van",
+"missing": "hiányzik {m}",
+"of": "{a} / {b}",
+"tasks": "Teendők, amelyeket nem kell megvenni",
+"t": [
+"Keresd meg és jelöld meg a víz, a gáz és az áram főelzáróját.",
+"Írd fel papírra az elérhetőségeket, és beszéljetek meg találkozóhelyet.",
+"Félévente ellenőrizd a lejárati dátumokat és az elemeket.",
+"Beszéljetek meg kölcsönös segítséget a szomszédokkal."
+],
+"ready": "A felszerelés készültsége",
+"buy": "Mit kell még venni ({n})",
+"all": "Mindened megvan.",
+"copy_t": "Megvásárolandó felszerelés"
+},
+"gcat": {
+"en": "Fény és energia",
+"ht": "Főzés és meleg",
+"wa": "Víz és higiénia",
+"fi": "Tűz és biztonság",
+"to": "Szerszámok",
+"do": "Iratok és pénz",
+"ch": "Gyerekek",
+"pe": "Állatok"
+},
+"gi": {
+"g-cel": "Fejlámpa vagy zseblámpa",
+"g-bat": "Tartalék elemek (készlet)",
+"g-rad": "Elemes vagy tekerős rádió",
+"g-pb": "Powerbank (legalább 10 000 mAh)",
+"g-svi": "Gyertyák és gyufa vagy öngyújtó",
+"g-ups": "Tartalék áramforrás orvosi eszközhöz (UPS, akkumulátor, aggregátor)",
+"g-cen": "Áramfejlesztő vagy napelemes állomás",
+"g-var": "Gázfőző",
+"g-kar": "Gázkartusok",
+"g-dek": "Takaró vagy hálózsák",
+"g-ter": "Meleg ruha, sapka, kesztyű",
+"g-tes": "Szigetelőfólia vagy szalag az ablakok tömítéséhez",
+"g-dre": "Fa- vagy tüzelőkészlet 2 hétre",
+"g-nah": "Beltérre alkalmas tartalék hőforrás",
+"g-kan": "Üres kanna 10–20 l vízhordáshoz",
+"g-tab": "Víztisztító tabletta vagy szűrő",
+"g-wc": "WC-zsák és nedvszívó granulátum",
+"g-tp": "Vécépapír (tekercs)",
+"g-obr": "Nedves törlőkendő és kézfertőtlenítő",
+"g-vre": "Szemeteszsák",
+"g-myd": "Szappan, fogkefe és fogkrém, tisztálkodószerek",
+"g-has": "Tűzoltó készülék",
+"g-hd": "Tűzoltó takaró",
+"g-dym": "Füstérzékelő",
+"g-co": "CO-érzékelő",
+"g-lek": "Elsősegélydoboz",
+"g-lie": "Láz- és fájdalomcsillapító, saját gyógyszerek 14 napra",
+"g-mul": "Többfunkciós kés vagy fogó",
+"g-pas": "Ragasztószalag és zsineg",
+"g-ruk": "Munkakesztyű",
+"g-lop": "Lapát és fejsze vagy fűrész",
+"g-vre2": "Homokzsákok",
+"g-hot": "Készpénz kisebb címletekben",
+"g-kop": "Iratmásolatok vízálló tasakban",
+"g-kon": "Elérhetőségek papíron (családi lap)",
+"g-map": "A környék papírtérképe",
+"g-ple": "Pelenka (darab)",
+"g-dov": "Tápszer és cumisüveg",
+"g-hra": "Játékok, könyvek, zsírkréták áram nélkül",
+"g-kr": "Állateledel az egész időszakra",
+"g-pr": "Szállítóbox, póráz, szájkosár, tál, oltási könyv"
+},
+"bag": {
+"h1": "Menekülőcsomag",
+"lead": "Pipáld ki, amit már bepakoltál. A mennyiségek a háztartás szerint számolódnak. A csomagokon legyen név, cím és telefonszám.",
+"packed": "Bepakolva",
+"of": "{a} / {b}",
+"limit": "Határ szervezett kitelepítéskor",
+"limit_s": "{a} × 25 kg + {k} × 15 kg, plusz 5 kg kézipoggyász fejenként",
+"copy_t": "Menekülőcsomag",
+"shelter": "Óvóhelyre kevesebbet vigyél: felnőtt 15 kg-ig, gyerek 10 kg-ig, étel 3 napra."
+},
+"bgrp": {
+"do": "Iratok és pénz",
+"fo": "Étel és víz",
+"he": "Egészség",
+"li": "Fény és kommunikáció",
+"cl": "Ruha és alvás",
+"to": "Eszközök",
+"ch": "Gyerekek",
+"pe": "Állatok"
+},
+"bi": {
+"b-dok": [
+"Iratok",
+"személyi, útlevél, egészségbiztosítási kártya, a gyerekek születési anyakönyvi kivonata"
+],
+"b-kop": [
+"Iratmásolatok",
+"vízálló tasakban, fotó a mobilon is"
+],
+"b-hot": [
+"Készpénz",
+"kisebb címletek és érmék"
+],
+"b-kar": [
+"Bankkártya és tartalék kártya",
+""
+],
+"b-kon": [
+"Családi lap az elérhetőségekkel",
+""
+],
+"b-voda": [
+"Ivóvíz",
+"{w} l 3 napra (2 l fejenként naponta)"
+],
+"b-jed": [
+"Étel 72 órára",
+"{n} főre: szeletek, konzervek, szárított étel"
+],
+"b-otv": [
+"Nyitó, evőeszköz, bögre",
+""
+],
+"b-fil": [
+"Vízszűrő vagy tabletta",
+""
+],
+"b-lie": [
+"Saját gyógyszerek 7 napra és receptek",
+""
+],
+"b-lek": [
+"Kis elsősegélycsomag",
+"sebtapasz, kötszer, fertőtlenítő, fájdalomcsillapító"
+],
+"b-hyg": [
+"Higiénia",
+"fogkefe, szappan, vécépapír, egészségügyi betét"
+],
+"b-ruk": [
+"Maszk és nedves törlőkendő",
+""
+],
+"b-cel": [
+"Fejlámpa és elemek",
+"{n} db, mindenkinek egy"
+],
+"b-pb": [
+"Feltöltött powerbank és kábelek",
+""
+],
+"b-rad": [
+"Kis elemes rádió",
+""
+],
+"b-pis": [
+"Síp",
+""
+],
+"b-obl": [
+"Váltóruha és fehérnemű",
+"{n} főre"
+],
+"b-tep": [
+"Meleg réteg, sapka, kesztyű",
+""
+],
+"b-pla": [
+"Esőkabát",
+""
+],
+"b-obu": [
+"Erős cipő",
+""
+],
+"b-spa": [
+"Takaró vagy hálózsák",
+"{n} db"
+],
+"b-fol": [
+"Izotermikus fólia",
+""
+],
+"b-noz": [
+"Kés vagy multitool",
+""
+],
+"b-pas": [
+"Ragasztószalag, zsineg",
+""
+],
+"b-zap": [
+"Gyufa vagy öngyújtó",
+""
+],
+"b-vre": [
+"Szemeteszsák",
+""
+],
+"b-pap": [
+"Papír és ceruza",
+""
+],
+"b-stit": [
+"Címke névvel, címmel és telefonszámmal a csomagon",
+""
+],
+"b-ple": [
+"Pelenka, bébiétel, cumisüveg",
+"3 napra"
+],
+"b-hrc": [
+"Kedvenc játék és kártya a szülő elérhetőségével",
+""
+],
+"b-kr": [
+"Táp, tál, póráz, szállítóbox, oltási könyv",
+""
+]
+},
+"dec": {
+"h1": "Maradni vagy menni?",
+"lead": "Koppints mindenre, ami most igaz, és azonnal látod, hogy biztonságosabb maradni vagy menni. A részletes mód 1-től 5-ig értékeli a helyzetet.",
+"quick": "Gyors döntés",
+"det": "Részletes értékelés",
+"reset": "Törlés",
+"red": "Mi történik most",
+"org": "Mi fogy el vagy nem működik",
+"grn": "Mi áll rendelkezésedre",
+"scale": "1 = nagyon rossz, 5 = kiváló.",
+"result": "Eredmény",
+"start": "Kezdj el jelölni",
+"start_s": "Az eredmény itt jelenik meg, és minden válasszal változik.",
+"foot": "Segélyhívó 112 · tűzoltók 150 · mentők 155 · rendőrség 158. A hatóságok utasításai mindig az elsők.",
+"v": {
+"fire": [
+"Azonnal hagyd el az épületet",
+"A tűz vagy a sérült épület az első. Hagyd el az épületet, kint maradj távol a veszélytől, és hívd a 112-t."
+],
+"mixed": [
+"Kövesd a hatóságok utasításait",
+"A helyzet vegyes. Ha a hatóságok kitelepítést rendeltek el, menj a kijelölt útvonalon. Ha nem, maradj fedezékben, és hallgasd a rádiót."
+],
+"leave": [
+"Indulj most",
+"Közvetlen veszélyről van szó. Vidd a hátizsákot, az iratokat és a gyógyszereket, zárd el a gázt, a vizet és az áramot, zárd be az ajtót, és menj a kijelölt útvonalon vagy magasabb helyre."
+],
+"shelter": [
+"Maradj és húzódj fedezékbe",
+"Maradj bent, csukd be és tömítsd az ablakokat és ajtókat, kapcsold ki a szellőzést, és hallgasd a rádiót. Vegyi szivárgáskor ne a pincében."
+],
+"go": [
+"Készülj az indulásra",
+"Otthon a helyzet tarthatatlan, és van hová menned. Indulj időben, amíg járhatók az utak, és szólj a hozzátartozóidnak."
+],
+"help": [
+"Kérj segítséget",
+"Otthon sokáig nem bírod, de nincs hová menned. Keresd meg a községet, a szomszédokat és a családot, és nézz utána a befogadóhelyeknek."
+],
+"ready": [
+"Maradj, de légy készen",
+"Egyelőre maradj. Pakold be a hátizsákot, tankolj, és figyeld a fejleményeket. Határozd meg, mikor indulsz."
+],
+"stay": [
+"Maradj otthon",
+"Jók a feltételeid a maradáshoz. Spórolj a készletekkel, kövesd az ellenőrzött híreket, és segíts a szomszédoknak."
+]
+},
+"det_stay": "Az otthoni feltételeket {s}/5-re értékeled. Maradni biztonságosabb, mint útnak indulni, amíg ez nem változik.",
+"det_go": "Otthon {s}/5, indulás {g}/5. Az indulás tűnik jobbnak, amíg járhatók az utak.",
+"det_help": "Otthon {s}/5, de az indulás nehéz ({g}). Keresd meg a községet és a szomszédokat, a leggyengébb ponttal kezdd.",
+"det_mid": "A feltételek határesetek. Pakold be a hátizsákot, és figyeld a fejleményeket.",
+"na": "nincs értékelve"
+},
+"dq": {
+"r1": "Kitelepítést rendeltek el",
+"r2": "Tűz vagy füst az épületben",
+"r3": "Sérült épület, összeomlás veszélye",
+"r4": "Emelkedik a víz, elárasztás veszélye",
+"r5": "A hatóságok fedezékbe vonulásra szólítanak fel",
+"r6": "Vegyi szivárgás vagy sugárveszély kitelepítési utasítás nélkül",
+"r7": "Kint veszélyes (erőszak, vihar)",
+"o1": "2 napnál hosszabb áramszünet",
+"o2": "Fogy a víz",
+"o3": "Fogy az étel",
+"o4": "Az otthont nem lehet kifűteni",
+"o5": "Hiányoznak életfontosságú gyógyszerek vagy ellátás",
+"o6": "Romlik a helyzet, lezárják az utakat",
+"o7": "Fogy az üzemanyag",
+"g1": "Készlet 14 napra",
+"g2": "Vízforrás vagy vízkészlet",
+"g3": "Tartalék hőforrás",
+"g4": "A szomszédok segítik egymást",
+"g5": "Vannak ellenőrzött híreim",
+"g6": "Van biztonságos hely, ahová mehetek",
+"g7": "Van közlekedési lehetőségem",
+"g8": "Be van pakolva a hátizsákom"
+},
+"dd": {
+"d1": "Biztonságos az otthon (épület, környék)?",
+"d2": "Meddig elég az élelmiszerkészlet?",
+"d3": "Van elég vized?",
+"d4": "Meg tudod tartani a meleget?",
+"d5": "Elérhető az egészségügyi ellátás és a gyógyszer?",
+"d6": "Vannak megbízható híreid?",
+"d7": "Biztonságos a kifelé vezető út?",
+"d8": "Van hová menned?",
+"d9": "Van járműved és üzemanyagod?",
+"d10": "Bírják az utat a háztartás legsérülékenyebb tagjai?"
+},
+"plan": {
+"h1": "Személyes válságterv",
+"lead": "A terv a felmérésben, a készleteknél, a felszerelésnél és a hátizsáknál adott válaszaidból áll össze. Egészítsd ki azokkal az adatokkal, amelyeket csak te tudsz. Aztán töltsd le vagy nyomtasd ki.",
+"hh": "A háztartásom",
+"sup": "Készletek",
+"w": "Víz: napi {w} l, {d} napra {t} l",
+"k": "Energia: napi {k} kcal",
+"f": "A jelenlegi készlet {f} napra elég",
+"b": "Menekülőcsomag: {b} % bepakolva",
+"steps": "Első lépések",
+"noaudit": "Töltsd ki a felmérést, és ide kerülnek a lépések.",
+"noweak": "Nincs gyenge pont a felmérésben.",
+"watch": "Figyelj erre",
+"buy": "Megvenni a felszerelésből",
+"sir": "Szirénáknál",
+"sir_t": "Hullámzó hang 2 percig: húzódj fedezékbe, és kapcsold be a rádiót. Folyamatos hang 6 percig: víz, menj magasabbra. Folyamatos hang 2 percig: vége a veszélynek.",
+"only": "Adatok, amelyeket csak te tudsz",
+"local": "Csak ebben a böngészőben tárolódik.",
+"dl": "Terv letöltése nyomtatáshoz",
+"cp": "Terv másolása szövegként",
+"title": "SZEMÉLYES VÁLSÁGTERV",
+"house": "ház",
+"flat": "lakás"
+},
+"pf": {
+"meet1": [
+"Találkozóhely a ház közelében",
+"pl. az utcasarok a gyógyszertárnál"
+],
+"meet2": [
+"Találkozóhely a környéken kívül",
+"pl. a nagyszülőknél"
+],
+"away": [
+"Elérhetőség a városon kívül (név és telefon)",
+""
+],
+"c1": [
+"1. elérhetőség (név és telefon)",
+""
+],
+"c2": [
+"2. elérhetőség (név és telefon)",
+""
+],
+"doc": [
+"Orvos és gyógyszertár (telefon)",
+""
+],
+"dest": [
+"Hová megyünk kitelepítéskor",
+""
+],
+"water": [
+"Hol van a víz főelzárója",
+""
+],
+"gas": [
+"Hol van a gáz főelzárója",
+""
+],
+"elec": [
+"Hol van a főkapcsoló (biztosíték)",
+""
+],
+"meds": [
+"Gyógyszerek és adagolás",
+""
+],
+"health": [
+"Egészségügyi adatok (allergiák, vércsoport)",
+""
+],
+"pets": [
+"Állatok (név, chip, állatorvos)",
+""
+],
+"roles": [
+"Ki mit csinál (a tagok feladatai)",
+""
+]
+},
+"nums": {
+"112": "Segélyhívó (SMS is)",
+"150": "Tűzoltók",
+"155": "Mentőszolgálat",
+"158": "Rendőrség",
+"159": "Városi rendőrség",
+"153": "Hegyi mentőszolgálat (18 300 is)"
+},
+"help": [
+[
+"IPčko krízis-segélyvonal",
+"éjjel-nappal, névtelenül, ingyen; chat, videó és e-mail is az ipcko.sk oldalon"
+],
+[
+"IPčko ukrán nyelven",
+"éjjel-nappal, ingyen"
+],
+[
+"Linka dôvery Nezábudka (lelki segélyvonal)",
+"éjjel-nappal, névtelenül, ingyen"
+],
+[
+"Linka detskej istoty (gyermekvonal)",
+"gyerekeknek és fiataloknak, éjjel-nappal"
+],
+[
+"Országos vonal erőszakot átélő nőknek",
+"éjjel-nappal, névtelenül, ingyen"
+],
+[
+"Életveszély",
+"segélyhívó, SMS is"
+]
+],
+"sirens": [
+[
+"Általános veszély",
+"2 perc hullámzó hang",
+"Húzódj be egy épületbe, csukd be az ablakokat, kapcsold be a rádiót vagy a tévét, és kövesd az utasításokat. Ugyanez a jel jelzi a légiriadót is."
+],
+[
+"Vízveszély",
+"6 perc folyamatos hang",
+"Menj magasabb helyre, zárd el a gázt, a vizet és az áramot. Ne a pincében keress menedéket."
+],
+[
+"A veszély vége",
+"2 perc folyamatos hang ismétlés nélkül",
+"Hallgasd a szóbeli utasításokat, mielőtt visszatérsz a megszokott élethez."
+],
+[
+"Szirénapróba",
+"2 perc folyamatos hang",
+"Általában a hónap második péntekén 12:00-kor, előre bejelentve."
+]
+],
+"sir_note": "A jelek után szóbeli tájékoztatás következik a rádióban, a tévében és a községi hangosbemondóban. Vegyi szivárgáskor ne a pincében és ne mélyen fekvő helyen keress menedéket.",
+"cards": {
+"h1": "Vészhelyzeti kártyák és számok",
+"nums": "Fontos számok",
+"sirens": "Ha megszólal a sziréna",
+"print": "Nyomtatható kártyák",
+"lead": "Válaszd ki a kívánt kártyákat. A saját adataidat tartalmazó kártyák a tervből és a háztartásból töltődnek ki, az üres mezőket kézzel pótolhatod.",
+"all": "Összes kijelölése",
+"dl": "Kijelöltek letöltése nyomtatáshoz",
+"pdf": "Kijelöltek letöltése PDF-ként"
+},
+"ci": {
+"kon": [
+"Vészhelyzeti elérhetőségek",
+"Elérhetőségek és számok a hűtőre"
+],
+"pen": [
+"Pénztárcakártya",
+"Elérhetőségek, egészség, gyógyszerek"
+],
+"die": [
+"Kártya a gyereknek",
+"Név, szülő, telefon, találkozóhely"
+],
+"sir": [
+"Szirénák",
+"Mit jelentenek a jelek"
+],
+"cis": [
+"Fontos számok",
+"112, 150, 155, 158 és segélyvonalak"
+],
+"vyp": [
+"Áramszünet",
+"Az első 60 perc lépésről lépésre"
+],
+"sig": [
+"Jelzőkártyák az ablakba",
+"OK, SEGÍTSÉG, SÉRÜLT, VÍZ"
+],
+"sti": [
+"Címkék az elzárókra",
+"Víz, gáz, áram, készlet"
+],
+"kal": [
+"Ellenőrzési naptár",
+"Mit és mikor ellenőrizz"
+],
+"pla": [
+"Személyes válságterv",
+"Az egész terv egy oldalon"
+]
+},
+"ct": {
+"kon_ppl": "A mieink",
+"meet": "Találkozóhelyek",
+"help": "Segélyvonalak",
+"fridge": "Kártya a hűtőre",
+"pen_cut": "Vágd ki, hajtsd félbe, és lamináld vagy ragaszd át szalaggal.",
+"pen_call": "Vészhelyzetben értesítsék",
+"health": "Egészség",
+"meds": "Gyógyszerek",
+"kid_name": "A nevem:",
+"kid_parent": "Anyukám / apukám:",
+"kid_phone": "Telefon:",
+"kid_meet": "Itt találkozunk:",
+"kid_lost": "Ha elveszek: megállok, szólok egy rendőrnek vagy a bolti eladónak, és megmutatom ezt a kártyát. Hívom a 112-t.",
+"kid_t": "Az én kártyám",
+"sir_t": "Ha megszólal a sziréna",
+"nums_t": "Fontos számok",
+"mind": "Ha nehéz a lelkednek",
+"out_t": "Áramszünet: az első 60 perc",
+"out": [
+"Maradj nyugodt. Nézd meg, csak nálad nincs-e áram (szomszédok, utca).",
+"Kapcsold be a fejlámpát, ne gyújts gyertyát gyerekek és függönyök mellett.",
+"Kapcsold be az elemes rádiót, kövesd az utasításokat.",
+"Kapcsold ki az érzékeny készülékeket, egy villanykörtét hagyj felkapcsolva, hogy észrevedd, ha visszajön az áram.",
+"Ne nyisd ki fölöslegesen a hűtőt és a fagyasztót. Először a hűtőben lévő ételt edd meg.",
+"Nézz rá a gépre szoruló emberekre, a gyerekekre, az idősekre és a szomszédokra.",
+"Engedj vizet edényekbe, amíg még folyik.",
+"Kíméld a mobil akkumulátorát: energiatakarékos mód, csak szükség esetén hívj, inkább SMS.",
+"Ha hideg van: mindenki egy szobába, réteges öltözet, tömítsd az ablakokat.",
+"Hosszú áramszünetnél: tankolj, vegyél fel készpénzt, figyeld a községi hangosbemondót."
+],
+"out_k": "Áramszünetre az MV SR legalább 14 napos étel- és italkészletet ajánl, és fejenként napi 4 liter vizet.",
+"sig": [
+"OK",
+"SEGÍTSÉG",
+"SÉRÜLT",
+"VÍZ"
+],
+"sig_s": [
+"Jól vagyunk",
+"Segítség kell",
+"Van sérültünk",
+"Víz kell"
+],
+"sig_t": "Jelzőkártya az ablakba",
+"lab_t": "Címkék az elzárókra és a készletekre",
+"lab": [
+[
+"VÍZ",
+"főelzáró"
+],
+[
+"GÁZ",
+"főelzáró"
+],
+[
+"ÁRAM",
+"főkapcsoló"
+],
+[
+"KÉSZLET",
+"felhasználandó: ________"
+],
+[
+"VÍZ",
+"feltöltve: ________"
+],
+[
+"ELSŐSEGÉLY",
+"ellenőrizve: ________"
+]
+],
+"cal_t": "Ellenőrzési naptár",
+"cal_h": [
+"Mit",
+"Milyen gyakran",
+"Ellenőrizve"
+],
+"cal": [
+[
+"Tartalék víz: csere",
+"6 hónap"
+],
+[
+"Étel: lejárati dátumok, megenni és pótolni",
+"6 hónap"
+],
+[
+"Elemek, fejlámpák, rádió",
+"6 hónap"
+],
+[
+"Elsősegélydoboz és saját gyógyszerek",
+"6 hónap"
+],
+[
+"Powerbankok feltöltése",
+"3 hónap"
+],
+[
+"Gázkartusok és főző",
+"évente"
+],
+[
+"Füst- és CO-érzékelők tesztelése",
+"havonta"
+],
+[
+"Tűzoltó készülék",
+"évente (felülvizsgálat a címke szerint)"
+],
+[
+"Menekülőcsomag: évszaknak megfelelő ruha",
+"évszakváltáskor"
+],
+[
+"Elérhetőségek, terv és családi lap frissítése",
+"évente"
+],
+[
+"Iratok és másolatok",
+"évente"
+]
+],
+"plan_t": "Személyes válságterv",
+"sup": "Készletek",
+"sup_t": "víz napi {w} l ({d} napra {t} l), energia napi {k} kcal, a jelenlegi készlet {f} napra elég.",
+"hh": "Háztartás"
+},
+"mind": {
+"h1": "Lelki jóllét",
+"lead": "A válság a fejben is zajlik. A nyugodt elme jobban dönt, ezért ez a rész ugyanolyan fontos, mint a készletek.",
+"breath": "Lélegezz velem",
+"press": "Nyomd meg a Start gombot",
+"start": "Start",
+"stop": "Stop",
+"ph": [
+"Belégzés",
+"Tartsd bent",
+"Kilégzés",
+"Tartsd ki"
+],
+"bnote": "Belégzés 4 mp, tartsd bent 4 mp, kilégzés 4 mp, tartsd ki 4 mp. Ismételd 4–6-szor.",
+"g_t": "Gyors földelés 5-4-3-2-1",
+"g": [
+"Nevezz meg 5 dolgot, amit látsz.",
+"4 dolgot, amit megérintesz.",
+"3 hangot, amit hallasz.",
+"2 illatot.",
+"1 ízt."
+],
+"h_t": "Mi segít válságban",
+"h": [
+"Hírek csak ellenőrzött forrásból, napi 2–3-szor, nem folyamatosan.",
+"Napirend: étkezés, alvás, egy kis mozgás, akkor is, ha minden más.",
+"Mindenkinek legyen feladata a háztartásban, a gyerekeknek is. A munka megnyugtat.",
+"Hívd fel a szomszédot vagy egy közeli embert. Ha másokon segítesz, magadon is segítesz.",
+"Mondd ki hangosan, mit érzel. A félelem normális reakció, nem kudarc."
+],
+"k_t": "Gyerekekkel",
+"k": "Beszélj egyszerűen és nyugodtan, a korához illően. Nyugtasd meg a gyereket, hogy nem marad egyedül, és hagyd, hogy elmondja, mitől fél. Adj neki kis feladatot (zseblámpa, a saját kis hátizsákja), és tartsd meg a megszokott szokásokat. Óvodásoknak és iskolásoknak játékos anyagok vannak a Nyomtatás részben.",
+"s_t": "Családi jelszó a hangklónozás ellen",
+"s": [
+"A csalók egy rövid felvételből utánozni tudják egy hozzátartozó hangját, és felhívnak, hogy bajban van.",
+"Beszéljetek meg egy titkos szót vagy kérdést, amelyet sehol nem tesztek közzé, és üzenetben sem írtok le.",
+"Ha valaki segítségért hív és pénzt kér, kérdezzetek rá a jelszóra. Nélküle ne küldjetek semmit.",
+"Tegyétek le, és hívjátok vissza egy ismert számon.",
+"Tanítsátok meg a jelszót a gyerekeknek és a nagyszülőknek is. Ha valaki elárulja, cseréljétek le."
+],
+"l_t": "Segélyvonalak, ha nehéz",
+"l_note": "Életveszélyben hívd a 112-t. A segélyvonalak névtelenek és ingyenesek."
+},
+"print": {
+"h1": "Nyomtatás",
+"lead": "Minden anyagot letölthetsz PDF-ként vagy kinyomtathatsz. Az MV SR „Čo robiť v prípade krízy alebo ozbrojeného konfliktu“ (Mit tegyünk válság vagy fegyveres konfliktus esetén) brosúrájára épülnek. A saját adataidat tartalmazók a kalkulátorokból és a tervből töltődnek ki.",
+"mv": "Az MV SR brosúrája (PDF)",
+"pdf": "PDF letöltése",
+"view": "Megjelenítés",
+"html": "Letöltés nyomtatáshoz (HTML)",
+"close": "Előnézet bezárása",
+"prep": "PDF készül…",
+"page": "PDF készül… {n} oldalból {i}.",
+"done": "A PDF elkészült.",
+"fail": "Nem sikerült létrehozni a PDF-et. Próbáld a Megjelenítés gombot, és nyomtass a böngészőből.",
+"na": "A letöltés itt nem működik. Kattints a Megjelenítés gombra, és mentsd PDF-ként a nyomtatással (Ctrl+P).",
+"pages": "{n} oldal A4",
+"hint": "Nyomtass a Ctrl+P vagy Cmd+P billentyűvel (A4, margó nélkül).",
+"items": {
+"kids": [
+"Küldetés: Buď v chille",
+"Játékos kézikönyv alsó és felső tagozatos diákoknak: számok, szirénák, a kis hátizsákom, terv, ha félek, kvíz és oklevél."
+],
+"adult": [
+"Kézikönyv a háztartásnak",
+"Az MV SR ajánlásai saját kiadásban: 6 lépés, készletek, szirénák, óvóhely és kitelepítés, rendkívüli események, áramszünet, elérhetőségek és a saját számaid."
+],
+"onekg": [
+"A4 óvodának",
+"Egy oldal a faliújságra: képes szabályok 3–6 éves gyerekeknek."
+],
+"onezs": [
+"A4 iskolának",
+"Egy oldal az osztályterembe: számok, szirénák, kis hátizsák és teendők 6–12 éves gyerekeknek."
+],
+"onead": [
+"A4 összefoglaló felnőtteknek",
+"Minden lényeges egy oldalon."
+],
+"fam": [
+"Kitölthető családi lap",
+"Biztosítások, energia, szomszédok, orvos, iskola, találkozóhelyek és titkos családi jelszó."
+],
+"wb": [
+"Saját munkafüzetem",
+"A kalkulátoraid alapján: bevásárlólisták, felszerelés, hátizsák és feladatok kipipáláshoz és kiegészítéshez."
+]
+},
+"list_pdf": "Lista letöltése (PDF)"
+},
+"kids": {
+"foot": "Küldetés: Buď v chille",
+"cover1": "Küldetés:",
+"cover2": "Buď v chille!",
+"cover_s": "A kis mentő kézikönyve",
+"agent": "Ügynök:",
+"p2_t": "Szia, én Čili vagyok!",
+"p2_b": "Paprika vagyok, de nem csípek. Nyugodt maradok, akkor is, ha valami történik. Megtanítalak, mit tegyél, ha nincs villany, ha szól a sziréna, vagy ha gyorsan össze kell pakolni. Együtt menni fog!",
+"rules_t": "Az én három aranyszabályom",
+"rules": [
+[
+"Állj meg",
+"Vegyél levegőt, és ne rohangálj fejvesztve."
+],
+[
+"Figyelj",
+"A felnőttekre, a rádióra és a tűzoltók utasításaira."
+],
+[
+"Segíts",
+"A kisebb testvérednek, a kisállatnak, a nagymamának."
+]
+],
+"p2_n": "A válság nem mindig háború. Leggyakrabban áramszünet, víz, vihar vagy árvíz. A jó hír: ha tudod, mit kell tenni, kisebb a félelem.",
+"p3_t": "Számok, amelyeket megjegyzek",
+"p3_112": "Ha életről van szó. Egyenleg nélkül is működik.",
+"n150": "Tűzoltók",
+"n155": "Mentők",
+"n158": "Rendőrség",
+"say_t": "Ha a 112-t hívom, elmondom:",
+"say": [
+"Ki vagyok, és honnan hívok (cím).",
+"Mi történt.",
+"Hány embernek kell segítség.",
+"Nem teszem le, amíg nem mondják."
+],
+"train": "Gyakorlás: Fejből tudod a címedet? Írd ide:",
+"p4_t": "Ha szól a sziréna",
+"p4_l": "A sziréna olyan, mint egy nagy ébresztőóra az egész városnak. A hangjából tudod, mi történik.",
+"s": [
+[
+"Úúú-ííí-úúú (emelkedik és ereszkedik, 2 perc)",
+"Valami történik. Bemegyünk, becsukjuk az ablakokat, és bekapcsoljuk a rádiót."
+],
+[
+"Úúúúúúú hosszan, egyenletesen (6 perc)",
+"Nagy víz jöhet. Feljebb megyünk, nem a pincébe."
+],
+[
+"Úúúú egyenletesen (2 perc)",
+"Vége, már minden rendben. Vagy próba, minden második pénteken 12:00-kor."
+]
+],
+"p4_g": "Játék: Utánozd a szirénát, ami azt jelenti, hogy „valami történik”. Most azt, hogy „vége”. Melyik volt hosszabb?",
+"p5_t": "A kis hátizsákom",
+"p5_l": "Ha gyorsan el kell menni, mindenkinek megvan a saját hátizsákja. Neked is! Pipáld ki, ami már megvan.",
+"b1": [
+"Kulacs vízzel",
+"Valami ennivaló (szelet, kétszersült)",
+"Zseblámpa vagy fejlámpa",
+"Meleg pulóver és sapka",
+"Esőkabát",
+"Tartalék zokni és póló",
+"A kártyám a szüleim telefonszámával"
+],
+"b2": [
+"Kedvenc játék vagy plüss",
+"Könyv vagy zsírkréták",
+"Síp",
+"Nedves törlőkendő",
+"Fogkefe",
+"Kis takaró",
+"Valami, ami megnyugtat"
+],
+"p5_w": "Figyelj: a hátizsákot neked kell elbírnod. Próbálj körbemenni vele a lakásban. Nehéz? Vedd ki, ami nem kell.",
+"draw_bag": "Rajzold ide a hátizsákodat",
+"p6_t": "A családi tervünk",
+"p6_l": "Töltsd ki a szüleiddel együtt.",
+"f": [
+"A nevem:",
+"A címem:",
+"Anya telefonja:",
+"Apa telefonja:",
+"Még valaki, akit hívhatok:"
+],
+"meet": "Ha nem működnek a telefonok, itt találkozunk:",
+"task": "Az én feladatom otthon válságban (pl. odaadom az elemeket, vigyázok a macskára):",
+"secret": "A titkos családi jelszavunkat fejből tudom (nem írom ide):",
+"p6_n": "Tegyétek ki a tervet a hűtőre. Időnként olvassátok el együtt.",
+"p7_t": "Ha félek",
+"p7_b": "Félni normális. A felnőttek és a tűzoltók is félnek néha. Segít, ha beszélünk róla.",
+"bal_t": "Fújd fel a paprikát",
+"bal": "Lélegezz be az orrodon, számolj 4-ig. A pocakod felfúvódik, mint egy paprika. Tartsd bent, 4. Lassan fújd ki a szádon, 4. Még 4-szer.",
+"g_t": "Játék: 5-4-3-2-1",
+"g": "Keress 5 dolgot, amit látsz. 4-et, amit megfoghatsz. 3 hangot. 2 illatot. 1 ízt.",
+"who_t": "Kinek mondhatom el, mit érzek?",
+"who": [
+"Anyának, apának, a nagymamának, a tanító néninek.",
+"Linka detskej istoty (gyermekvonal) 116 111, ingyen, bármikor.",
+"IPčko: chat az ipcko.sk oldalon vagy 0800 500 333."
+],
+"calm": "Rajzold le vagy írd le, mi nyugtat meg:",
+"p8_t": "Kvíz és oklevél",
+"quiz": [
+"Ha nincs villany, gyertyát gyújtok a függöny mellett. Igen / Nem",
+"A 112 egyenleg nélkül is működik. Igen / Nem",
+"Nagy víznél a pincébe bújok. Igen / Nem",
+"A hátizsákomat nekem kell elbírnom. Igen / Nem",
+"Ha félek, jó elmondani valakinek. Igen / Nem"
+],
+"ans": "Helyes válaszok: Nem, Igen, Nem, Igen, Igen.",
+"dip": "OKLEVÉL",
+"dip_s": "kis mentő",
+"dip_g": "kapja:",
+"dip_f": "a Buď v chille küldetés teljesítéséért",
+"date": "Dátum:",
+"sign": "Aláírás:",
+"know": "papír nélkül tudom",
+"escape": "Rajzold le a lakásunkat vagy házunkat, és két kivezető utat:"
+},
+"adult": {
+"foot": "Kézikönyv a háztartásnak",
+"src": "Az MV SR „Čo robiť v prípade krízy alebo ozbrojeného konfliktu“ (Mit tegyünk válság vagy fegyveres konfliktus esetén) brosúrája alapján (minv.sk).",
+"cover_s": "Válsághelyzeti felkészülési kézikönyv a háztartásnak",
+"cover_n": "A Szlovák Belügyminisztérium ajánlásai alapján · kiegészítve a háztartásod számaival",
+"s6_t": "6 lépés válságban",
+"s6": [
+[
+"Maradj nyugodt",
+"Kövesd a hatóságok utasításait, és figyeld a hivatalos figyelmeztetéseket."
+],
+[
+"Biztosítsd az alapokat",
+"Víz, étel, gyógyszerek, elsősegélydoboz."
+],
+[
+"Maradj melegben és biztonságban",
+"Réteges öltözet, a család egy biztonságos szobában, tartalék hőforrás, zárt ajtók és ablakok."
+],
+[
+"Kommunikálj",
+"Tévé, rádió, internet, községi hangosbemondó. Tartsd a kapcsolatot a hozzátartozókkal és a szomszédokkal, ellenőrizd a híreket."
+],
+[
+"Tervezd meg a kitelepítést",
+"Ismerd az útvonalakat és a gyülekezőhelyeket, legyen bepakolva a hátizsák."
+],
+[
+"Segíts másoknak",
+"Nézz rá a családra és a szomszédokra."
+]
+],
+"yours": "A háztartásod: {p}. Készletcél {d} nap, víz napi {w} l, összesen {t} l. Energia napi {k} kcal. A jelenlegi készlet {f} napra elég.",
+"sup_t": "Otthoni készletek",
+"water_t": "Víz",
+"water": [
+"Fejenként napi 3–5 liter, áramszünetben legalább 4 l (2 l ivásra, 2 l főzésre és tisztálkodásra).",
+"Gondolj az állatokra is.",
+"Tiszta, zárt edényekben tárold, hűvös, sötét helyen. Ha kétséges, forrald fel.",
+"A vizet PET-palackban le is fagyaszthatod (hagyj helyet).",
+"Tervezd meg a WC-t és a tisztálkodást arra az esetre, ha napokig nincs víz."
+],
+"food_t": "Étel",
+"food": [
+"Kalóriadús étel, amelyet nem kell főzni és hűteni.",
+"Először a hűtőben lévő ételt edd meg, a fagyasztót ne nyitogasd fölöslegesen.",
+"Áramszünetre legalább 14 napra az egész háztartásnak."
+],
+"buy_t": "Mit vásárolj",
+"buy": [
+"Rizs, tészta, kuszkusz, zabpehely, kétszersült, só",
+"Burgonya, sárgarépa, káposzta",
+"Konzervek: paradicsom, zöldség, gyümölcs, készételek",
+"Hús- és halkonzerv, csicseriborsó, bab, lencse",
+"Olaj, mogyoróvaj, diófélék",
+"Lekvár, méz, csokoládé, szeletek, aszalt gyümölcs",
+"Tea, kávé, tartós vagy szójatej",
+"Gyerekeknek: pépek, tápszer",
+"Állateledel"
+],
+"med_t": "Gyógyszerek és iratok",
+"med": [
+"Elsősegélydoboz, rendszeres gyógyszerek, láz- és fájdalomcsillapító. Ellenőrizd a dátumokat, gyerekektől elzárva tárold.",
+"Iratok és egészségbiztosítási kártya, lefényképezve a mobilon is.",
+"Készpénz kisebb címletekben, kb. a szokásos heti kiadások kétszerese.",
+"Fontos számok papíron."
+],
+"sh_t": "Szirénák és óvóhely",
+"how_t": "Hogyan húzódj fedezékbe",
+"how": [
+"Általános veszély: biztonságos hely, pince vagy zárt szoba.",
+"Vízveszély: magasabban fekvő hely.",
+"Veszélyes anyag: csukd be és tömítsd az ablakokat, ajtókat, szellőzőket."
+],
+"room_t": "Óvószoba",
+"room": [
+"Belső szoba a földszinten vagy az alagsorban.",
+"Tömítsd az ablakokat és ajtókat, kapcsold ki a szellőzést.",
+"Vegyi szivárgáskor soha ne a pincében vagy mélyen fekvő helyen."
+],
+"ev_t": "Kitelepítés",
+"before": "Előtte",
+"before_l": [
+"Ismerd a kitelepítési útvonalakat, legyen bepakolva a hátizsák.",
+"Kövesd a hivatalos oldalakat, a tévét és a rádiót.",
+"Beszéljetek meg találkozóhelyet és tartalék kapcsolattartási módot."
+],
+"during": "Közben",
+"during_l": [
+"Segíts a gyerekeknek, az időseknek és a fogyatékossággal élőknek.",
+"Zárd el a gázt, a vizet és az áramot. Zárd be az ajtót.",
+"Árvíznél vidd az értékeket minél magasabbra.",
+"Kövesd a rendőrség és a tűzoltók utasításait, kerüld az elárasztott és összeomlott helyeket."
+],
+"after": "Utána",
+"after_l": [
+"Regisztrálj a hatóságoknál.",
+"Csak utasításra térj haza.",
+"Fényképezd le a károkat, és keresd meg a biztosítót."
+],
+"bag_t": "Kitelepítési csomag",
+"bag_lim": "Határ: felnőtt 25 kg, gyerek 15 kg, plusz 5 kg kézipoggyász.",
+"bag": [
+"Iratok, pénz, kártyák",
+"Gyógyszerek és gyógyászati segédeszközök",
+"Étel és víz 2–3 napra",
+"Higiénia",
+"Zseblámpa",
+"Takaró vagy hálózsák",
+"Tartalék fehérnemű, ruha, cipő, esőkabát",
+"Címke névvel, címmel és telefonszámmal"
+],
+"bag_y": "A háztartásodnál: a hátizsák {b} %-a bepakolva. Találkozóhely:",
+"em_t": "Rendkívüli események",
+"em": [
+[
+"Árvíz",
+"Csukd be az ablakokat, kapcsold le az áramot, zárd el a vizet és a gázt. Ne hajts elárasztott úton. Menj magasabbra, és biztonságos helyről hívd a 112-t."
+],
+[
+"Földcsuszamlás",
+"Felhőszakadáskor figyeld a fák recsegését és a talaj mozgását. Menj ki a csuszamlás útjából, és magasabbra."
+],
+[
+"Földrengés",
+"Maradj, ahol vagy. Teherhordó fal mellett vagy asztal alatt, távol az ablakoktól. Ne használj liftet és nyílt lángot."
+],
+[
+"Vihar és hó",
+"Maradj bent, rögzítsd az ablakokat és a szabadon lévő tárgyakat. Ne parkolj fák alatt. Autózz kevesebbet."
+],
+[
+"Fagy és hőség",
+"Réteges öltözet, kevesebb idő kint. Hőségben árnyék, sok folyadék, gyereket vagy állatot soha ne hagyj az autóban."
+],
+[
+"Tűz",
+"Jelentsd a 150-en vagy a 112-n biztonságos helyről. Ha biztonságos, olts. Zárd el a gázt és az áramot, figyelmeztesd a többieket."
+],
+[
+"Vegyi szivárgás",
+"Gyorsan hagyd el a helyet, húzódj be egy tömített szobába, kapcsold ki a szellőzést és a gázt, védd a légzésedet. Ne a pincében."
+],
+[
+"Sugárbaleset",
+"Belső szoba, csukott ablakok. A kinti ruhát tedd zsákba, zuhanyozz le. Kitelepítés csak utasításra."
+],
+[
+"Fegyveres támadás",
+"Menekülj, ha tudsz, némítsd le a mobilt. Ha nem, bújj el, zárkózz be, maradj távol az ablakoktól. Hívd a 158-at vagy a 112-t."
+],
+[
+"Gyanús tárgy",
+"Ne érintsd meg, ne nyisd ki. Hagyd el a helyet, moss kezet, hívd a 158-at vagy a 112-t."
+]
+],
+"bo_t": "Áramszünet",
+"have_t": "Legyen otthon",
+"have": [
+"Étel és ital legalább 14 napra, víz fejenként napi 4 l",
+"LED-lámpák, fejlámpa, tartalék elemek",
+"Gyertyák és öngyújtó, óvatosan",
+"Gáz- vagy szeszfőző, grill kint",
+"Elemes rádió (autórádió is)",
+"Elsősegélydoboz és gyógyszerek",
+"Készpénz",
+"Higiénia: szappan, vécépapír, fertőtlenítő, zsákok",
+"Meleg ruha, takarók, hálózsákok",
+"Tűzoltó készülék"
+],
+"warm_t": "Hogyan maradj melegben",
+"warm": [
+"Réteges öltözet.",
+"Mindenki egy szobában, tömítsd az ablakokat és ajtókat, takard le a padlót.",
+"A tartalék hőforrást biztonságosan használd, és szellőztess.",
+"Lefekvés előtt oltsd el a gyertyákat."
+],
+"bo_y": "A háztartásodnak: {w} l víz 14 napra, {k} kcal étel. Fűtés: {h}.",
+"ct_t": "Elérhetőségek és lelki jóllét",
+"ours": "Elérhetőségeink",
+"c1": "1. elérhetőség:",
+"away": "Városon kívül:",
+"meet": "Találkozó:",
+"hard": "Ha nehéz",
+"info_t": "Tájékozódás",
+"info": [
+"Csak hivatalos forrásokra hagyatkozz, megosztás előtt ellenőrizd.",
+"minv.sk, shmu.sk, Civilná ochrana & 112 a Facebookon.",
+"A gyerekekkel beszélj egyszerűen és nyugodtan, nyugtasd meg őket, hogy nem maradnak egyedül.",
+"Beszéljetek meg családi jelszót a klónozott hangú csalások ellen."
+],
+"breath": "4-4-4-4 légzés: belégzés 4 mp, tartsd bent 4 mp, kilégzés 4 mp, tartsd ki 4 mp. A nyugodt fej jobban dönt.",
+"iodine": "Jódtabletta: az atomerőművek környékén (kb. 20 km-re Bohunicétól és Mochovcétól) a községek kiosztják a háztartásoknak. Csak a hatóságok utasítására vedd be."
+},
+"one": {
+"kg_t": "Čili tanácsai",
+"kg_s": "Óvodásoknak: mit tegyél, ha valami történik",
+"kg": [
+[
+"Ha valami szól vagy elalszik a villany, egy felnőtthöz megyek.",
+"circle"
+],
+[
+"A segélyhívó szám 112. Egy, egy, kettő.",
+"square"
+],
+[
+"Tudom a nevemet, a címemet és anyukám vagy apukám nevét.",
+"triangle"
+],
+[
+"Idegennel sehová nem megyek.",
+"circle"
+],
+[
+"Ha füst van, lent, a föld közelében megyek ki.",
+"square"
+],
+[
+"Nagy víznél nem a pincébe megyek, hanem fel.",
+"triangle"
+],
+[
+"Ha félek, felfújom a paprikát: be, ki.",
+"circle"
+],
+[
+"A játékom és a kártyám velem jön.",
+"square"
+]
+],
+"kg_n": "Óvónőknek és szülőknek: nézzétek át a képeket a gyerekekkel, gyakoroljátok a nevüket, a címüket és a terem elhagyását.",
+"zs_t": "Buď v chille az iskolában",
+"zs_s": "6–12 éves diákoknak",
+"zs_nums": "Segélyhívó számok",
+"zs_sir": "Szirénák",
+"zs_sir_l": [
+"Hullámzó hang 2 percig: bemegyünk, ablakot becsukni, figyelni.",
+"Egyenletes hang 6 percig: víz, feljebb megyünk.",
+"Egyenletes hang 2 percig: vége vagy próba."
+],
+"zs_do": "Az iskolában ezt teszem",
+"zs_do_l": [
+"Figyelek a tanárra, és megyek az osztállyal.",
+"Nem megyek vissza a holmimért.",
+"Tűznél a jelzések mentén megyek ki, nem lifttel.",
+"A gyülekezőhelyen jelentkezem."
+],
+"zs_bag": "A kis hátizsákom",
+"zs_bag_l": [
+"víz",
+"étel",
+"zseblámpa",
+"pulóver",
+"kártya a szülők telefonszámával",
+"játék"
+],
+"zs_calm": "Ha félek",
+"zs_calm_l": [
+"Belégzés 4-ig, kilégzés 4-ig.",
+"Elmondom egy felnőttnek.",
+"Linka detskej istoty (gyermekvonal) 116 111."
+],
+"zs_card": "Vágd ki: az én kártyám",
+"zs_card_f": [
+"Név:",
+"Szülő telefonja:",
+"Itt találkozunk:"
+],
+"ad_t": "Buď v chille · összefoglaló egy oldalon",
+"ad_s": "A háztartás válsághelyzeti felkészültsége az MV SR szerint",
+"ad_blocks": [
+[
+"Víz",
+"Fejenként napi 4 l (2 l ivásra, 2 l főzésre és tisztálkodásra). Cél: 14 nap. Hűvös, sötét helyen tárold."
+],
+[
+"Étel",
+"Hűtés nélkül tárolható étel 14 napra. Főző és kartusok, konzervnyitó."
+],
+[
+"Gyógyszerek",
+"Elsősegélydoboz, saját gyógyszerek 14 napra, receptek papíron."
+],
+[
+"Fény és hírek",
+"Mindenkinek fejlámpa, elemek, elemes rádió, powerbank."
+],
+[
+"Meleg",
+"Egy meleg szoba, takarók, hálózsákok, tömített ablakok. CO-érzékelő."
+],
+[
+"Pénz és iratok",
+"Készpénz kisebb címletekben, iratmásolatok, elérhetőségek papíron."
+],
+[
+"Hátizsák",
+"Iratok, víz és étel 3 napra, gyógyszerek, fény, ruha, takaró. Felnőtt 25 kg, gyerek 15 kg."
+],
+[
+"Terv",
+"2 találkozóhely, elérhetőség a városon kívül, a víz, a gáz és az áram elzárói, családi jelszó."
+]
+],
+"ad_sir": "Szirénák: hullámzó 2 perc = húzódj fedezékbe és figyelj · egyenletes 6 perc = víz, menj magasabbra · egyenletes 2 perc = vége.",
+"ad_y": "A háztartásod: víz napi {w} l, {d} napra {t} l, étel napi {k} kcal."
+},
+"fam": {
+"t": "Családi lap",
+"s": "Töltsétek ki tollal, tegyétek ki a hűtőre, egy másolatot pedig a hátizsákba. Évente frissítsétek.",
+"warn": "Ide soha ne írjatok jelszót, PIN-kódot vagy teljes bankkártyaszámot.",
+"members": "A háztartás tagjai",
+"mh": [
+"Név",
+"Szül. dátum",
+"Vércsop.",
+"Allergia, gyógyszer",
+"Mobil"
+],
+"ins": "Biztosítás",
+"ins_h": [
+"Fajta",
+"Biztosító",
+"Szerződés- / biztosítotti szám",
+"Telefon (kárbejelentés)"
+],
+"ins_r": [
+"Egészség",
+"Lakás / ingatlan",
+"Autó (kötelező / casco)",
+"Élet / baleset"
+],
+"util": "Energia és szolgáltatások",
+"util_h": [
+"Szolgáltatás",
+"Szolgáltató",
+"Mérő / fogyasztási hely sz.",
+"Hibabejelentő"
+],
+"util_r": [
+"Áram",
+"Gáz",
+"Víz",
+"Internet / mobil"
+],
+"near": "Szomszédok és környék",
+"near_h": [
+"Név",
+"Lakás / ház",
+"Telefon"
+],
+"imp": "Fontos elérhetőségek",
+"imp_r": [
+"Háziorvos",
+"Gyermekorvos",
+"Gyógyszertár",
+"Állatorvos",
+"Iskola / óvoda",
+"Ki hozza el a gyerekeket, ha mi nem tudjuk",
+"Munkahely (1. felnőtt)",
+"Munkahely (2. felnőtt)",
+"Elérhetőség a régión kívül",
+"Községi hivatal és a legközelebbi óvóhely",
+"Házkezelő",
+"Bank (kártyaletiltás)",
+"Mobilszolgáltató"
+],
+"meet": "Találkozóhelyek",
+"meet_r": [
+"A ház közelében",
+"A környéken kívül",
+"A városon kívül"
+],
+"secret": "Titkos családi jelszó",
+"secret_s": "Ne írjátok ide a jelszót, ha a lap jól látható helyen lóg. Csak egy utalást írjatok, amelyet csak ti értetek.",
+"secret_f": "Utalás a jelszóra:",
+"secret_c": "Ellenőrző kérdés (tartalék):",
+"misc": "Egyéb",
+"misc_r": [
+"Az autó rendszáma, assistance szolgáltatás",
+"Hol vannak az elzárók (víz, gáz, biztosíték)",
+"Hol van a hátizsák és a készlet",
+"Hol vannak az iratmásolatok"
+],
+"secret_y": "Van megbeszélt családi jelszavunk:  ☐ igen   ☐ nem",
+"upd": "Frissítve:",
+"sign": "Aláírás:"
+},
+"wb": {
+"t": "Saját munkafüzetem",
+"s": "Személyre szabva: {d}. Pipálj, írj bele, vidd magaddal vásárolni.",
+"p1": "A háztartásom",
+"goal": "Cél: készlet {d} napra, víz napi {w} l (összesen {t} l), energia napi {k} kcal.",
+"now": "Ma a készlet {f} napra elég. Felmérés: {a}.",
+"noa": "nincs kitöltve",
+"shop": "Élelmiszer-bevásárlólista",
+"nobuy": "A készletkalkulátorban nincs semmi a bevásárlólistán. Írd ide, mit szeretnél venni:",
+"price": "Ár",
+"gear": "Hiányzó felszerelés",
+"nogear": "A felszerelés teljes. Írd ide, mit szeretnél még pótolni:",
+"bag": "Menekülőcsomag",
+"steps": "Feladataim a felmérésből",
+"done": "Elvégezve",
+"plan": "Írd be a tervbe",
+"notes": "Jegyzetek",
+"check": "Ellenőrzések egész évre",
+"months": [
+"Jan",
+"Feb",
+"Már",
+"Ápr",
+"Máj",
+"Jún",
+"Júl",
+"Aug",
+"Szep",
+"Okt",
+"Nov",
+"Dec"
+]
+},
+"news": {
+"h1": "Hírek és archívum",
+"lead": "Hasznos hírek válogatása szlovák, európai és világszintű intézményektől: figyelmeztetések, kiesések, egészség, csalások, katasztrófák. A forrást mindig megnyithatod egy kattintással.",
+"search": "Keresés a hírekben",
+"all": "Minden",
+"sk": "Szlovákia",
+"eu": "Európa",
+"world": "Világ",
+"src": "Források",
+"why": "Miért",
+"none": "Nincs találat.",
+"upd": "Pillanatkép: {d}. Az oldal magától nem tud idegen weboldalakat letölteni, ezért a hírek frissítéskor újulnak meg.",
+"fail": "Nem sikerült betölteni a híreket.",
+"rss": "RSS",
+"web": "Web",
+"topic": {
+"počasie": "Időjárás",
+"zdravie": "Egészség",
+"kyber": "Kiber és csalások",
+"civilná ochrana": "Polgári védelem",
+"katastrofy": "Katasztrófák",
+"energia": "Energia"
+},
+"topic_l": "Téma"
+},
+"nomad": {
+"h1": "Offline könyvtár: Project NOMAD",
+"lead": "A Project NOMAD (Node for Offline Media, Archives, and Data) ingyenes, nyílt forráskódú szerver, amelyet a saját számítógépedre telepítesz. A tartalom letöltése után internet nélkül működik: offline Wikipédia és egészségügyi kézikönyvek, tanfolyamok, térképek és opcionálisan helyi MI. Böngészőből kezeled, az otthoni hálózat bármely eszközéről. Licenc: Apache 2.0, szerző: Crosstalk Solutions.",
+"repo": "Tároló a GitHubon",
+"guide": "Hivatalos útmutató (EN)",
+"what": "Mit tartalmaz",
+"w": [
+"Információs könyvtár (Kiwix): offline Wikipédia, egészségügyi kézikönyvek, e-könyvek",
+"MI-asszisztens (Ollama + Qdrant): chat, dokumentumfeltöltés, szemantikus keresés",
+"Oktatás (Kolibri): Khan Academy-kurzusok haladáskövetéssel",
+"Offline térképek (ProtoMaps)",
+"Adateszközök (CyberChef) és jegyzetek (FlatNotes)",
+"További alkalmazások katalógusa, benchmark, beállítási varázsló"
+],
+"need": "Mi kell hozzá",
+"th": [
+"",
+"Minimum",
+"MI-hez"
+],
+"tr": [
+[
+"Processzor",
+"2 GHz, 2 mag",
+"Ryzen 7 / Core i7"
+],
+[
+"RAM",
+"4 GB",
+"32 GB"
+],
+[
+"Lemez",
+"5 GB (számolj 10 GB-tal)",
+"250 GB SSD"
+],
+[
+"Videókártya",
+"nem kell",
+"NVIDIA RTX 3060 vagy jobb"
+]
+],
+"os": "Rendszer",
+"os_v": "Ubuntu 26.04 LTS (24.04 LTS, Debian 12 is)",
+"hw": "Hivatalosan csak x86 PC (régi, gamer vagy mini PC). A Raspberry Pi, az ARM, a macOS és a virtuális gépek hivatalosan nem támogatottak. Windows: közösségi útmutató WSL2-vel. Internet csak a telepítéshez és a tartalom letöltéséhez kell. A teljes Wikipédia képekkel és a Khan Academy elfér egy 1 TB-os lemezen.",
+"steps_t": "Telepítés lépésről lépésre",
+"st": [
+[
+"Töltsd le az Ubuntu Desktopot",
+"Az ubuntu.com oldalról, ajánlott a 26.04 LTS (kb. 6 GB)."
+],
+[
+"Készíts bootolható USB-kulcsot",
+"Rufus (Windows) vagy balenaEtcher. A kulcs tartalma törlődik."
+],
+[
+"Bootolj az USB-ről",
+"Indításkor Delete vagy F2, a Boot menüben tedd az USB-t az első helyre. Figyelem: a cél-PC lemeze törlődik."
+],
+[
+"Telepítsd az Ubuntut",
+"Interactive installation, Default apps, pipáld be a harmadik féltől származó grafikus és Wi-Fi illesztőprogramokat, Erase disk and install Ubuntu."
+],
+[
+"Frissítsd a rendszert",
+"Nyisd meg a Terminált (Ctrl+Alt+T):"
+],
+[
+"Opcionálisan kapcsold be az SSH-t",
+"Másik számítógépről való kezeléshez:"
+],
+[
+"Telepítsd a NOMAD-ot",
+"Egyetlen parancs a tároló README fájljából:"
+],
+[
+"Nyisd meg a Command Centert",
+"Azon a gépen a böngészőben http://localhost:8080, a hálózat más eszközéről http://IP-ADRESA:8080."
+],
+[
+"Easy Setup",
+"Válaszd ki az alkalmazásokat (könyvtár, oktatás, MI), a térképrégiókat (akár pár GB), az MI-modelleket és a Wikipédia terjedelmét. Figyeld a szabad lemezhely jelzőjét, és kattints a Complete Setup gombra. A letöltés sokáig tarthat."
+]
+],
+"done": "Kész. Az egész kb. egy óra a letöltéssel együtt. Ha NVIDIA kártyánál megakad a logó, válaszd a „safe graphics” lehetőséget.",
+"sec": "Biztonság: a NOMAD-nak nincs bejelentkezése. Soha ne tedd elérhetővé az internetről. Ha a hálózaton mások is hozzáférnek, a szerzők azt ajánlják, hogy tegyél elé Caddyt névvel és jelszóval (projectnomad.us/install/caddy).",
+"adm": "A szerver kezelése",
+"a": [
+"Indítás",
+"Leállítás",
+"A Command Center frissítése (az alkalmazások a felületen frissülnek)",
+"Eltávolítás (visszafordíthatatlan)"
+],
+"src": "Forrás: a Crosstalk-Solutions/project-nomad tároló README fájlja és a hivatalos útmutató a projectnomad.us oldalon. Az adatok 2026 decemberi állapotot tükröznek, telepítés előtt ellenőrizd az aktuális verziót."
+},
+"data": {
+"h1": "Mentés és adatvédelem",
+"lead": "Minden, amit kitöltesz, csak ebben a böngészőben tárolódik. Sehová nem küldjük, nincsenek fiókok és nincs analitika. A mentést letöltheted vagy kimásolhatod, és beillesztheted egy másik eszközön.",
+"dl": "Mentés letöltése (JSON)",
+"cp": "Mentés másolása",
+"reset": "Minden törlése",
+"reset_q": "Biztosan törlöd az összes adatot ebben a böngészőben? Nem vonható vissza.",
+"reset_ok": "Minden törölve.",
+"restore": "Visszaállítás mentésből",
+"paste": "Ide illeszd be a mentés tartalmát",
+"imp": "Visszaállítás",
+"file": "Fájl betöltése",
+"big": "A fájl túl nagy egy mentéshez.",
+"ok": "Mentés visszaállítva.",
+"bad": "Ez nem érvényes Buď v chille mentés."
+}
+}
