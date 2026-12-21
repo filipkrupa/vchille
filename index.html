@@ -16,12 +16,15 @@
 @font-face{font-family:"Atkinson Hyperlegible Next";src:url(fonts/AtkinsonHyperlegibleNext-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Atkinson Hyperlegible Next";src:url(fonts/AtkinsonHyperlegibleNext-Bold.woff2) format("woff2");font-weight:600 700;font-display:swap}
 @font-face{font-family:"Atkinson Hyperlegible Next";src:url(fonts/AtkinsonHyperlegibleNext-ExtraBold.woff2) format("woff2");font-weight:800 900;font-display:swap}
+@font-face{font-family:"Noto Sans Devanagari";src:url(fonts/NotoSansDevanagari-400.woff2) format("woff2");font-weight:400 500;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20B9,U+25CC,U+A8E0-A8FF;font-display:swap}
+@font-face{font-family:"Noto Sans Devanagari";src:url(fonts/NotoSansDevanagari-700.woff2) format("woff2");font-weight:600 700;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20B9,U+25CC,U+A8E0-A8FF;font-display:swap}
+@font-face{font-family:"Noto Sans Devanagari";src:url(fonts/NotoSansDevanagari-800.woff2) format("woff2");font-weight:800 900;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20B9,U+25CC,U+A8E0-A8FF;font-display:swap}
 @font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-400.woff2) format("woff2");font-weight:400 500;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}@font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-700.woff2) format("woff2");font-weight:600 700;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}@font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-800.woff2) format("woff2");font-weight:800 900;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}
 :root{color-scheme:light dark;
 /* Buď v chille – dizajnový systém (jeden zdroj pravdy) */
 --red:#c8102e;--yel:#f2b705;--blu:light-dark(#0b4f8a,#3b7fd0);--grn:#2e7d32;--on:#101418;
 --bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#f4f2ee);--mut:light-dark(#555,#b5b0a8);--line:light-dark(#101418,#f4f2ee);--soft:light-dark(#f1efea,#1e1e1e);--card:light-dark(#ffffff,#191919);
---ff:"Atkinson Hyperlegible Next","Golos Text","Noto Sans Devanagari","Noto Sans Georgian",system-ui,sans-serif;
+--ff:"Atkinson Hyperlegible Next","Golos Text","Noto Sans Devanagari","Noto Sans Devanagari","Noto Sans Georgian",system-ui,sans-serif;
 --t1:14px;--t2:16px;--t3:18px;--t4:21px;--t5:28px;--t6:clamp(30px,5.4vw,40px);--t7:clamp(31px,8.4vw,60px);
 --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:72px;
 --bw:2px;--bar:60px;--tab:64px;--ease:cubic-bezier(.2,.8,.2,1);--dur:240ms}
@@ -797,7 +800,7 @@ async function makePdf(k){
 function detectLang(){try{const s=localStorage.getItem(LKEY);if(s&&LANGS.some(l=>l[0]===s))return s}catch(e){}const list=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'sk']).map(x=>String(x).toLowerCase());for(const x of list){const p=x.split('-')[0];if(['rom','rmy','rmc','rmn'].includes(p))return 'rom';if(LANGS.some(l=>l[0]===p))return p;if(['be','rue'].includes(p))return 'uk'}return 'sk'}
 async function fetchJson(u){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json()}
 let fontsAdded={};
-function needFont(code){const m={hi:'Noto+Sans+Devanagari',ka:'Noto+Sans+Georgian'}[code];if(!m||fontsAdded[m])return;fontsAdded[m]=1;const l=document.createElement('link');l.rel='stylesheet';l.href=`https://fonts.googleapis.com/css2?family=${m}:wght@400;600;700;800&display=swap`;document.head.appendChild(l)}
+function needFont(code){const m={ka:'Noto+Sans+Georgian'}[code];if(!m||fontsAdded[m])return;fontsAdded[m]=1;const l=document.createElement('link');l.rel='stylesheet';l.href=`https://fonts.googleapis.com/css2?family=${m}:wght@400;600;700;800&display=swap`;document.head.appendChild(l)}
 async function setLang(code){
   if(!LANGS.some(l=>l[0]===code))code='sk';
   let pack=SK;if(code!=='sk'){try{pack=merge(SK,await fetchJson(`i18n/${code}.json`))}catch(e){pack=SK;code='sk'}}
