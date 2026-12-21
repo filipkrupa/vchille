@@ -85,6 +85,8 @@ def parse(xml_bytes, src):
         title = clean(it["title"], 200)
         if not title or not it["date"]:
             continue
+        if src["id"] == "gdacs" and title.lower().startswith("green"):
+            continue  # zelené výstrahy GDACS sú nízka závažnosť, len šum
         url = it["url"] if good_url(it["url"]) else src.get("url", "")
         items.append({"src": src["id"], "title": title, "date": it["date"],
                       "url": url, "sum": clean(it["sum"], 280), "auto": True})
