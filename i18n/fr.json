@@ -43,6 +43,7 @@
 "footer_t": "Projet indépendant et gratuit. Ce n’est pas un site officiel de l’État. Les consignes des autorités passent en premier.",
 "footer_mv": "Brochure MV SR",
 "footer_shmu": "Alertes SHMÚ",
+"footer_by": "Créé par",
 "persons": "Personnes : {n}",
 "animals": "Animaux : {n}",
 "days_goal": "objectif {d} jours",

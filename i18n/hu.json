@@ -43,6 +43,7 @@
 "footer_t": "Független, ingyenes projekt. Nem az állam hivatalos oldala. A hatóságok utasításai az elsők.",
 "footer_mv": "Az MV SR brosúrája",
 "footer_shmu": "SHMÚ figyelmeztetések",
+"footer_by": "Készítette:",
 "persons": "Személyek: {n}",
 "animals": "Állatok: {n}",
 "days_goal": "cél: {d} nap",

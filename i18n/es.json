@@ -43,6 +43,7 @@
 "footer_t": "Proyecto independiente y gratuito. No es una web oficial del Estado. Las indicaciones de las autoridades tienen prioridad.",
 "footer_mv": "Folleto del MV SR",
 "footer_shmu": "Alertas del SHMÚ",
+"footer_by": "Creado por",
 "persons": "Personas: {n}",
 "animals": "Animales: {n}",
 "days_goal": "meta {d} días",
