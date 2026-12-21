@@ -123,7 +123,13 @@
 "j3_s": "Alcanzan para {f} de {d} días",
 "done": "Hecho",
 "more_t": "Más herramientas",
-"src_open": "Abrir la fuente"
+"src_open": "Abrir la fuente",
+"now_t": "¿Está pasando ahora mismo?",
+"now1": "Peligro de muerte, incendio o lesión: llama al 112. La llamada es gratuita y también se puede enviar un SMS.",
+"now2": "Ha sonado la sirena: entra, cierra ventanas y puertas, enciende la radio o la TV y espera instrucciones.",
+"now3": "Respira despacio. Primero seguridad y calor, luego agua y después comida.",
+"now_sir": "Qué significan las sirenas",
+"now_calm": "Calmarse"
 },
 "hh": {
 "h1": "Tu hogar",

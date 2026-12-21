@@ -123,7 +123,13 @@
 "j3_s": "Vystačia na {f} z {d} dní",
 "done": "Hotovo",
 "more_t": "Ďalšie nástroje",
-"src_open": "Otvoriť zdroj"
+"src_open": "Otvoriť zdroj",
+"now_t": "Deje sa to práve teraz?",
+"now1": "Ohrozenie života, požiar alebo úraz: volaj 112. Hovor je zadarmo, dá sa poslať aj SMS.",
+"now2": "Zaznela siréna: choď dovnútra, zatvor okná a dvere, zapni rádio alebo TV a čakaj na pokyny.",
+"now3": "Dýchaj pomaly. Najprv bezpečie a teplo, potom voda, až potom jedlo.",
+"now_sir": "Čo znamenajú sirény",
+"now_calm": "Upokoj sa"
 },
 "hh": {
 "h1": "Tvoja domácnosť",

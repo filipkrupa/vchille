@@ -123,7 +123,13 @@
 "j3_s": "Vystačí na {f} z {d} dní",
 "done": "Hotovo",
 "more_t": "Další nástroje",
-"src_open": "Otevřít zdroj"
+"src_open": "Otevřít zdroj",
+"now_t": "Děje se to právě teď?",
+"now1": "Ohrožení života, požár nebo úraz: volej 112. Hovor je zdarma, na Slovensku lze poslat i SMS.",
+"now2": "Zazněla siréna: jdi dovnitř, zavři okna a dveře, zapni rádio nebo TV a čekej na pokyny.",
+"now3": "Dýchej pomalu. Nejdřív bezpečí a teplo, pak voda, až potom jídlo.",
+"now_sir": "Co znamenají sirény",
+"now_calm": "Uklidni se"
 },
 "hh": {
 "h1": "Tvoje domácnost",

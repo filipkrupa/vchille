@@ -2,6 +2,8 @@
 <html lang="sk">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script>if(/^(www\.)?vchille\.sk$|^localhost$|^127\.0\.0\.1$|\.github\.io$/.test(location.hostname)){const m=document.createElement('meta');m.httpEquiv='Content-Security-Policy';m.content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";document.head.prepend(m)}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='58' fill='%23c8102e'/%3E%3Cpath d='M62 24c17 0 28 12 28 28 0 14-7 22-14 29-6 6-8 12-10 19-2 8-12 12-20 7-4-3-4-8 1-11 6-4 8-9 7-16-1-6-6-10-11-16-5-6-7-12-6-19 2-13 12-21 25-21z' fill='white'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#101418">
@@ -180,7 +182,7 @@ footer{border-top:3px solid var(--line);padding:28px 0 40px;margin-top:20px}foot
 <dialog id="dlg"><p id="dlg-t"></p><p><button class="btn r" id="dlg-y" type="button">OK</button> <button class="btn" id="dlg-n" type="button">×</button></p></dialog>
 
 <style>
-.a4{--pi:#1b1f24;--pm:#4a525a;--pr:#6b737b;--pt:#eef1f4;--pa:#c8102e;width:794px;min-height:1123px;background:#fff;color:var(--pi);position:relative;font-family:"Atkinson Hyperlegible Next","Golos Text","Noto Sans Devanagari","Noto Sans Georgian",Arial,sans-serif;font-size:16px;line-height:1.5;letter-spacing:.012em;word-spacing:.06em;text-align:left;hyphens:manual;padding:60px 60px 92px;margin:0 auto 24px;box-shadow:0 0 0 1px #cfd4d9;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+/*P{*/.a4{--pi:#1b1f24;--pm:#4a525a;--pr:#6b737b;--pt:#eef1f4;--pa:#c8102e;width:794px;min-height:1123px;background:#fff;color:var(--pi);position:relative;font-family:"Atkinson Hyperlegible Next","Golos Text","Noto Sans Devanagari","Noto Sans Georgian",Arial,sans-serif;font-size:16px;line-height:1.5;letter-spacing:.012em;word-spacing:.06em;text-align:left;hyphens:manual;padding:60px 60px 92px;margin:0 auto 24px;box-shadow:0 0 0 1px #cfd4d9;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .a4 *{font-style:normal}.a4 .in{overflow-wrap:break-word}
 .a4 h1{font-size:46px;line-height:1.1;font-weight:800;margin:0 0 16px;letter-spacing:0}
 .a4 h2{font-size:30px;line-height:1.2;font-weight:800;margin:0 0 14px;letter-spacing:0}
@@ -230,14 +232,17 @@ footer{border-top:3px solid var(--line);padding:28px 0 40px;margin-top:20px}foot
 @page{size:A4;margin:16mm 16mm 18mm}
 .a4{width:auto;min-height:0;padding:0;margin:0;box-shadow:none;break-after:page}.a4:last-child{break-after:auto}.a4 .ft{display:none}
 .a4.full .in{min-height:252mm}.a4.sig{min-height:263mm;padding:8mm}.a4.sig .in{min-height:247mm}}
+.a4.one .p-2{gap:10px 24px}.a4.one .p-num{padding:5px 0}.a4.one .p-hd{margin-bottom:14px;padding-bottom:10px}.a4.one .p-box{margin-bottom:10px}.a4.one .p-left{padding-top:2px;padding-bottom:2px}.a4.one h3{margin-bottom:4px}.a4.one .p-lead{margin-bottom:12px!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}/*}P*/
 /* čitateľnosť: dyslexia, slabozrakí (BDA Style Guide, WCAG 1.4.12) */
 em,i,cite{font-style:normal;font-weight:700}p,li,td,dd{text-align:left}
 .readset{padding:4px 16px 20px;display:grid;gap:8px}.readset h3{font-size:var(--t3);margin:8px 0 2px}.readset .btn{justify-content:flex-start;width:100%}.readset .btn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.readset .btn[aria-pressed=true]::after{content:" ✓";margin-left:auto}
 html.widesp body{letter-spacing:.06em;word-spacing:.16em;line-height:1.85}html.widesp p,html.widesp li{margin-bottom:1em}html.widesp h1,html.widesp h2,html.widesp h3{letter-spacing:.02em;line-height:1.3}
 html.calmbg{--bg:light-dark(#f8f5ec,#101418);--card:light-dark(#fffdf6,#191919);--soft:light-dark(#efe9da,#1e1e1e)}
 .prev .pv{flex-direction:column}.prev .pv .mini{flex:none;height:210px;aspect-ratio:auto;border-right:0;border-bottom:var(--bw) solid var(--line)}
-.a4.one .p-2{gap:10px 24px}.a4.one .p-num{padding:5px 0}.a4.one .p-hd{margin-bottom:14px;padding-bottom:10px}.a4.one .p-box{margin-bottom:10px}.a4.one .p-left{padding-top:2px;padding-bottom:2px}.a4.one h3{margin-bottom:4px}.a4.one .p-lead{margin-bottom:12px!important}
 h1,h2{overflow-wrap:break-word;hyphens:auto}
+.nowbox{border:2px solid var(--ink);border-left:8px solid var(--red);padding:var(--s4) var(--s4) var(--s3);margin:var(--s5) 0;background:var(--card)}.nowbox h2{font-size:var(--t5,24px);margin:0 0 var(--s3)}.nowbox ol{list-style:none;margin:0;padding:0;display:grid;gap:var(--s3)}.nowbox li{display:flex;gap:var(--s3);align-items:center}.nowbox .n112{flex:none;display:grid;place-items:center;min-width:64px;height:48px;background:var(--red);color:#fff;font-weight:800;font-size:22px;text-decoration:none}.nowbox .ni{flex:none;width:64px;display:grid;place-items:center}.nowbox .ni svg{width:28px;height:28px}.nowa{display:flex;flex-wrap:wrap;gap:var(--s2);margin:var(--s4) 0 0}
+@media (max-width:700px){.heroA .mk{display:none}}
 #printroot{display:none}
 </style>
 <style>
@@ -445,6 +450,7 @@ function renderNav(){const cur=route();const ac=h=>h===cur?' aria-current="page"
 function openMore(){const d=$('#more');try{d.showModal();d.classList.add('open');d.querySelector('a[aria-current]')?.focus()}catch(e){}}
 function closeMore(){const d=$('#more');if(d.open){d.classList.remove('open');d.close()}}
 document.addEventListener('click',e=>{if(e.target.closest('#more-l a'))closeMore()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-scroll]');if(!b)return;const h=document.getElementById(b.dataset.scroll);if(h){h.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});h.focus({preventScroll:true})}});
 
 /* ---------- domov ---------- */
 function dashTiles(){
@@ -476,11 +482,11 @@ function renderHome(){
   const tools=[['batoh',t('home.t_bag_s',{p:Math.round(bagPct()*100)})],['vybava',t('home.t_gear_s',{p:Math.round(gearPct()*100)})],['plan',t('home.t_plan_s',{p:Math.round(planFilled()*100)})],['rozhodovac',t('home.t_dec_s')],['dusa',t('home.t_mind_s')],['tlac',t('home.t_print_s')]];
   $('#v-domov').innerHTML=`<div class="heroA"><div class="wrap hin"><div><h1>${T('home.h1')}</h1><p class="lead">${T('home.lead2')}</p>
   <p><a class="btn r big" href="#${next?next.id:'tlac'}">${next?(J.indexOf(next)===0&&next.v===0?T('home.cta_go'):T('home.cta_cont',{s:next.l})):T('home.cta_done')}</a></p><p class="note">${T('home.trust')}</p></div>${LOGO.replace('width="58" height="58"','class="mk" width="280" height="280"')}</div></div>
-  <div class="wrap"><div id="home-alert"></div><h2 class="s">${T('home.j_title')}</h2><ol class="stepsA">${J.map((x,i)=>`<li><a href="#${x.id}" class="${x.v>=1?'done':''}"><i>${x.v>=1?'✓':i+1}</i><span><b>${esc(x.l)}</b><small>${esc(x.s)}</small>${x.v>0&&x.v<1?meter(x.v):''}</span><em class="num">${Math.round(x.v*100)} %</em></a></li>`).join('')}</ol>
+  <div class="wrap"><section class="nowbox" aria-labelledby="now-t"><h2 id="now-t">${T('home.now_t')}</h2><ol><li><a class="n112" href="tel:112"><b>112</b></a><span>${T('home.now1')}</span></li><li><span class="ni">${icon('karty')}</span><span>${T('home.now2')}</span></li><li><span class="ni">${icon('dusa')}</span><span>${T('home.now3')}</span></li></ol><p class="nowa"><button class="btn" type="button" data-scroll="sirens-h">${T('home.now_sir')}</button><a class="btn" href="#dusa">${T('home.now_calm')}</a></p></section><div id="home-alert"></div><h2 class="s">${T('home.j_title')}</h2><ol class="stepsA">${J.map((x,i)=>`<li><a href="#${x.id}" class="${x.v>=1?'done':''}"><i>${x.v>=1?'✓':i+1}</i><span><b>${esc(x.l)}</b><small>${esc(x.s)}</small>${x.v>0&&x.v<1?meter(x.v):''}</span><em class="num">${Math.round(x.v*100)} %</em></a></li>`).join('')}</ol>
   <h2 class="s">${T('home.more_t')}</h2><div class="tools">${tools.map(([h,s2])=>`<a href="#${h}">${icon(h)}<span><b>${T('views.'+h)}</b><small>${esc(s2)}</small></span></a>`).join('')}</div>
   <h2 class="s">${T('home.news')}</h2><div id="home-news"><p class="note">…</p></div><p><a class="btn" href="#archiv">${T('home.news_all')}</a></p></div>
   <div class="band"><div class="wrap"><h2 class="s">${T('home.rule')}</h2><div class="three">${['r1','r2','r3','r4'].map(k=>`<div><b class="num">${esc(rr(k)[0])}</b>${esc(rr(k)[1])}</div>`).join('')}</div><p style="margin-top:12px">${T('home.rule_p')}</p></div></div>
-  <div class="wrap"><h2 class="s">${T('home.sirens')}</h2>${sirensHtml()}<p style="margin-top:var(--s4)"><a class="btn" href="#karty">${T('views.karty')}</a></p></div>`;
+  <div class="wrap"><h2 class="s" id="sirens-h" tabindex="-1">${T('home.sirens')}</h2>${sirensHtml()}<p style="margin-top:var(--s4)"><a class="btn" href="#karty">${T('views.karty')}</a></p></div>`;
   J.forEach(x=>{const full=x.v>=1;if(full&&lastFull[x.id]===false){const g=$(`.stepsA a[href="#${x.id}"] i`);g&&g.classList.add('pop')}lastFull[x.id]=full});
   renderHomeNews();
 }
@@ -778,10 +784,9 @@ function listBook(k){
 function bookHtml(k){if(/^l(shop|gear|bag|steps|news)$/.test(k))return listBook(k);switch(k){case 'kids':return kidsBook();case 'adult':return adultBook();case 'onekg':return oneKg();case 'onezs':return oneZs();case 'onead':return oneAd();case 'fam':return famSheet();case 'wb':return workbook();case 'plan':return planPage();case 'cards':return CARDS.filter(c=>S.cards[c]).map(cardPage).join('')}return ''}
 const titleOf=k=>({plan:t('plan.h1'),cards:t('cards.print')}[k]||(L.print?.items?.[k]||SK.print.items[k]||[k])[0]);
 const fileName=k=>('bud-v-chille-'+k+'-'+LANG).replace(/[^a-z0-9-]/gi,'');
-function standalone(k){const css=$$('style').map(s=>s.textContent).join('\n');return `<!DOCTYPE html><html lang="${LANG}"><head><meta charset="utf-8"><title>${esc(titleOf(k))}</title><style>${css}\nbody{background:#ddd;padding:20px 0}@media print{body{background:#fff;padding:0}.noprint{display:none}}</style></head><body><p class="noprint" style="text-align:center">${T('print.hint')}</p>${bookHtml(k)}<script>(${fitPages.toString()})(document);document.fonts&&document.fonts.ready.then(()=>(${fitPages.toString()})(document))<\/script></body></html>`}
+function standalone(k){const all=$$('style').map(s=>s.textContent).join('\n'),a=all.indexOf('/*P{*/'),b=all.indexOf('/*}P*/');const ff=all.match(/@font-face\{[^}]*\}/g)||[];const css=ff.join('').replace(/url\(fonts\//g,'url(https://vchille.sk/fonts/')+(a>=0&&b>a?all.slice(a,b):all)+pageCss(k).replace(/<\/?style>/g,'');return `<!DOCTYPE html><html lang="${LANG}"><head><meta charset="utf-8"><title>${esc(titleOf(k))}</title><style>${css}\nbody{background:#ddd;padding:20px 0}@media print{body{background:#fff;padding:0}.noprint{display:none}}</style></head><body><p class="noprint" style="text-align:center">${T('print.hint')}</p>${bookHtml(k)}<script>(${fitPages.toString()})(document);document.fonts&&document.fonts.ready.then(()=>(${fitPages.toString()})(document))<\/script></body></html>`}
 let DL=null;
 async function saveFile(name,data,type){if(!DL){toast(t('ui.dl_na'));return false}try{await DL.save({filename:name,data:new Blob([data],{type})});toast(t('ui.file_ready'));return true}catch(e){toast(t('ui.dl_cancel'));return false}}
-function loadScript(src,sri){return new Promise((res,rej)=>{const old=document.querySelector(`script[src="${src}"]`);if(old&&old.dataset.ok)return res();old?.remove();const s=document.createElement('script');s.src=src;s.integrity=sri;s.crossOrigin='anonymous';s.referrerPolicy='no-referrer';s.onload=()=>{s.dataset.ok=1;res()};s.onerror=rej;document.head.appendChild(s)})}
 let busy=false;
 async function makePdf(k){
   if(k==='cards'&&!CARDS.some(c=>S.cards[c])){toast(t('ui.pick_card'));return}
@@ -805,7 +810,7 @@ async function setLang(code){
 /* ---------- smerovanie ---------- */
 function route(){const h=location.hash.slice(1);return VIEWS.includes(h)?h:'domov'}
 const R={domov:renderHome,domacnost:renderHH,audit:renderAudit,zasoby:renderFood,vybava:renderGear,batoh:renderBag,rozhodovac:renderDec,plan:renderPlan,karty:renderCards,dusa:renderMind,tlac:renderPrint,archiv:renderNews,nomad:renderNomad,data:renderData};
-let firstShow=true;function show(){const r=route();$('#loading').hidden=true;for(const v of VIEWS)$('#v-'+v).hidden=v!==r;renderNav();R[r]();addNext(r);document.title=(r==='domov'?'':t('views.'+r)+' · ')+'Buď v chille';if(!firstShow){const h=$('#v-'+r+' h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}firstShow=false;enhanceRows()}
+let firstShow=true;function show(){const r=route();$('#loading').hidden=true;for(const v of VIEWS){const el=$('#v-'+v);el.hidden=v!==r;if(v!==r&&el.firstChild)el.replaceChildren()}renderNav();R[r]();addNext(r);document.title=(r==='domov'?'':t('views.'+r)+' · ')+'Buď v chille';if(!firstShow){const h=$('#v-'+r+' h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}firstShow=false;enhanceRows()}
 const FLOW=['domacnost','audit','zasoby','vybava','batoh','plan','tlac'];
 function addNext(r){const i=FLOW.indexOf(r);if(i<0||i===FLOW.length-1)return;const v=$('#v-'+r);if(!v||v.querySelector('.nextA'))return;const n=FLOW[i+1];const d=document.createElement('div');d.className='wrap';d.innerHTML=`<a class="nextA" href="#${n}">${icon(n)}<span><small>${T('ui.next')}</small><b>${T('views.'+n)}</b></span><span aria-hidden="true" class="arr">›</span></a>`;v.appendChild(d)}
 function enhanceRows(){for(const el of $$('.tools,.sir,.help,.prev,.cards,#home-news .newsl,.nums')){if(el.dataset.en)continue;el.dataset.en=1;if(!el.hasAttribute('tabindex'))el.tabIndex=0;el.setAttribute('role','region');el.setAttribute('aria-label',t('ui.row'));const upd=()=>el.classList.toggle('end',el.scrollLeft+el.clientWidth>=el.scrollWidth-4);el.addEventListener('scroll',upd,{passive:true});upd();el.addEventListener('keydown',e=>{if(e.target!==el)return;const w=(el.firstElementChild?.offsetWidth||200)+8;if(e.key==='ArrowRight'){el.scrollBy({left:w,behavior:'smooth'});e.preventDefault()}if(e.key==='ArrowLeft'){el.scrollBy({left:-w,behavior:'smooth'});e.preventDefault()}})}}
