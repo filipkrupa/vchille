@@ -22,6 +22,25 @@ PER_SOURCE = 10      # najnovšie položky z jedného zdroja
 MAX_ITEMS = 300
 KEEP_DAYS = 120
 UA = "vchille.sk feed bot (+https://vchille.sk)"
+# Na web idú len správy, ktoré súvisia s bezpečím a pripravenosťou (nie výberové konania, odbory, tlačové PR).
+CRISIS = re.compile(
+    r"výstrah|varovan|povod|záplav|sirén|tiesň|\b112\b|\b153\b|evaku|krízov|nebezpeč|ohrozen|"
+    r"stiahnut|nevyhovujúci výrobok|rizikov|nákaz|epidém|pandém|chrípk|ochoren|vírus|salmonel|"
+    r"výpad|blackout|požiar|zemetras|kybern|podvod|phishing|núdzov|civiln|úkryt|jód|radiač|"
+    r"mráz|horúčav|víchric|búrk|sneh|lavín|smog|sucho|hasič|záchran|"
+    r"warning|alert|outbreak|flood|earthquake|wildfire|storm|heat|cold wave|ebola|measles|avian|"
+    r"risk to|threat|emergency|recall", re.I)
+EUROPE = re.compile(r"slovak|czech|ukrain|poland|polish|hungar|austria|europe|germany|romania|"
+                    r"moldova|balkan|serbia|croatia|slovenia|italy|greece|turkey|türkiye", re.I)
+
+
+def relevant(src_id, title):
+    if src_id == "usgs":
+        m = re.match(r"M\s*([0-9.]+)", title)
+        return bool(m) and (float(m.group(1)) >= 7.0 or bool(EUROPE.search(title)))
+    if src_id in ("reliefweb", "gdacs"):
+        return bool(EUROPE.search(title)) and not title.lower().startswith("green")
+    return bool(CRISIS.search(title))
 ATOM = "{http://www.w3.org/2005/Atom}"
 
 
@@ -85,11 +104,12 @@ def parse(xml_bytes, src):
         title = clean(it["title"], 200)
         if not title or not it["date"]:
             continue
-        if src["id"] == "gdacs" and title.lower().startswith("green"):
-            continue  # zelené výstrahy GDACS sú nízka závažnosť, len šum
+        if not relevant(src["id"], title):
+            continue
         url = it["url"] if good_url(it["url"]) else src.get("url", "")
+        world = src.get("scope") == "world"
         items.append({"src": src["id"], "title": title, "date": it["date"],
-                      "url": url, "sum": clean(it["sum"], 280), "auto": True})
+                      "url": url, "sum": "" if world else clean(it["sum"], 220), "auto": True})
     items.sort(key=lambda x: x["date"], reverse=True)
     return items[:PER_SOURCE]
 
@@ -119,7 +139,7 @@ def main():
         seen.add(key)
         merged.append(it)
     cutoff = (today - timedelta(days=KEEP_DAYS)).isoformat()
-    merged = [i for i in merged if str(i.get("date", "")) >= cutoff or not i.get("auto")]
+    merged = [i for i in merged if not i.get("auto") or (str(i.get("date", "")) >= cutoff and relevant(i.get("src"), i.get("title", "")))]
     merged.sort(key=lambda x: str(x.get("date", "")), reverse=True)
     feed["items"] = merged[:MAX_ITEMS]
     feed["updated"] = today.isoformat()
