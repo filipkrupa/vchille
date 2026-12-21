@@ -54,7 +54,10 @@
 "next": "Siguiente paso",
 "row": "Tarjetas, desliza de lado",
 "fs": "Letra más grande",
-"print_hint": "En la ventana de impresión elige Guardar como PDF."
+"print_hint": "En la ventana de impresión elige Guardar como PDF.",
+"read": "Legibilidad",
+"sp": "Más espaciado",
+"calm": "Fondo suave"
 },
 "home": {
 "pill": "Todo gratis · sin registro · tus datos se quedan contigo",

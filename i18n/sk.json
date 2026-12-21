@@ -54,7 +54,10 @@
 "next": "Ďalší krok",
 "row": "Karty, posúvaj do strany",
 "fs": "Väčšie písmo",
-"print_hint": "V okne tlače vyber Uložiť ako PDF."
+"print_hint": "V okne tlače vyber Uložiť ako PDF.",
+"read": "Čitateľnosť",
+"sp": "Väčšie rozostupy",
+"calm": "Pokojné pozadie"
 },
 "home": {
 "pill": "Celé zadarmo · bez registrácie · dáta ostávajú u teba",

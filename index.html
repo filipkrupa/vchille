@@ -9,21 +9,24 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <title>Buď v chille</title>
 <meta name="claude:search" content="Bezplatná viacjazyčná krízová pripravenosť pre domácnosti v Bauhaus štýle s logom papričky a SOS. Audit pripravenosti, kalkulačka zásob vody a jedla, výbava, evakuačný batoh, rozhodovač zostať alebo odísť, osobný plán, núdzové karty, správy od inštitúcií s archívom, duševná pohoda s linkami pomoci, tlačové brožúry a A4 pre deti, školy a dospelých, rodinný list a pracovný zošit, návod na offline server Project NOMAD. Podobné ako príručka civilnej ochrany alebo kalkulačka núdzových zásob.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Golos+Text:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/AtkinsonHyperlegibleNext-Regular.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/AtkinsonHyperlegibleNext-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Atkinson Hyperlegible Next";src:url(fonts/AtkinsonHyperlegibleNext-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible Next";src:url(fonts/AtkinsonHyperlegibleNext-Bold.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible Next";src:url(fonts/AtkinsonHyperlegibleNext-ExtraBold.woff2) format("woff2");font-weight:800 900;font-display:swap}
+@font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-400.woff2) format("woff2");font-weight:400 500;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}@font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-700.woff2) format("woff2");font-weight:600 700;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}@font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-800.woff2) format("woff2");font-weight:800 900;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}
 :root{color-scheme:light dark;
 /* Buď v chille – dizajnový systém (jeden zdroj pravdy) */
 --red:#c8102e;--yel:#f2b705;--blu:light-dark(#0b4f8a,#3b7fd0);--grn:#2e7d32;--on:#101418;
 --bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#f4f2ee);--mut:light-dark(#555,#b5b0a8);--line:light-dark(#101418,#f4f2ee);--soft:light-dark(#f1efea,#1e1e1e);--card:light-dark(#ffffff,#191919);
---ff:Archivo,"Golos Text","Noto Sans Devanagari","Noto Sans Georgian",system-ui,sans-serif;
---t1:13px;--t2:15px;--t3:17px;--t4:21px;--t5:28px;--t6:clamp(30px,5.4vw,40px);--t7:clamp(38px,8vw,60px);
+--ff:"Atkinson Hyperlegible Next","Golos Text","Noto Sans Devanagari","Noto Sans Georgian",system-ui,sans-serif;
+--t1:14px;--t2:16px;--t3:18px;--t4:21px;--t5:28px;--t6:clamp(30px,5.4vw,40px);--t7:clamp(31px,8.4vw,60px);
 --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:72px;
 --bw:2px;--bar:60px;--tab:64px;--ease:cubic-bezier(.2,.8,.2,1);--dur:240ms}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--ff);overflow-x:clip}
-h1,h2,h3{line-height:1.05;margin:0 0 .4em;font-weight:800;letter-spacing:-.01em;text-wrap:balance}h1{font-size:var(--t7)}h2{font-size:var(--t6)}h2.s{font-size:var(--t4)}h3{font-size:var(--t4)}html{-webkit-tap-highlight-color:transparent}button,a,select,input{touch-action:manipulation}.num{font-variant-numeric:tabular-nums}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--ff);letter-spacing:.01em;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0 0 .4em;font-weight:800;letter-spacing:0;text-wrap:balance}h1{font-size:var(--t7)}h2{font-size:var(--t6)}h2.s{font-size:var(--t4)}h3{font-size:var(--t4)}html{-webkit-tap-highlight-color:transparent}button,a,select,input{touch-action:manipulation}.num{font-variant-numeric:tabular-nums}
 a{color:inherit}p{margin:0 0 .8em;max-width:70ch}pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font-family:ui-monospace,Menlo,monospace;font-size:.92em}html{scroll-padding-top:calc(var(--bar) + 16px)}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
@@ -173,28 +176,74 @@ footer{border-top:3px solid var(--line);padding:28px 0 40px;margin-top:20px}foot
 <footer><div class="wrap" id="foot"></div></footer>
 <div id="toast" role="status"></div>
 <nav class="tabbar" id="tabbar"></nav>
-<dialog class="sheet" id="more" aria-labelledby="more-t"><div class="hd2"><h2 class="s" id="more-t" style="margin:0"></h2><button class="x" type="button" id="more-x">×</button></div><ul id="more-l"></ul><p style="padding:0 16px 20px;margin:0"><button class="btn" type="button" id="fs-btn" aria-pressed="false"></button></p></dialog>
+<dialog class="sheet" id="more" aria-labelledby="more-t"><div class="hd2"><h2 class="s" id="more-t" style="margin:0"></h2><button class="x" type="button" id="more-x">×</button></div><ul id="more-l"></ul><div class="readset" role="group" aria-labelledby="read-t"><h3 id="read-t"></h3><button class="btn" type="button" id="fs-btn" data-read="fs" aria-pressed="false"></button><button class="btn" type="button" id="sp-btn" data-read="sp" aria-pressed="false"></button><button class="btn" type="button" id="calm-btn" data-read="calm" aria-pressed="false"></button></div></dialog>
 <dialog id="dlg"><p id="dlg-t"></p><p><button class="btn r" id="dlg-y" type="button">OK</button> <button class="btn" id="dlg-n" type="button">×</button></p></dialog>
 
 <style>
-.a4{width:794px;height:1123px;background:#fff;color:#101418;position:relative;overflow:hidden;font-family:var(--ff);font-size:15px;line-height:1.42;padding:52px 58px 60px;margin:0 auto 24px;box-shadow:0 0 0 3px #101418}
-.a4 h1{font-size:52px;margin:0 0 14px}.a4 h2{font-size:34px;margin:0 0 12px}.a4 h3{font-size:19px;margin:12px 0 6px}
-.a4 p,.a4 li{max-width:none}.a4 ul,.a4 ol{padding-left:20px;margin:6px 0}
-.a4 .in{transform-origin:0 0;height:100%;overflow-wrap:anywhere;word-break:break-word}.a4{-webkit-print-color-adjust:exact;print-color-adjust:exact}.a4.fam td,.a4.fam th{height:33px}.a4 .ft{position:absolute;left:58px;right:58px;bottom:22px;display:flex;justify-content:space-between;font-size:12px;border-top:2px solid #101418;padding-top:6px}
-.a4 .col2{display:grid;grid-template-columns:1fr 1fr;gap:20px}.a4 .col3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
-.a4 .tick{padding-left:0}.a4 .tick li{list-style:none;position:relative;padding-left:28px;margin:6px 0}.a4 .tick li::before{content:"";position:absolute;left:0;top:2px;width:17px;height:17px;border:2.5px solid #101418}
-.a4 .blank{display:block;border-bottom:2px solid #101418;height:28px;margin-bottom:4px}
-.a4 .k{border:3px solid #101418;padding:10px 14px;margin:8px 0}
-.a4 table{font-size:13px}.a4 th,.a4 td{border:1.5px solid #101418;padding:5px 7px;height:26px}.a4 th{background:#efede8;color:#101418}
-.a4 .hd{display:flex;align-items:center;gap:14px;margin-bottom:14px}.a4 .hd h2{margin:0;flex:1;border-bottom:8px solid var(--c,#c8102e)}
-.kid{font-size:18px}.kid h2{font-size:40px}.kid .bub{border:4px solid #101418;border-radius:28px;padding:14px 18px;margin:10px 0;background:#fff}
-@media print{header.top,.tabbar,footer,dialog,#toast,.btn,.revbar{display:none!important}body.pb>*:not(#printroot){display:none!important}body.pb #printroot{display:block!important}.a4{margin:0;box-shadow:none;page-break-after:always;break-after:page}@page{size:A4;margin:0}}
+.a4{--pi:#1b1f24;--pm:#4a525a;--pr:#6b737b;--pt:#eef1f4;--pa:#c8102e;width:794px;min-height:1123px;background:#fff;color:var(--pi);position:relative;font-family:"Atkinson Hyperlegible Next","Golos Text","Noto Sans Devanagari","Noto Sans Georgian",Arial,sans-serif;font-size:16px;line-height:1.5;letter-spacing:.012em;word-spacing:.06em;text-align:left;hyphens:manual;padding:60px 60px 92px;margin:0 auto 24px;box-shadow:0 0 0 1px #cfd4d9;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.a4 *{font-style:normal}.a4 .in{overflow-wrap:break-word}
+.a4 h1{font-size:46px;line-height:1.1;font-weight:800;margin:0 0 16px;letter-spacing:0}
+.a4 h2{font-size:30px;line-height:1.2;font-weight:800;margin:0 0 14px;letter-spacing:0}
+.a4 h3{font-size:20px;line-height:1.3;font-weight:700;margin:22px 0 8px;letter-spacing:0}.a4 h3.f{margin-top:0}
+.a4 p{margin:0 0 10px;max-width:64ch}.a4 ul,.a4 ol{margin:4px 0 14px;padding-left:26px}.a4 li{margin:0 0 7px;padding-left:2px}
+.a4 b,.a4 strong{font-weight:700}.a4 small,.a4 .note{font-size:14px;line-height:1.45;color:var(--pm)}
+.p-hd{display:flex;align-items:center;gap:14px;margin:0 0 22px;padding-bottom:14px;border-bottom:2px solid var(--pi)}.p-hd svg{flex:none}.p-hd h2{margin:0;flex:1}
+.p-lead{font-size:18px;line-height:1.5;margin:-6px 0 18px!important}
+.p-2{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;margin-bottom:12px}.p-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:14px}
+.p-box{border:1.5px solid var(--pr);border-radius:8px;padding:14px 16px;margin:0 0 12px}.p-2>.p-box,.p-3>.p-box{margin:0}.p-box p:last-child,.p-box ul:last-child{margin-bottom:0}
+.p-tint{background:var(--pt);border-color:var(--pt)}.p-strong{background:var(--pi);color:#fff;border-color:var(--pi);font-size:18px}
+.p-alert{border:0;border-left:6px solid var(--pa);background:var(--pt);border-radius:0 8px 8px 0}
+.p-left{border:0;border-left:5px solid var(--pi);border-radius:0;padding:4px 0 4px 16px}
+.p-src{margin-top:18px!important}
+.p-sos{display:flex;align-items:center;gap:20px;background:var(--pa);color:#fff;border-radius:8px;padding:14px 22px;margin:0 0 16px}.p-sos b{flex:none;font-size:60px;line-height:1;font-weight:800;letter-spacing:0}.p-sos span{font-size:18px;font-weight:700}
+.p-nums{margin:0 0 12px}.p-num{display:flex;gap:14px;align-items:baseline;margin:0!important;padding:8px 0;border-bottom:1px solid var(--pr);max-width:none!important}.p-num b{font-size:22px;font-weight:800;flex:none;min-width:84px}
+.p-check{list-style:none;padding:0!important;margin:4px 0 14px}.p-check li{position:relative;padding-left:38px!important;min-height:26px;margin:0 0 10px}.p-check li::before{content:"";position:absolute;left:0;top:0;width:22px;height:22px;border:2px solid var(--pi);border-radius:4px;background:#fff}.p-check li.on::after{content:"";position:absolute;left:8px;top:3px;width:7px;height:13px;border:solid var(--pi);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.p-list li{padding-top:2px;padding-bottom:10px;border-bottom:1px solid #d5dade;min-height:46px}
+.p-field{margin:0 0 14px}.p-field .l{display:block;font-weight:700;margin-bottom:6px}.p-field .v{display:block;min-height:50px;border:1.5px solid var(--pr);border-radius:6px;padding:12px 14px;background:#fff}
+.p-2>.p-field{margin:0}.p-field.wide{max-width:520px;margin:20px auto 0;text-align:left}
+.p-alertf .p-field .v{border:3px solid var(--pa)}
+.blank{display:block;height:48px;border-bottom:2px solid var(--pr);margin-bottom:8px}
+.a4 table{width:100%;border-collapse:collapse;font-size:16px;margin:0 0 16px}.a4 th,.a4 td{border:1.5px solid var(--pr);padding:9px 10px;height:48px;text-align:left;vertical-align:top;font-weight:400}.a4 thead th{background:var(--pt);font-weight:700;height:auto}.a4 tbody th{font-weight:700}
+.a4 th.c,.a4 td.c{width:44px}.a4 .n{width:64px}.a4 .m{width:120px}.a4 .bx{display:block;width:22px;height:22px;border:2px solid var(--pi);border-radius:4px}
+.a4 table.cal{font-size:14px}.a4 table.cal td,.a4 table.cal th{padding:6px;height:40px}
+.p-shapes{display:flex;justify-content:center;gap:16px;margin:0 0 18px}.shp{display:block;flex:none}
+.p-row{display:flex;gap:20px;align-items:center;margin:0 0 14px}.p-row svg{flex:none}.p-row>div{flex:1}.p-row h2{margin:0 0 6px}
+.p-bub{border:2px solid var(--pi);border-radius:20px;padding:14px 20px;margin:14px 0;background:#fff}.p-bub .p-check{margin:10px 0 0}
+.p-draw{border:2px dashed var(--pr);border-radius:12px;padding:14px 16px;min-height:190px;margin:14px 0;color:var(--pm)}.p-draw.tall{min-height:150px}
+.p-rule{text-align:center}.p-rule .shp{margin:0 auto 10px}.p-rule b{font-size:21px;display:block;margin-bottom:6px}
+.p-tile{text-align:center}.p-tile b{display:block;font-size:40px;line-height:1.1;font-weight:800}
+.p-kg{display:flex;gap:16px;align-items:center;font-size:21px;font-weight:700;min-height:120px}
+.p-big b{display:block}.p-big span{display:block;font-size:34px;font-weight:800;letter-spacing:.02em}
+.p-sir svg{display:block;width:100%;height:36px;margin-bottom:8px}.p-sir h3{margin:0 0 4px}
+.p-n{display:block;font-size:30px;font-weight:800;line-height:1;margin-bottom:6px;color:var(--pa)}
+.p-cards{display:grid;grid-template-columns:1fr;gap:18px;margin:0 0 16px}.p-card{border:2px dashed var(--pi);border-radius:12px;padding:16px 18px;font-size:17px;line-height:1.5}
+.p-label{text-align:center;padding:20px}.p-label b{display:block;font-size:30px;font-weight:800}.cut{border-style:dashed;border-width:2px;border-color:var(--pi)}
+.p-dip{border:3px solid var(--pi);border-radius:18px;padding:22px 26px;margin-top:16px;text-align:center}.p-dip p{margin-left:auto;margin-right:auto}.p-dip .p-2{text-align:left;margin-top:16px}
+.p-steps li{margin-bottom:9px}
+.a4.full .in{min-height:971px;display:flex;align-items:center;justify-content:center}
+.p-cover{text-align:center;width:100%}.p-cover h1{font-size:54px}.p-cover.left{text-align:left;align-self:flex-end}.p-cover.left h1{font-size:64px}.p-bar{display:block;width:120px;height:10px;background:var(--pa);margin:24px 0}
+.a4.sig{background:var(--sig);color:#fff}.a4.sig .ft{color:#fff;border-color:rgba(255,255,255,.6)}.p-sig{text-align:center}.p-sig .w{font-weight:800;line-height:1;overflow-wrap:normal;word-break:normal}.p-sig p{font-size:28px;margin:18px auto 0}
+.ft{position:absolute;left:60px;right:60px;bottom:30px;display:flex;justify-content:space-between;font-size:14px;color:var(--pm);border-top:1px solid var(--pr);padding-top:8px}
+.a4.kid{font-size:19px}.a4.kid h2{font-size:34px}.a4.kid h3{font-size:23px}.a4.kid .p-lead{font-size:20px}
+.p-box,.p-field,.p-sos,.p-bub,.p-draw,.p-card,.p-dip,.p-num,.p-check li,tr,.p-row,.p-2>div{break-inside:avoid}.a4 h2,.a4 h3,.p-hd{break-after:avoid}.a4 thead{display:table-header-group}
+@media print{header.top,.tabbar,footer,dialog,#toast,.btn,.revbar{display:none!important}body.pb>*:not(#printroot){display:none!important}body.pb #printroot{display:block!important}
+@page{size:A4;margin:16mm 16mm 18mm}
+.a4{width:auto;min-height:0;padding:0;margin:0;box-shadow:none;break-after:page}.a4:last-child{break-after:auto}.a4 .ft{display:none}
+.a4.full .in{min-height:252mm}.a4.sig{min-height:263mm;padding:8mm}.a4.sig .in{min-height:247mm}}
+/* čitateľnosť: dyslexia, slabozrakí (BDA Style Guide, WCAG 1.4.12) */
+em,i,cite{font-style:normal;font-weight:700}p,li,td,dd{text-align:left}
+.readset{padding:4px 16px 20px;display:grid;gap:8px}.readset h3{font-size:var(--t3);margin:8px 0 2px}.readset .btn{justify-content:flex-start;width:100%}.readset .btn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.readset .btn[aria-pressed=true]::after{content:" ✓";margin-left:auto}
+html.widesp body{letter-spacing:.06em;word-spacing:.16em;line-height:1.85}html.widesp p,html.widesp li{margin-bottom:1em}html.widesp h1,html.widesp h2,html.widesp h3{letter-spacing:.02em;line-height:1.3}
+html.calmbg{--bg:light-dark(#f8f5ec,#101418);--card:light-dark(#fffdf6,#191919);--soft:light-dark(#efe9da,#1e1e1e)}
+.prev .pv{flex-direction:column}.prev .pv .mini{flex:none;height:210px;aspect-ratio:auto;border-right:0;border-bottom:var(--bw) solid var(--line)}
+.a4.one .p-2{gap:10px 24px}.a4.one .p-num{padding:5px 0}.a4.one .p-hd{margin-bottom:14px;padding-bottom:10px}.a4.one .p-box{margin-bottom:10px}.a4.one .p-left{padding-top:2px;padding-bottom:2px}.a4.one h3{margin-bottom:4px}.a4.one .p-lead{margin-bottom:12px!important}
+h1,h2{overflow-wrap:break-word;hyphens:auto}
 #printroot{display:none}
 </style>
 <style>
 /* ===== Smer A · Signál: vrstva témy (prepisuje staršie pravidlá) ===== */
 :root{--line2:light-dark(#cfd4d9,#3a4048);--rad:6px;--night:#101418}
-h1{font-weight:900;letter-spacing:-.025em}
+h1{font-weight:800;letter-spacing:0}
 header.top{border-bottom:1px solid var(--line2)}
 .sos{width:auto;height:44px;border-radius:var(--rad);padding:0 14px;font-size:var(--t3)}
 .btn{border-radius:var(--rad);border-width:2px}.btn.r{box-shadow:none}
@@ -250,7 +299,7 @@ html.bigtext{font-size:112.5%}html.bigtext body{font-size:18px}
 .mainnav a,.mainnav button{font-size:var(--t2)}
 .tabbar [aria-current=page]{color:var(--red);box-shadow:inset 0 3px 0 var(--red)}
 .tag{border-radius:4px;border-width:1px}
-.langc{border:1px solid var(--line2)!important;border-radius:var(--rad)}h1{letter-spacing:-.015em}.heroA h1{word-spacing:.04em}
+.langc{border:1px solid var(--line2)!important;border-radius:var(--rad)}h1{letter-spacing:0}.heroA h1{word-spacing:.04em}
 @media(max-width:600px){.row .seg button,.seg.wide button{border:1px solid var(--line2)!important;border-radius:var(--rad)}.row .seg button[aria-pressed=true]{border-color:var(--night)!important}}
 </style>
 <div id="printroot"></div>
@@ -391,7 +440,7 @@ const VSHAPE={domov:['circle','#f6c21a'],domacnost:['circle','#c8102e'],audit:['
 function renderNav(){const cur=route();const ac=h=>h===cur?' aria-current="page"':'';
   $('#nav').innerHTML=PRIMARY.map(h=>`<a href="#${h}"${ac(h)}>${T('views.'+h)}</a>`).join('')+`<button type="button" data-more="1" aria-haspopup="dialog">${T('ui.more')}</button>`;
   $('#tabbar').innerHTML=TABS.map(([h])=>`<a href="#${h}"${ac(h)}>${icon(h)}<span>${T('views.'+h)}</span></a>`).join('')+`<button type="button" data-more="1" aria-haspopup="dialog"${TABS.some(x=>x[0]===cur)?'':' aria-current="page"'}>${icon('more')}<span>${T('ui.more')}</span></button>`;
-  $('#tabbar').setAttribute('aria-label',t('ui.nav_aria'));$('#more-t').textContent=t('ui.menu');const fb=$('#fs-btn');if(fb)fb.textContent=t('ui.fs');applyFs();$('#more-x').setAttribute('aria-label',t('ui.close'));$('#sos').setAttribute('aria-label',t('ui.sos_l'));
+  $('#tabbar').setAttribute('aria-label',t('ui.nav_aria'));$('#more-t').textContent=t('ui.menu');for(const[k]of READ){const b=$('#'+k+'-btn');if(b)b.textContent=t('ui.'+k)}$('#read-t').textContent=t('ui.read');applyFs();$('#more-x').setAttribute('aria-label',t('ui.close'));$('#sos').setAttribute('aria-label',t('ui.sos_l'));
   $('#more-l').innerHTML=VIEWS.map(h=>`<li><a href="#${h}"${ac(h)}>${icon(h)}${T('views.'+h)}</a></li>`).join('');}
 function openMore(){const d=$('#more');try{d.showModal();d.classList.add('open');d.querySelector('a[aria-current]')?.focus()}catch(e){}}
 function closeMore(){const d=$('#more');if(d.open){d.classList.remove('open');d.close()}}
@@ -587,7 +636,8 @@ function renderPrint(){
   <p class="note" id="pdf-status" aria-live="polite" style="margin-top:12px"></p><div id="book" style="margin-top:20px"></div></div>`;
   requestAnimationFrame(()=>{for(const m of $$('[data-mini]')){const w=m.clientWidth||260;const h=document.createElement('div');h.innerHTML=bookHtml(m.dataset.mini);const first=h.querySelector('.a4');if(first){first.style.transform=`scale(${w/794})`;m.replaceChildren(first);fitPages(m)}}});
 }
-function pageCount(k){const h=document.createElement('div');h.innerHTML=bookHtml(k);return h.querySelectorAll('.a4').length}
+const PGN={"sk":{"kids":8,"adult":9,"onekg":1,"onezs":1,"onead":1,"fam":4},"cs":{"kids":8,"adult":9,"onekg":1,"onezs":1,"onead":1,"fam":4},"es":{"kids":9,"adult":10,"onekg":1,"onezs":1,"onead":1,"fam":5},"uk":{"kids":9,"adult":10,"onekg":1,"onezs":1,"onead":1,"fam":4},"ru":{"kids":9,"adult":10,"onekg":1,"onezs":1,"onead":1,"fam":4}};
+function pageCount(k){const n=PGN[LANG]?.[k];if(n)return n;const h=document.createElement('div');h.innerHTML=bookHtml(k);return h.querySelectorAll('.a4').length}
 /* ---------- správy ---------- */
 let NF={scope:'all',topic:'all',q:''};
 function renderNews(){
@@ -620,71 +670,81 @@ function renderData(){
   <h2 class="s" style="margin-top:20px">${T('data.restore')}</h2><p><label for="x-in" class="sr">${T('data.paste')}</label><textarea id="x-in" placeholder="${T('data.paste')}"></textarea></p><p><button class="btn b" id="x-imp" type="button">${T('data.imp')}</button><label class="btn" for="x-file">${T('data.file')}</label><input type="file" id="x-file" accept=".json,application/json" class="sr"></p><p id="x-msg" aria-live="polite"></p></div>`;
 }
 
-/* ---------- tlačoviny (A4) ---------- */
-const PC=k=>{const v=S.plan[k];if(!v)return '<span class="blank"></span>';return `<bdi>${esc(v.length>200?v.slice(0,199)+'…':v)}</bdi>`};const P=k=>S.plan[k]?`<bdi>${esc(S.plan[k])}</bdi>`:'<span class="blank"></span>';
-const ft=(x,i)=>`<div class="ft"><span>Buď v chille · ${esc(x)}</span><span>${i}</span></div>`;
-const LOGO=`<svg viewBox="0 0 120 120" width="58" height="58" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="#c8102e"/><path d="M60 20c0-4 2-7 6-8" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M62 24c17 0 28 12 28 28 0 14-7 22-14 29-6 6-8 12-10 19-2 8-12 12-20 7-4-3-4-8 1-11 6-4 8-9 7-16-1-6-6-10-11-16-5-6-7-12-6-19 2-13 12-21 25-21z" fill="#fff"/><path d="M57 48c2-7 9-11 16-8 7 3 7 12 2 17-3 3-6 5-6 9" stroke="#c8102e" stroke-width="6" fill="none" stroke-linecap="round"/></svg>`;
-const HD=(x,c='#c8102e')=>`<div class="hd" style="--c:${c}">${LOGO}<h2>${esc(x)}</h2></div>`;
-const A4=(body,foot,i,extra='',cls='')=>`<div class="a4 ${cls}" ${extra}><div class="in">${body}</div>${ft(foot,i)}</div>`;
-function fitPages(root){for(const a of root.querySelectorAll('.a4')){const n=a.querySelector('.in');if(!n)continue;n.style.transform='';n.style.width='';const avail=a.clientHeight-parseFloat(getComputedStyle(a).paddingTop)-parseFloat(getComputedStyle(a).paddingBottom);for(const fb of a.querySelectorAll('.fitbox')){let fs=parseFloat(getComputedStyle(fb).fontSize)||13;fb.style.fontSize='';fs=parseFloat(getComputedStyle(fb).fontSize)||13;while(fb.scrollHeight>fb.clientHeight+1&&fs>8){fs-=.5;fb.style.fontSize=fs+'px'}}if(avail<=0)continue;let sc=1;for(let it=0;it<4;it++){const h=n.scrollHeight*sc;if(h<=avail+1)break;sc=Math.max(.5,sc*avail/h*.995);n.style.transform=`scale(${sc})`;n.style.width=`${100/sc}%`}}}
+/* ---------- tlačoviny (A4) · prístupný dizajn: Atkinson Hyperlegible Next, min. 12 pt, riadkovanie 1,5, bez kurzívy a zarovnania do bloku ---------- */
+const PC=k=>{const v=S.plan[k];if(!v)return '<span class="blank"></span>';return `<bdi>${esc(v.length>200?v.slice(0,199)+'…':v)}</bdi>`};
+const P=k=>S.plan[k]?`<bdi>${esc(S.plan[k])}</bdi>`:'<span class="blank"></span>';
+const ft=(x,i)=>`<div class="ft" aria-hidden="true"><span>Buď v chille · ${esc(x)}</span><span>${i}</span></div>`;
+const LOGO=`<svg viewBox="0 0 120 120" width="40" height="40" role="img" aria-label="Buď v chille"><circle cx="60" cy="60" r="58" fill="#c8102e"/><path d="M60 20c0-4 2-7 6-8" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M62 24c17 0 28 12 28 28 0 14-7 22-14 29-6 6-8 12-10 19-2 8-12 12-20 7-4-3-4-8 1-11 6-4 8-9 7-16-1-6-6-10-11-16-5-6-7-12-6-19 2-13 12-21 25-21z" fill="#fff"/><path d="M57 48c2-7 9-11 16-8 7 3 7 12 2 17-3 3-6 5-6 9" stroke="#c8102e" stroke-width="6" fill="none" stroke-linecap="round"/></svg>`;
+const HD=x=>`<header class="p-hd">${LOGO}<h2>${esc(x)}</h2></header>`;
+const A4=(body,foot,i,extra='',cls='')=>`<section class="a4 ${cls}" ${extra}><div class="in">${body}</div>${ft(foot,i)}</section>`;
+const FLD=(label,k)=>`<div class="p-field"><span class="l">${esc(label)}</span><span class="v">${k&&S.plan[k]?`<bdi>${esc(S.plan[k])}</bdi>`:''}</span></div>`;
+const LINE=label=>`<div class="p-field"><span class="l">${esc(label)}</span><span class="v"></span></div>`;
+const CHK=(a,on)=>`<ul class="p-check">${a.map((x,i)=>`<li${on&&on[i]?' class="on"':''}>${esc(x)}</li>`).join('')}</ul>`;
+const SOS=txt=>`<div class="p-sos"><b>112</b><span>${esc(txt)}</span></div>`;
+function fitPages(root){for(const fb of root.querySelectorAll('.a4 .fitbox')){fb.style.fontSize='';let fs=parseFloat(getComputedStyle(fb).fontSize)||16;while(fb.scrollHeight>fb.clientHeight+1&&fs>13){fs-=.5;fb.style.fontSize=fs+'px'}}}
 const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
-const CILI=(s=160)=>`<svg viewBox="0 0 200 200" width="${s}" height="${s}" aria-hidden="true"><circle cx="100" cy="92" r="70" fill="#f6c21a"/><path d="M48 80a52 52 0 0 1 104 0L176 190Z" fill="#c8102e"/><rect x="92" y="10" width="16" height="28" fill="#101418"/><rect x="108" y="20" width="26" height="12" fill="#2e7d32"/><circle cx="82" cy="78" r="12" fill="#fff"/><circle cx="118" cy="78" r="12" fill="#fff"/><circle cx="84" cy="80" r="6" fill="#101418"/><circle cx="120" cy="80" r="6" fill="#101418"/><path d="M84 104q16 14 32 0" stroke="#101418" stroke-width="6" fill="none"/></svg>`;
-const SHAPE={circle:'<span style="width:54px;height:54px;border-radius:50%;background:#c8102e;display:block;flex:none"></span>',square:'<span style="width:54px;height:54px;background:#0b4f8a;display:block;flex:none"></span>',triangle:'<svg width="60" height="54" viewBox="0 0 60 54" style="display:block;flex:none" aria-hidden="true"><path d="M30 2L58 52H2Z" fill="#f6c21a" stroke="#101418" stroke-width="3"/></svg>'};
-function helpRows(n){return HELPN.slice(0,n).map(([num],i)=>{const h=(L.help?.[i]||SK.help[i]);return `<p style="margin:0 0 5px"><b>${num}</b> ${esc(h[0])}</p>`}).join('')}
+const CILI=(s=160)=>`<svg viewBox="0 0 200 200" width="${s}" height="${s}" aria-hidden="true"><circle cx="100" cy="92" r="70" fill="#f6c21a"/><path d="M48 80a52 52 0 0 1 104 0L176 190Z" fill="#c8102e"/><rect x="92" y="10" width="16" height="28" fill="#1b1f24"/><rect x="108" y="20" width="26" height="12" fill="#2e7d32"/><circle cx="82" cy="78" r="12" fill="#fff"/><circle cx="118" cy="78" r="12" fill="#fff"/><circle cx="84" cy="80" r="6" fill="#1b1f24"/><circle cx="120" cy="80" r="6" fill="#1b1f24"/><path d="M84 104q16 14 32 0" stroke="#1b1f24" stroke-width="6" fill="none"/></svg>`;
+const SHAPE={circle:'<svg class="shp" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#c8102e"/></svg>',square:'<svg class="shp" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="3" y="3" width="38" height="38" rx="4" fill="#0b4f8a"/></svg>',triangle:'<svg class="shp" width="48" height="44" viewBox="0 0 48 44" aria-hidden="true"><path d="M24 3L45 41H3Z" fill="#f6c21a" stroke="#1b1f24" stroke-width="3" stroke-linejoin="round"/></svg>'};
+const SHAPES=`<div class="p-shapes">${SHAPE.square}${SHAPE.circle}${SHAPE.triangle}</div>`;
+function helpRows(n){return `<div class="p-nums">${HELPN.slice(0,n).map(([num],i)=>{const h=(L.help?.[i]||SK.help[i]);return `<p class="p-num"><b>${num}</b><span>${esc(h[0])}</span></p>`}).join('')}</div>`}
+const numRows=a=>`<div class="p-nums">${a.map(n=>`<p class="p-num"><b>${n}</b><span>${T('nums.'+n)}</span></p>`).join('')}</div>`;
+const sirBox=()=>SIR().map((s,i)=>`<div class="p-box p-sir">${sirenSvg(SIRK[i])}<h3>${esc(s[0])} · ${esc(s[1])}</h3><p>${esc(s[2])}</p></div>`).join('');
 
 function cardPage(id){
   const A=planAuto(),c=k=>t('ct.'+k),ca=k=>arr('ct.'+k),ci=k=>(L.ci?.[k]||SK.ci[k])[0];
   switch(id){
-  case 'kon':return A4(`${HD(ci('kon'))}<div class="col2"><div>${NUMS.map(n=>`<div class="k"><b style="font-size:28px">${n}</b> ${T('nums.'+n)}</div>`).join('')}</div><div><h3>${esc(c('kon_ppl'))}</h3><p><b>${esc(pf('c1')[0])}:</b> ${P('c1')}</p><p><b>${esc(pf('c2')[0])}:</b> ${P('c2')}</p><p><b>${esc(pf('away')[0])}:</b> ${P('away')}</p><p><b>${esc(pf('doc')[0])}:</b> ${P('doc')}</p><h3>${esc(c('meet'))}</h3><p><b>${esc(pf('meet1')[0])}:</b> ${P('meet1')}</p><p><b>${esc(pf('meet2')[0])}:</b> ${P('meet2')}</p><h3>${esc(c('help'))}</h3>${helpRows(4)}</div></div>`,c('fridge'),1);
-  case 'pen':return A4(`${HD(ci('pen'),'#0b4f8a')}<p>${esc(c('pen_cut'))}</p>${[1,2,3,4].map(()=>`<div class="fitbox" style="width:320px;height:200px;border:3px dashed #101418;padding:12px;display:inline-block;margin:8px;vertical-align:top;font-size:13px;overflow:hidden"><b>${esc(c('pen_call'))}</b><br>${PC('c1')}<br>${PC('c2')}<br><b>${esc(c('health'))}:</b> ${PC('health')}<br><b>${esc(c('meds'))}:</b> ${PC('meds')}<br><b>112</b> · 150 · 155 · 158</div>`).join('')}`,ci('pen'),1);
-  case 'die':return A4(`${HD(c('kid_t'),'#101418')}${[1,2,3,4].map(()=>`<div class="fitbox" style="width:320px;height:210px;border:4px solid #101418;border-radius:24px;padding:14px;display:inline-block;margin:8px;vertical-align:top;font-size:15px;overflow:hidden"><b>${esc(c('kid_name'))}</b><span class="blank"></span><b>${esc(c('kid_parent'))}</b><span class="blank"></span><b>${esc(c('kid_phone'))}</b> ${PC('c1')}<br><b>${esc(c('kid_meet'))}</b> ${PC('meet1')}</div>`).join('')}<div class="bub">${esc(c('kid_lost'))}</div>`,ci('die'),1,'','kid');
-  case 'sir':return A4(`${HD(c('sir_t'),'#101418')}${SIR().map((s,i)=>`<div class="k">${sirenSvg(SIRK[i])}<h3 style="margin:4px 0">${esc(s[0])} · ${esc(s[1])}</h3><p style="margin:0">${esc(s[2])}</p></div>`).join('')}<p>${T('sir_note')}</p>`,ci('sir'),1);
-  case 'cis':return A4(`${HD(c('nums_t'))}<div class="col2">${NUMS.map(n=>`<div style="background:#c8102e;color:#fff;padding:16px"><b style="font-size:50px;line-height:1">${n}</b><br>${T('nums.'+n)}</div>`).join('')}</div><h3 style="margin-top:18px">${esc(c('mind'))}</h3>${helpRows(5)}`,ci('cis'),1);
-  case 'vyp':return A4(`${HD(c('out_t'),'#101418')}<ol style="font-size:17px">${ca('out').map(x=>`<li style="margin:7px 0">${esc(x)}</li>`).join('')}</ol><div class="k">${esc(c('out_k'))}</div>`,ci('vyp'),1);
-  case 'sig':{const w=ca('sig'),s=ca('sig_s');return w.map((x,i)=>A4(`<div style="display:grid;place-items:center;height:100%;text-align:center"><div><div style="font-size:${x.length>5?120:190}px;font-weight:900;line-height:1;overflow-wrap:anywhere">${esc(x)}</div><p style="font-size:26px">${esc(s[i]||'')}</p></div></div>`,c('sig_t'),i+1,`style="background:${['#0b4f8a','#c8102e','#c8102e','#f6c21a'][i]};color:${i===3?'#101418':'#fff'}"`)).join('')}
-  case 'sti':return A4(`${HD(c('lab_t'),'#0b4f8a')}<div class="col2">${ca('lab').map(([a,b],i)=>`<div style="border:6px solid ${['#0b4f8a','#101418','#c8102e','#101418','#0b4f8a','#c8102e'][i]};background:${i===1?'#f6c21a':'#fff'};padding:18px;text-align:center"><b style="font-size:34px">${esc(a)}</b><br>${esc(b)}</div>`).join('')}</div>`,ci('sti'),1);
-  case 'kal':return A4(`${HD(c('cal_t'),'#101418')}<table style="font-size:14px"><thead><tr>${ca('cal_h').map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${ca('cal').map(([a,b])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td><td></td></tr>`).join('')}</tbody></table>`,ci('kal'),1);
+  case 'kon':return A4(`${HD(ci('kon'))}<div class="p-2"><div>${numRows(NUMS)}</div><div><h3 class="f">${esc(c('kon_ppl'))}</h3>${['c1','c2','away','doc'].map(k=>FLD(pf(k)[0],k)).join('')}<h3>${esc(c('meet'))}</h3>${['meet1','meet2'].map(k=>FLD(pf(k)[0],k)).join('')}</div></div><h3>${esc(c('help'))}</h3>${helpRows(4)}`,c('fridge'),1);
+  case 'pen':return A4(`${HD(ci('pen'))}<p class="p-lead">${esc(c('pen_cut'))}</p><div class="p-cards">${[1,2].map(()=>`<div class="p-card"><b>${esc(c('pen_call'))}</b><br>${PC('c1')}<br>${PC('c2')}<br><b>${esc(c('health'))}:</b> ${PC('health')}<br><b>${esc(c('meds'))}:</b> ${PC('meds')}<br><b>112 · 150 · 155 · 158</b></div>`).join('')}</div>`,ci('pen'),1);
+  case 'die':return A4(`${HD(c('kid_t'))}<div class="p-cards">${[1,2].map(()=>`<div class="p-card kidc"><b>${esc(c('kid_name'))}</b><span class="blank"></span><b>${esc(c('kid_parent'))}</b><span class="blank"></span><b>${esc(c('kid_phone'))}</b> ${PC('c1')}<br><b>${esc(c('kid_meet'))}</b> ${PC('meet1')}</div>`).join('')}</div><div class="p-bub">${esc(c('kid_lost'))}</div>`,ci('die'),1,'','kid');
+  case 'sir':return A4(`${HD(c('sir_t'))}${sirBox()}<p>${T('sir_note')}</p>`,ci('sir'),1);
+  case 'cis':return A4(`${HD(c('nums_t'))}${SOS(T('nums.112'))}${numRows(NUMS.slice(1))}<h3>${esc(c('mind'))}</h3>${helpRows(5)}`,ci('cis'),1);
+  case 'vyp':return A4(`${HD(c('out_t'))}<ol class="p-steps">${li(ca('out'))}</ol><div class="p-box p-alert">${esc(c('out_k'))}</div>`,ci('vyp'),1);
+  case 'sig':{const w=ca('sig'),s=ca('sig_s');return w.map((x,i)=>A4(`<div class="p-sig"><div class="w" style="font-size:${x.length<=2?220:x.length<=4?170:x.length<=6?128:x.length<=9?96:72}px">${esc(x)}</div><p>${esc(s[i]||'')}</p></div>`,c('sig_t'),i+1,`style="--sig:${['#0b4f8a','#c8102e','#c8102e','#1b1f24'][i]}"`,'full sig')).join('')}
+  case 'sti':return A4(`${HD(c('lab_t'))}<div class="p-2">${ca('lab').map(([a,b])=>`<div class="p-box p-label cut"><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}</div>`,ci('sti'),1);
+  case 'kal':return A4(`${HD(c('cal_t'))}<table><thead><tr>${ca('cal_h').map(x=>`<th scope="col">${esc(x)}</th>`).join('')}</tr></thead><tbody>${ca('cal').map(([a,b])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td><td></td></tr>`).join('')}</tbody></table>`,ci('kal'),1);
   case 'pla':return planPage();
   }return '';
 }
-function planPage(){const A=planAuto();return A4(`${HD(t('ct.plan_t'))}<p><b>${T('ct.hh')}:</b> ${esc(A.ppl)} · ${esc(A.home)}, ${esc(A.heat)}</p><div class="col2" style="font-size:14px"><div>${PLANF.slice(0,7).map(k=>`<p style="margin:0 0 6px"><b>${esc(pf(k)[0])}:</b> ${P(k)}</p>`).join('')}</div><div>${PLANF.slice(7).map(k=>`<p style="margin:0 0 6px"><b>${esc(pf(k)[0])}:</b> ${P(k)}</p>`).join('')}</div></div><div class="k"><b>${T('ct.sup')}:</b> ${T('ct.sup_t',{w:fmt(A.water,1),t:fmt(A.water*A.days),d:A.days,k:fmt(A.kcal),f:fmt(Math.floor(A.fd))})}</div>${A.steps.length?`<h3>${T('plan.steps')}</h3><ol>${li(A.steps)}</ol>`:''}<div class="k"><b>112</b> · <b>150</b> · <b>155</b> · <b>158</b> · <b>0800 500 333</b> IPčko</div>`,t('ct.plan_t'),1)}
+function planPage(){const A=planAuto();return A4(`${HD(t('ct.plan_t'))}<p class="p-lead"><b>${T('ct.hh')}:</b> ${esc(A.ppl)} · ${esc(A.home)}, ${esc(A.heat)}</p><div class="p-2">${PLANF.map(k=>FLD(pf(k)[0],k)).join('')}</div><div class="p-box p-tint"><b>${T('ct.sup')}:</b> ${T('ct.sup_t',{w:fmt(A.water,1),t:fmt(A.water*A.days),d:A.days,k:fmt(A.kcal),f:fmt(Math.floor(A.fd))})}</div>${A.steps.length?`<h3>${T('plan.steps')}</h3><ol>${li(A.steps)}</ol>`:''}${helpRows(1)}<p class="p-num"><b>112</b><span>150 · 155 · 158</span></p>`,t('ct.plan_t'),1)}
 
 function kidsBook(){
   const k=x=>t('kids.'+x),ka=x=>arr('kids.'+x),f=k('foot');
-  const pg=(i,b,bg='#fff')=>A4(b,f,i,`style="background:${bg}"`,'kid');
+  const pg=(i,b,cls='')=>A4(b,f,i,'','kid '+cls);
   const rules=ka('rules'),say=ka('say'),s=ka('s');
   return [
-  pg(1,`<div style="display:grid;place-items:center;text-align:center;height:100%"><div><div style="display:flex;justify-content:center;gap:16px;margin-bottom:18px">${SHAPE.square}${SHAPE.circle}${SHAPE.triangle.replace('fill="#f6c21a"','fill="#101418"')}</div>${CILI(250)}<h1 style="font-size:62px;margin-top:18px">${esc(k('cover1'))}<br>${esc(k('cover2'))}</h1><p style="font-size:24px">${esc(k('cover_s'))}</p><p style="font-size:20px">${esc(k('agent'))} <span style="display:inline-block;width:280px;border-bottom:3px solid #101418"></span></p></div></div>`,'#f6c21a'),
-  pg(2,`<h2>${esc(k('p2_t'))}</h2><div style="display:flex;gap:18px;align-items:center">${CILI(160)}<div class="bub">${esc(k('p2_b'))}</div></div><h3 style="font-size:24px">${esc(k('rules_t'))}</h3><div class="col3">${rules.map(([a,b],i)=>`<div style="border:4px solid #101418;padding:12px;text-align:center"><div style="display:flex;justify-content:center;margin-bottom:8px">${SHAPE[['square','circle','triangle'][i]]}</div><b style="font-size:21px">${esc(a)}</b><p>${esc(b)}</p></div>`).join('')}</div><div class="bub" style="margin-top:22px">${esc(k('p2_n'))}</div>`),
-  pg(3,`<h2>${esc(k('p3_t'))}</h2><div style="background:#c8102e;color:#fff;padding:22px;text-align:center;margin-bottom:14px"><b style="font-size:116px;line-height:1">112</b><p style="font-size:23px">${esc(k('p3_112'))}</p></div><div class="col3">${[['150','n150','#f6c21a','#101418'],['155','n155','#0b4f8a','#fff'],['158','n158','#101418','#fff']].map(([n,l,b,c])=>`<div style="background:${b};color:${c};padding:16px;text-align:center"><b style="font-size:50px">${n}</b><br>${esc(k(l))}</div>`).join('')}</div><h3 style="font-size:23px;margin-top:20px">${esc(k('say_t'))}</h3><ol style="font-size:19px">${li(say)}</ol><div class="bub">${esc(k('train'))}<span class="blank"></span><span style="font-size:15px">☐ ${esc(k('know'))}</span></div>`),
-  pg(4,`<h2>${esc(k('p4_t'))}</h2><p style="font-size:20px">${esc(k('p4_l'))}</p>${s.map(([a,b],i)=>`<div class="k">${sirenSvg(['wave','flat6','flat'][i])}<b style="font-size:20px">${esc(a)}</b><p style="font-size:18px;margin:4px 0 0">${esc(b)}</p></div>`).join('')}<div class="bub">${esc(k('p4_g'))}</div>`),
-  pg(5,`<h2>${esc(k('p5_t'))}</h2><p style="font-size:20px">${esc(k('p5_l'))}</p><div class="col2"><ul class="tick" style="font-size:18px">${li(ka('b1'))}</ul><ul class="tick" style="font-size:18px">${li(ka('b2'))}</ul></div><div class="bub">${esc(k('p5_w'))}</div><div style="border:4px dashed #101418;height:190px;display:grid;place-items:center;font-size:20px">${esc(k('draw_bag'))}</div>`),
-  pg(6,`<h2>${esc(k('p6_t'))}</h2><p style="font-size:19px">${esc(k('p6_l'))}</p><div class="k" style="font-size:18px">${ka('f').map(x=>`<b>${esc(x)}</b><span class="blank"></span>`).join('')}</div><div class="k" style="font-size:18px;border-color:#c8102e;border-width:5px"><b>${esc(k('meet'))}</b><span class="blank"></span></div><div class="k" style="font-size:18px"><b>${esc(k('task'))}</b><span class="blank"></span></div><div class="k" style="font-size:17px"><b>${esc(k('secret'))}</b> ☐</div><div style="border:4px dashed #101418;height:280px;padding:10px;font-size:17px">${esc(k('escape'))}</div>`),
-  pg(7,`<h2>${esc(k('p7_t'))}</h2><div class="bub" style="font-size:20px">${esc(k('p7_b'))}</div><div class="col2"><div class="k"><h3 style="font-size:22px">${esc(k('bal_t'))}</h3><p style="font-size:18px">${esc(k('bal'))}</p></div><div class="k"><h3 style="font-size:22px">${esc(k('g_t'))}</h3><p style="font-size:18px">${esc(k('g'))}</p></div></div><h3 style="font-size:22px">${esc(k('who_t'))}</h3><ul style="font-size:19px">${li(ka('who'))}</ul><div style="border:4px dashed #101418;height:170px;padding:12px;font-size:18px">${esc(k('calm'))}</div>`),
-  pg(8,`<h2>${esc(k('p8_t'))}</h2><ol style="font-size:19px">${ka('quiz').map(x=>`<li style="margin:7px 0">${esc(x)}</li>`).join('')}</ol><p style="font-size:13px">${esc(k('ans'))}</p><div style="border:8px solid #101418;padding:24px;text-align:center;margin-top:16px;background:#f6c21a"><div style="display:flex;justify-content:center;gap:12px">${SHAPE.square}${SHAPE.circle}${SHAPE.triangle}</div><h2 style="font-size:44px;margin-top:12px">${esc(k('dip'))}</h2><p style="font-size:22px">${esc(k('dip_s'))}</p><p style="font-size:20px">${esc(k('dip_g'))} <span style="display:inline-block;width:300px;border-bottom:3px solid #101418"></span></p><p style="font-size:18px">${esc(k('dip_f'))}</p><div style="display:flex;justify-content:space-between;margin-top:22px;font-size:16px"><span>${esc(k('date'))} ____________</span><span>${esc(k('sign'))} ____________</span></div></div>`)].join('');
+  pg(1,`<div class="p-cover">${SHAPES}${CILI(220)}<h1>${esc(k('cover1'))}<br>${esc(k('cover2'))}</h1><p class="p-lead">${esc(k('cover_s'))}</p><div class="p-field wide"><span class="l">${esc(k('agent'))}</span><span class="v"></span></div></div>`,'full'),
+  pg(2,`<h2>${esc(k('p2_t'))}</h2><div class="p-row">${CILI(120)}<div class="p-bub">${esc(k('p2_b'))}</div></div><h3>${esc(k('rules_t'))}</h3><div class="p-3">${rules.map(([a,b],i)=>`<div class="p-box p-rule">${SHAPE[['square','circle','triangle'][i]]}<b>${esc(a)}</b><p>${esc(b)}</p></div>`).join('')}</div><div class="p-bub">${esc(k('p2_n'))}</div>`),
+  pg(3,`<h2>${esc(k('p3_t'))}</h2>${SOS(k('p3_112'))}<div class="p-3">${[['150','n150'],['155','n155'],['158','n158']].map(([n,l])=>`<div class="p-box p-tile"><b>${n}</b><span>${esc(k(l))}</span></div>`).join('')}</div><h3>${esc(k('say_t'))}</h3><ol class="p-steps">${li(say)}</ol><div class="p-bub">${esc(k('train'))}<span class="blank"></span>${CHK([k('know')])}</div>`),
+  pg(4,`<h2>${esc(k('p4_t'))}</h2><p class="p-lead">${esc(k('p4_l'))}</p>${s.map(([a,b],i)=>`<div class="p-box p-sir">${sirenSvg(['wave','flat6','flat'][i])}<h3>${esc(a)}</h3><p>${esc(b)}</p></div>`).join('')}<div class="p-bub">${esc(k('p4_g'))}</div>`),
+  pg(5,`<h2>${esc(k('p5_t'))}</h2><p class="p-lead">${esc(k('p5_l'))}</p><div class="p-2">${CHK(ka('b1'))}${CHK(ka('b2'))}</div><div class="p-bub">${esc(k('p5_w'))}</div><div class="p-draw">${esc(k('draw_bag'))}</div>`),
+  pg(6,`<h2>${esc(k('p6_t'))}</h2><p class="p-lead">${esc(k('p6_l'))}</p>${ka('f').map(x=>LINE(x)).join('')}<div class="p-alertf">${LINE(k('meet'))}</div>${LINE(k('task'))}${CHK([k('secret')])}<div class="p-draw tall">${esc(k('escape'))}</div>`),
+  pg(7,`<h2>${esc(k('p7_t'))}</h2><div class="p-bub">${esc(k('p7_b'))}</div><div class="p-2"><div class="p-box"><h3 class="f">${esc(k('bal_t'))}</h3><p>${esc(k('bal'))}</p></div><div class="p-box"><h3 class="f">${esc(k('g_t'))}</h3><p>${esc(k('g'))}</p></div></div><h3>${esc(k('who_t'))}</h3><ul>${li(ka('who'))}</ul><div class="p-draw">${esc(k('calm'))}</div>`),
+  pg(8,`<h2>${esc(k('p8_t'))}</h2><ol class="p-steps">${li(ka('quiz'))}</ol><p class="note">${esc(k('ans'))}</p><div class="p-dip">${SHAPES}<h2>${esc(k('dip'))}</h2><p class="p-lead">${esc(k('dip_s'))}</p><div class="p-field wide"><span class="l">${esc(k('dip_g'))}</span><span class="v"></span></div><p>${esc(k('dip_f'))}</p><div class="p-2">${LINE(k('date'))}${LINE(k('sign'))}</div></div>`)].join('');
 }
 function adultBook(){
   const A=planAuto(),a=x=>t('adult.'+x),aa=x=>arr('adult.'+x),f=a('foot');
-  const src=`<p style="font-size:12px;margin-top:8px">${esc(a('src'))}</p>`;
-  const pg=(i,title,b,c)=>A4(`${HD(title,c)}${b}${src}`,f,i);
+  const src=`<p class="note p-src">${esc(a('src'))}</p>`;
+  const pg=(i,title,b)=>A4(`${HD(title)}${b}${i===8?src:''}`,f,i);
+  const yours=(txt)=>GENERIC?'':`<div class="p-box p-tint">${esc(txt)}</div>`;
   return [
-  A4(`<svg viewBox="0 0 794 680" width="794" height="680" style="display:block;margin:-52px -58px 0" aria-hidden="true"><rect width="794" height="680" fill="#0b4f8a"/><circle cx="520" cy="300" r="250" fill="#f6c21a"/><rect x="40" y="40" width="300" height="300" fill="#fff"/><path d="M180 290a170 170 0 0 1 340 0L640 680Z" fill="#c8102e"/><rect x="330" y="70" width="40" height="90" fill="#101418"/><rect x="370" y="98" width="80" height="36" fill="#2e7d32"/></svg><div style="padding-top:26px"><h1 style="font-size:62px;color:#fff">Buď v chille</h1><p style="font-size:24px">${esc(a('cover_s'))}</p><p>${esc(a('cover_n'))}</p></div>`,f,1,'style="background:#0b4f8a;color:#fff"'),
-  pg(2,a('s6_t'),`<div class="col2">${aa('s6').map(([x,y],i)=>`<div class="k" style="border-color:${['#c8102e','#0b4f8a','#101418','#101418','#c8102e','#0b4f8a'][i]};border-style:${i===3?'dashed':'solid'};border-width:5px;margin:0"><b style="font-size:36px;line-height:1">${i+1}</b><h3>${esc(x)}</h3><p style="margin:0">${esc(y)}</p></div>`).join('')}</div>${GENERIC?'':`<div class="k" style="background:#f6c21a">${esc(a('yours').replace('{p}',A.ppl).replace('{d}',A.days).replace('{w}',fmt(A.water,1)).replace('{t}',fmt(A.water*A.days)).replace('{k}',fmt(A.kcal)).replace('{f}',fmt(Math.floor(A.fd))))}</div>`}`),
-  pg(3,a('sup_t'),`<div class="col2"><div><h3>${esc(a('water_t'))}</h3><ul>${li(aa('water'))}</ul><h3>${esc(a('food_t'))}</h3><ul>${li(aa('food'))}</ul></div><div><h3>${esc(a('buy_t'))}</h3><ul class="tick">${li(aa('buy'))}</ul><h3>${esc(a('med_t'))}</h3><ul>${li(aa('med'))}</ul></div></div>`,'#0b4f8a'),
-  pg(4,a('sh_t'),`${SIR().map((s,i)=>`<div class="k">${sirenSvg(SIRK[i])}<h3 style="margin:4px 0">${esc(s[0])} · ${esc(s[1])}</h3><p style="margin:0">${esc(s[2])}</p></div>`).join('')}<div class="col2"><div><h3>${esc(a('how_t'))}</h3><ul>${li(aa('how'))}</ul></div><div><h3>${esc(a('room_t'))}</h3><ul>${li(aa('room'))}</ul></div></div><p style="font-size:13px">${esc(a('iodine'))}</p>`,'#101418'),
-  pg(5,a('ev_t'),`<div class="col2"><div><h3>${esc(a('before'))}</h3><ul>${li(aa('before_l'))}</ul><h3>${esc(a('during'))}</h3><ul>${li(aa('during_l'))}</ul><h3>${esc(a('after'))}</h3><ul>${li(aa('after_l'))}</ul></div><div><h3>${esc(a('bag_t'))}</h3><p>${esc(a('bag_lim'))}</p><ul class="tick">${li(aa('bag'))}</ul>${GENERIC?'':`<div class="k">${esc(tv(a('bag_y'),{b:A.bag}))} ${P('meet1')}</div>`}</div></div>`),
-  pg(6,a('em_t'),`<div class="col2" style="font-size:13.5px">${aa('em').map(([x,y])=>`<div style="border-left:6px solid #c8102e;padding:4px 10px"><b>${esc(x)}</b><br>${esc(y)}</div>`).join('')}</div>`),
-  pg(7,a('bo_t'),`<div class="col2"><div><h3>${esc(a('have_t'))}</h3><ul class="tick">${li(aa('have'))}</ul></div><div><h3>${esc(a('warm_t'))}</h3><ul>${li(aa('warm'))}</ul>${GENERIC?'':`<div class="k">${esc(tv(a('bo_y'),{w:fmt(A.water*14),k:fmt(A.kcal*14),h:A.heat}))}</div>`}</div></div>`,'#f6c21a'),
-  pg(8,a('ct_t'),`<div class="col2"><div>${NUMS.map(n=>`<p style="margin:0 0 7px"><b style="font-size:24px">${n}</b> ${T('nums.'+n)}</p>`).join('')}<h3>${esc(a('ours'))}</h3><p><b>${esc(a('c1'))}</b> ${P('c1')}</p><p><b>${esc(a('away'))}</b> ${P('away')}</p><p><b>${esc(a('meet'))}</b> ${P('meet2')}</p></div><div><h3>${esc(a('hard'))}</h3>${helpRows(5)}<h3>${esc(a('info_t'))}</h3><ul>${li(aa('info'))}</ul></div></div><div class="k" style="background:#101418;color:#fff">${esc(a('breath'))}</div>`,'#0b4f8a')].join('');
+  A4(`<div class="p-cover left"><svg viewBox="0 0 120 120" width="120" height="120" aria-hidden="true">${LOGO.replace(/^<svg[^>]*>/,'').replace('</svg>','')}</svg><span class="p-bar"></span><h1>Buď v chille</h1><p class="p-lead">${esc(a('cover_s'))}</p><p>${esc(a('cover_n'))}</p>${src}</div>`,f,1,'','full'),
+  pg(2,a('s6_t'),`<div class="p-2">${aa('s6').map(([x,y],i)=>`<div class="p-box"><span class="p-n">${i+1}</span><h3 class="f">${esc(x)}</h3><p>${esc(y)}</p></div>`).join('')}</div>${yours(a('yours').replace('{p}',A.ppl).replace('{d}',A.days).replace('{w}',fmt(A.water,1)).replace('{t}',fmt(A.water*A.days)).replace('{k}',fmt(A.kcal)).replace('{f}',fmt(Math.floor(A.fd))))}`),
+  pg(3,a('sup_t'),`<div class="p-2"><div><h3 class="f">${esc(a('water_t'))}</h3><ul>${li(aa('water'))}</ul><h3>${esc(a('food_t'))}</h3><ul>${li(aa('food'))}</ul></div><div><h3 class="f">${esc(a('buy_t'))}</h3>${CHK(aa('buy'))}<h3>${esc(a('med_t'))}</h3><ul>${li(aa('med'))}</ul></div></div>`),
+  pg(4,a('sh_t'),`${sirBox()}<div class="p-2"><div><h3>${esc(a('how_t'))}</h3><ul>${li(aa('how'))}</ul></div><div><h3>${esc(a('room_t'))}</h3><ul>${li(aa('room'))}</ul></div></div><div class="p-box p-alert">${esc(a('iodine'))}</div>`),
+  pg(5,a('ev_t'),`<div class="p-2"><div><h3 class="f">${esc(a('before'))}</h3><ul>${li(aa('before_l'))}</ul><h3>${esc(a('during'))}</h3><ul>${li(aa('during_l'))}</ul><h3>${esc(a('after'))}</h3><ul>${li(aa('after_l'))}</ul></div><div><h3 class="f">${esc(a('bag_t'))}</h3><p>${esc(a('bag_lim'))}</p>${CHK(aa('bag'))}${GENERIC?'':`<div class="p-box p-tint">${esc(tv(a('bag_y'),{b:A.bag}))} ${P('meet1')}</div>`}</div></div>`),
+  pg(6,a('em_t'),`<div class="p-2">${aa('em').map(([x,y])=>`<div class="p-box p-left"><h3 class="f">${esc(x)}</h3><p>${esc(y)}</p></div>`).join('')}</div>`),
+  pg(7,a('bo_t'),`<div class="p-2"><div><h3 class="f">${esc(a('have_t'))}</h3>${CHK(aa('have'))}</div><div><h3 class="f">${esc(a('warm_t'))}</h3><ul>${li(aa('warm'))}</ul>${yours(tv(a('bo_y'),{w:fmt(A.water*14),k:fmt(A.kcal*14),h:A.heat}))}</div></div>`),
+  pg(8,a('ct_t'),`${SOS(T('nums.112'))}<div class="p-2"><div>${numRows(NUMS.slice(1))}<h3>${esc(a('hard'))}</h3>${helpRows(5)}</div><div><h3 class="f">${esc(a('ours'))}</h3>${FLD(a('c1'),'c1')}${FLD(a('away'),'away')}${FLD(a('meet'),'meet2')}<h3>${esc(a('info_t'))}</h3><ul>${li(aa('info'))}</ul></div></div><div class="p-box p-strong">${esc(a('breath'))}</div>`)].join('');
 }
-function oneKg(){const o=x=>t('one.'+x);return A4(`<div style="display:flex;align-items:center;gap:16px;margin-bottom:12px">${CILI(170)}<div><h2 style="font-size:52px;margin:0">${esc(o('kg_t'))}</h2><p style="font-size:20px;margin:0">${esc(o('kg_s'))}</p></div></div><div class="col2" style="gap:14px">${arr('one.kg').map(([x,s])=>`<div style="border:4px solid #101418;border-radius:22px;padding:16px;display:flex;gap:16px;align-items:center;font-size:22px;font-weight:600;min-height:172px">${SHAPE[s]||SHAPE.circle}<span>${esc(x)}</span></div>`).join('')}</div><div style="display:flex;gap:16px;margin-top:16px;align-items:center"><div style="background:#c8102e;color:#fff;padding:12px 22px;font-size:72px;font-weight:900">112</div><p style="font-size:15px;margin:0">${esc(o('kg_n'))}</p></div>`,o('kg_t'),1,'','kid')}
-function oneZs(){const o=x=>t('one.'+x),oa=x=>arr('one.'+x);return A4(`${HD(o('zs_t'))}<p style="margin-top:-6px">${esc(o('zs_s'))}</p><div class="col2"><div><div style="background:#c8102e;color:#fff;padding:12px;margin-bottom:10px"><b style="font-size:20px">${esc(o('zs_nums'))}</b><div style="display:flex;justify-content:space-between;font-size:36px;font-weight:900"><span>112</span><span>150</span><span>155</span><span>158</span></div></div><h3>${esc(o('zs_sir'))}</h3><ul>${li(oa('zs_sir_l'))}</ul><h3>${esc(o('zs_do'))}</h3><ul>${li(oa('zs_do_l'))}</ul></div><div><h3>${esc(o('zs_bag'))}</h3><ul class="tick">${li(oa('zs_bag_l'))}</ul><h3>${esc(o('zs_calm'))}</h3><ul>${li(oa('zs_calm_l'))}</ul><div style="border:3px dashed #101418;padding:12px;margin-top:12px"><b>${esc(o('zs_card'))}</b>${oa('zs_card_f').map(x=>`<p style="margin:6px 0 0">${esc(x)}</p><span class="blank"></span>`).join('')}</div></div></div><div style="display:flex;justify-content:flex-end;margin-top:6px">${CILI(110)}</div>`,o('zs_t'),1)}
-function oneAd(){const A=planAuto(),o=x=>t('one.'+x);return A4(`${HD(o('ad_t'))}<p style="margin-top:-6px">${esc(o('ad_s'))}</p><div class="col2" style="gap:12px">${arr('one.ad_blocks').map(([x,y],i)=>`<div style="border-left:8px ${i%4===2?'dashed':'solid'} ${['#0b4f8a','#c8102e','#101418','#101418'][i%4]};padding:4px 12px"><b style="font-size:18px">${esc(x)}</b><br>${esc(y)}</div>`).join('')}</div><div class="k">${esc(o('ad_sir'))}</div>${GENERIC?'':`<div class="k" style="background:#f6c21a">${esc(tv(o('ad_y'),{w:fmt(A.water,1),d:A.days,t:fmt(A.water*A.days),k:fmt(A.kcal)}))}</div>`}<div class="col3">${NUMS.slice(0,3).map(n=>`<div style="background:#c8102e;color:#fff;padding:10px;text-align:center"><b style="font-size:34px">${n}</b><br>${T('nums.'+n)}</div>`).join('')}</div><p style="margin-top:10px">${helpRows(3).replace(/<p style="margin:0 0 5px">/g,'<span style="margin-right:14px">').replace(/<\/p>/g,'</span>')}</p>`,o('ad_t'),1)}
+function oneKg(){const o=x=>t('one.'+x);return A4(`<div class="p-row">${CILI(120)}<div><h2>${esc(o('kg_t'))}</h2><p class="p-lead">${esc(o('kg_s'))}</p></div></div><div class="p-2">${arr('one.kg').map(([x,s])=>`<div class="p-box p-kg">${SHAPE[s]||SHAPE.circle}<span>${esc(x)}</span></div>`).join('')}</div>${SOS(o('kg_n'))}`,o('kg_t'),1,'','kid')}
+function oneZs(){const o=x=>t('one.'+x),oa=x=>arr('one.'+x);return A4(`${HD(o('zs_t'))}<p class="p-lead">${esc(o('zs_s'))}</p><div class="p-box p-tint p-big"><b>${esc(o('zs_nums'))}</b><span>112 · 150 · 155 · 158</span></div><div class="p-2"><div><h3 class="f">${esc(o('zs_sir'))}</h3><ul>${li(oa('zs_sir_l'))}</ul><h3>${esc(o('zs_do'))}</h3><ul>${li(oa('zs_do_l'))}</ul></div><div><h3 class="f">${esc(o('zs_bag'))}</h3>${CHK(oa('zs_bag_l'))}<h3>${esc(o('zs_calm'))}</h3><ul>${li(oa('zs_calm_l'))}</ul></div></div><div class="p-box cut"><h3 class="f">${esc(o('zs_card'))}</h3><div class="p-2">${oa('zs_card_f').map(x=>LINE(x)).join('')}</div></div>`,o('zs_t'),1,'','one')}
+function oneAd(){const A=planAuto(),o=x=>t('one.'+x);return A4(`${HD(o('ad_t'))}<p class="p-lead">${esc(o('ad_s'))}</p><div class="p-2">${arr('one.ad_blocks').map(([x,y])=>`<div class="p-box p-left"><h3 class="f">${esc(x)}</h3><p>${esc(y)}</p></div>`).join('')}</div><div class="p-box p-alert">${esc(o('ad_sir'))}</div>${GENERIC?'':`<div class="p-box p-tint">${esc(tv(o('ad_y'),{w:fmt(A.water,1),d:A.days,t:fmt(A.water*A.days),k:fmt(A.kcal)}))}</div>`}<div class="p-2"><div>${numRows(NUMS.slice(0,4))}</div><div>${helpRows(2)}</div></div>`,o('ad_t'),1,'','one')}
 function famSheet(){
   const f=x=>t('fam.'+x),fa=x=>arr('fam.'+x);
-  const tbl=(head,rows,n)=>`<table><thead><tr>${head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${(rows||Array(n).fill('')).map(r=>`<tr><td>${esc(r)}</td>${head.slice(1).map(()=>'<td></td>').join('')}</tr>`).join('')}</tbody></table>`;
-  const p1=A4(`${HD(f('t'))}<p style="margin:-6px 0 4px;font-size:13px">${esc(f('s'))}</p><div class="k" style="border-color:#c8102e;padding:6px 10px;font-size:13px;margin:4px 0"><b>${esc(f('warn'))}</b></div><h3>${esc(f('members'))}</h3>${tbl(fa('mh'),null,5)}<h3>${esc(f('ins'))}</h3>${tbl(fa('ins_h'),fa('ins_r'))}<h3>${esc(f('util'))}</h3>${tbl(fa('util_h'),fa('util_r'))}`,f('t'),1,'','fam');
-  const p2=A4(`${HD(f('t'),'#0b4f8a')}<div class="col2"><div><h3 style="margin-top:0">${esc(f('near'))}</h3>${tbl(fa('near_h'),null,3)}<h3>${esc(f('meet'))}</h3><table><tbody>${fa('meet_r').map(r=>`<tr><td style="width:36%">${esc(r)}</td><td></td></tr>`).join('')}</tbody></table><h3>${esc(f('secret'))}</h3><div class="k" style="font-size:13px;margin:0"><p style="margin:0 0 6px"><b>${esc(f('secret_y'))}</b></p><p style="margin:0 0 6px">${esc(f('secret_s'))}</p><p style="margin:0">${esc(f('secret_f'))}</p><span class="blank"></span><p style="margin:0">${esc(f('secret_c'))}</p><span class="blank"></span></div><h3>${esc(f('misc'))}</h3><table><tbody>${fa('misc_r').map(r=>`<tr><td style="width:46%">${esc(r)}</td><td></td></tr>`).join('')}</tbody></table></div><div><h3 style="margin-top:0">${esc(f('imp'))}</h3><table><tbody>${fa('imp_r').map(r=>`<tr><td style="width:52%">${esc(r)}</td><td></td></tr>`).join('')}</tbody></table><div style="background:#c8102e;color:#fff;padding:10px;margin-top:12px;font-weight:800;font-size:20px">112 · 150 · 155 · 158</div><p style="margin-top:16px">${esc(f('upd'))} ________________ &nbsp; ${esc(f('sign'))} ______________</p></div></div>`,f('t'),2,'','fam');
+  const tbl=(head,rows,n)=>`<table><thead><tr>${head.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${(rows||Array(n).fill('')).map(r=>`<tr><th scope="row">${esc(r)}</th>${head.slice(1).map(()=>'<td></td>').join('')}</tr>`).join('')}</tbody></table>`;
+  const kv=(rows,w)=>`<table class="kv"><tbody>${rows.map(r=>`<tr><th scope="row" style="width:${w}%">${esc(r)}</th><td></td></tr>`).join('')}</tbody></table>`;
+  const p1=A4(`${HD(f('t'))}<p class="p-lead">${esc(f('s'))}</p><div class="p-2">${LINE(f('upd'))}${LINE(f('sign'))}</div><div class="p-box p-alert"><b>${esc(f('warn'))}</b></div><h3>${esc(f('members'))}</h3>${tbl(fa('mh'),null,5)}<h3>${esc(f('ins'))}</h3>${tbl(fa('ins_h'),fa('ins_r'))}<h3>${esc(f('util'))}</h3>${tbl(fa('util_h'),fa('util_r'))}`,f('t'),1,'','fam');
+  const p2=A4(`${HD(f('t'))}<h3 class="f">${esc(f('near'))}</h3>${tbl(fa('near_h'),null,3)}<h3>${esc(f('meet'))}</h3>${kv(fa('meet_r'),38)}<h3>${esc(f('secret'))}</h3><div class="p-box p-alert"><p><b>${esc(f('secret_y'))}</b></p><p>${esc(f('secret_s'))}</p>${LINE(f('secret_f'))}${LINE(f('secret_c'))}</div><h3>${esc(f('misc'))}</h3>${kv(fa('misc_r'),46)}<h3>${esc(f('imp'))}</h3>${kv(fa('imp_r'),52)}<p class="p-num"><b>112</b><span>150 · 155 · 158</span></p>`,f('t'),2,'','fam');
   return p1+p2;
 }
 function workbook(){
@@ -692,16 +752,17 @@ function workbook(){
   const lines=n=>Array(n).fill('<span class="blank"></span>').join('');
   const buy=FOOD.filter(f=>S.food.buy[f[0]]),miss=gearItems().filter(g=>(S.gear[g.id]||0)<g.q),bag=bagItems(),steps=weakSteps(12),plan=PLANF.filter(k=>!S.plan[k]);
   const pages=[];
-  pages.push(`${HD(w('t'))}<p>${esc(w('s').replace('{d}',ds))}</p><h3>${esc(w('p1'))}</h3><p>${esc(A.ppl)} · ${esc(A.home)}, ${esc(A.heat)}</p><div class="k" style="background:#f6c21a">${esc(tv(w('goal'),{d:A.days,w:fmt(A.water,1),t:fmt(A.water*A.days),k:fmt(A.kcal)}))}<br>${esc(tv(w('now'),{f:fmt(Math.floor(A.fd)),a:a.answered?Math.round(a.pct*100)+' %':w('noa')}))}</div><h3>${esc(w('steps'))}</h3>${steps.length?`<table><thead><tr><th style="width:24px"></th><th></th><th style="width:120px">${esc(w('done'))}</th></tr></thead><tbody>${steps.map(s=>`<tr><td>☐</td><td>${esc(s)}</td><td></td></tr>`).join('')}</tbody></table>`:lines(6)}`);
-  const chunk=(a,n)=>{const o=[];for(let i=0;i<a.length;i+=n)o.push(a.slice(i,i+n));return o.length?o:[[]]};
-  const th4=`<thead><tr><th style="width:24px"></th><th></th><th style="width:80px">×</th><th style="width:90px">${esc(w('price'))}</th></tr></thead>`;
-  if(buy.length){chunk(buy,24).forEach((part,pi,all)=>pages.push(`${HD(w('shop'),'#0b4f8a')}<table>${th4}<tbody>${part.map(f=>`<tr><td>☐</td><td>${esc(fname(f[0]))} <small>(${esc(fpack(f[0]))})</small></td><td>${S.food.buy[f[0]]}</td><td></td></tr>`).join('')}${pi===all.length-1?Array(Math.max(2,24-part.length)).fill('<tr><td>☐</td><td></td><td></td><td></td></tr>').join(''):''}</tbody></table>`))}
-  else pages.push(`${HD(w('shop'),'#0b4f8a')}<p>${esc(w('nobuy'))}</p><table><tbody>${Array(22).fill('<tr><td style="width:24px">☐</td><td></td><td style="width:90px"></td></tr>').join('')}</tbody></table>`);
-  if(miss.length)chunk(miss,26).forEach(part=>pages.push(`${HD(w('gear'),'#101418')}<table>${th4}<tbody>${part.map(g=>`<tr><td>☐</td><td>${T('gi.'+g.id)}</td><td>${fmt(g.q-(S.gear[g.id]||0))}</td><td></td></tr>`).join('')}</tbody></table>`));
-  else pages.push(`${HD(w('gear'),'#101418')}<p>${esc(w('nogear'))}</p>${lines(10)}`);
-  pages.push(`${HD(w('bag'),'#101418')}<div class="col2"><ul class="tick">${bag.slice(0,Math.ceil(bag.length/2)).map(b=>`<li>${S.bag[b[0]]?'✓ ':''}${esc(bagName(b[0]))}</li>`).join('')}</ul><ul class="tick">${bag.slice(Math.ceil(bag.length/2)).map(b=>`<li>${S.bag[b[0]]?'✓ ':''}${esc(bagName(b[0]))}</li>`).join('')}</ul></div>${lines(4)}`);
-  pages.push(`${HD(w('plan'))}${(plan.length?plan:PLANF.slice(0,6)).map(k=>`<p style="margin:6px 0 0"><b>${esc(pf(k)[0])}</b></p><span class="blank"></span>`).join('')}`);
-  pages.push(`${HD(w('check'),'#0b4f8a')}<table style="font-size:12px"><thead><tr><th></th>${arr('wb.months').map(m=>`<th>${esc(m)}</th>`).join('')}</tr></thead><tbody>${arr('ct.cal').map(([x])=>`<tr><td>${esc(x)}</td>${Array(12).fill('<td></td>').join('')}</tr>`).join('')}</tbody></table><h3>${esc(w('notes'))}</h3>${lines(10)}`);
+  const th4=lbl=>`<thead><tr><th scope="col" class="c"><span class="sr">✓</span></th><th scope="col">${esc(lbl)}</th><th scope="col" class="n">×</th><th scope="col" class="m">${esc(w('price'))}</th></tr></thead>`;
+  const box='<td class="c"><span class="bx"></span></td>';
+  pages.push(`${HD(w('t'))}<p class="p-lead">${esc(w('s').replace('{d}',ds))}</p><h3>${esc(w('p1'))}</h3><p>${esc(A.ppl)} · ${esc(A.home)}, ${esc(A.heat)}</p><div class="p-box p-tint">${esc(tv(w('goal'),{d:A.days,w:fmt(A.water,1),t:fmt(A.water*A.days),k:fmt(A.kcal)}))}<br>${esc(tv(w('now'),{f:fmt(Math.floor(A.fd)),a:a.answered?Math.round(a.pct*100)+' %':w('noa')}))}</div><h3>${esc(w('steps'))}</h3>${steps.length?`<table><thead><tr><th scope="col" class="c"><span class="sr">✓</span></th><th scope="col"></th><th scope="col" class="m">${esc(w('done'))}</th></tr></thead><tbody>${steps.map(s=>`<tr>${box}<td>${esc(s)}</td><td></td></tr>`).join('')}</tbody></table>`:lines(6)}`);
+  if(buy.length)pages.push(`${HD(w('shop'))}<table>${th4(w('shop'))}<tbody>${buy.map(f=>`<tr>${box}<td>${esc(fname(f[0]))} <small>(${esc(fpack(f[0]))})</small></td><td class="n">${S.food.buy[f[0]]}</td><td></td></tr>`).join('')}${Array(3).fill(`<tr>${box}<td></td><td></td><td></td></tr>`).join('')}</tbody></table>`);
+  else pages.push(`${HD(w('shop'))}<p>${esc(w('nobuy'))}</p><table><tbody>${Array(14).fill(`<tr>${box}<td></td><td class="m"></td></tr>`).join('')}</tbody></table>`);
+  if(miss.length)pages.push(`${HD(w('gear'))}<table>${th4(w('gear'))}<tbody>${miss.map(g=>`<tr>${box}<td>${T('gi.'+g.id)}</td><td class="n">${fmt(g.q-(S.gear[g.id]||0))}</td><td></td></tr>`).join('')}</tbody></table>`);
+  else pages.push(`${HD(w('gear'))}<p>${esc(w('nogear'))}</p>${lines(8)}`);
+  const bn=bag.map(b=>bagName(b[0])),bo=bag.map(b=>!!S.bag[b[0]]),h=Math.ceil(bn.length/2);
+  pages.push(`${HD(w('bag'))}<div class="p-2">${CHK(bn.slice(0,h),bo.slice(0,h))}${CHK(bn.slice(h),bo.slice(h))}</div>${lines(3)}`);
+  pages.push(`${HD(w('plan'))}${(plan.length?plan:PLANF.slice(0,6)).map(k=>LINE(pf(k)[0])).join('')}`);
+  pages.push(`${HD(w('check'))}<table class="cal"><thead><tr><th scope="col"></th>${arr('wb.months').map(m=>`<th scope="col">${esc(m)}</th>`).join('')}</tr></thead><tbody>${arr('ct.cal').map(([x])=>`<tr><th scope="row">${esc(x)}</th>${Array(12).fill('<td></td>').join('')}</tr>`).join('')}</tbody></table><h3>${esc(w('notes'))}</h3>${lines(4)}`);
   return pages.map((b,i)=>A4(b,w('t'),i+1)).join('');
 }
 function listBook(k){
@@ -711,8 +772,8 @@ function listBook(k){
   if(k==='lbag')bagItems().forEach(b=>rows.push([bagName(b[0]),bagDesc(b[0],Math.max(1,persons(S.p))),!!S.bag[b[0]]]));
   if(k==='lsteps'){auditQs().filter(q=>S.audit[q[0]]!=null&&sc(q)<2).forEach(q=>rows.push([aqText(q[0])[2],t('areas.'+q[1])]));risks().forEach(r=>rows.push([r,'']))}
   if(k==='lnews'&&FEED)[...FEED.items].sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,60).forEach(i=>rows.push([i.title,`${i.date} · ${(FEED.sources.find(x=>x.id===i.src)||{}).name||''} · ${goodUrl(i.url)?i.url:''}`]));
-  const per=k==='lnews'?14:20,pages=[];for(let i=0;i<Math.max(rows.length,1);i+=per)pages.push(rows.slice(i,i+per));
-  return pages.map((part,pi)=>A4(`${HD(T2)}${pi===0?`<p style="margin-top:-6px">${esc(t('ct.hh'))}: ${esc(planAuto().ppl)}</p>`:''}<table><tbody>${(part.length?part:[['','']]).map(([a,b,c])=>`<tr><td style="width:28px;font-size:18px">${c?'☑':'☐'}</td><td><b>${esc(a)}</b>${b?`<br><small style="overflow-wrap:anywhere">${esc(b)}</small>`:''}</td></tr>`).join('')}${pi===pages.length-1?Array(Math.max(0,Math.min(6,per-part.length))).fill('<tr><td>☐</td><td></td></tr>').join(''):''}</tbody></table>`,T2,pi+1)).join('');
+  const body=(rows.length?rows:[['','']]).map(([a,b,c])=>`<li${c?' class="on"':''}><b>${esc(a)}</b>${b?`<br><small>${esc(b)}</small>`:''}</li>`).join('');
+  return A4(`${HD(T2)}<p class="p-lead">${esc(t('ct.hh'))}: ${esc(planAuto().ppl)}</p><ul class="p-check p-list">${body}${Array(3).fill('<li></li>').join('')}</ul>`,T2,1);
 }
 function bookHtml(k){if(/^l(shop|gear|bag|steps|news)$/.test(k))return listBook(k);switch(k){case 'kids':return kidsBook();case 'adult':return adultBook();case 'onekg':return oneKg();case 'onezs':return oneZs();case 'onead':return oneAd();case 'fam':return famSheet();case 'wb':return workbook();case 'plan':return planPage();case 'cards':return CARDS.filter(c=>S.cards[c]).map(cardPage).join('')}return ''}
 const titleOf=k=>({plan:t('plan.h1'),cards:t('cards.print')}[k]||(L.print?.items?.[k]||SK.print.items[k]||[k])[0]);
@@ -723,20 +784,8 @@ async function saveFile(name,data,type){if(!DL){toast(t('ui.dl_na'));return fals
 function loadScript(src,sri){return new Promise((res,rej)=>{const old=document.querySelector(`script[src="${src}"]`);if(old&&old.dataset.ok)return res();old?.remove();const s=document.createElement('script');s.src=src;s.integrity=sri;s.crossOrigin='anonymous';s.referrerPolicy='no-referrer';s.onload=()=>{s.dataset.ok=1;res()};s.onerror=rej;document.head.appendChild(s)})}
 let busy=false;
 async function makePdf(k){
-  const st=$('#pdf-status')||{set textContent(v){toast(v)}};
   if(k==='cards'&&!CARDS.some(c=>S.cards[c])){toast(t('ui.pick_card'));return}
-  if(!DL||!navigator.onLine){openPrint(k);return}
-  if(busy)return;busy=true;st.textContent=t('print.prep');
-  let host;
-  try{
-    await loadScript('https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js','sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==');
-    await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js','sha512-qZvrmS2ekKPF2mSznTQsxqPgnpkI4DNTlrdUmTzrDgektczlKNRRhy5X5AAOnx5S09ydFYWWNSfcEqDTTHgtNA==');
-    try{await document.fonts.ready}catch(e){}
-    host=document.createElement('div');host.style.cssText='position:fixed;left:-10000px;top:0;width:794px';host.innerHTML=bookHtml(k);document.body.appendChild(host);fitPages(host);
-    const pages=[...host.querySelectorAll('.a4')];const pdf=new window.jspdf.jsPDF({unit:'px',format:[794,1123],hotfixes:['px_scaling'],compress:true});
-    for(let i=0;i<pages.length;i++){st.textContent=t('print.page',{i:i+1,n:pages.length});pages[i].style.margin='0';pages[i].style.boxShadow='none';const c=await window.html2canvas(pages[i],{scale:2,backgroundColor:'#ffffff',logging:false});if(i)pdf.addPage([794,1123]);pdf.addImage(c.toDataURL('image/jpeg',.9),'JPEG',0,0,794,1123)}
-    await DL.save({filename:fileName(k)+'.pdf',data:pdf.output('blob')});st.textContent=t('print.done');
-  }catch(e){st.textContent=t('print.fail')}finally{host?.remove();busy=false}
+  openPrint(k);
 }
 
 /* ---------- jazyk ---------- */
@@ -760,7 +809,8 @@ let firstShow=true;function show(){const r=route();$('#loading').hidden=true;for
 const FLOW=['domacnost','audit','zasoby','vybava','batoh','plan','tlac'];
 function addNext(r){const i=FLOW.indexOf(r);if(i<0||i===FLOW.length-1)return;const v=$('#v-'+r);if(!v||v.querySelector('.nextA'))return;const n=FLOW[i+1];const d=document.createElement('div');d.className='wrap';d.innerHTML=`<a class="nextA" href="#${n}">${icon(n)}<span><small>${T('ui.next')}</small><b>${T('views.'+n)}</b></span><span aria-hidden="true" class="arr">›</span></a>`;v.appendChild(d)}
 function enhanceRows(){for(const el of $$('.tools,.sir,.help,.prev,.cards,#home-news .newsl,.nums')){if(el.dataset.en)continue;el.dataset.en=1;if(!el.hasAttribute('tabindex'))el.tabIndex=0;el.setAttribute('role','region');el.setAttribute('aria-label',t('ui.row'));const upd=()=>el.classList.toggle('end',el.scrollLeft+el.clientWidth>=el.scrollWidth-4);el.addEventListener('scroll',upd,{passive:true});upd();el.addEventListener('keydown',e=>{if(e.target!==el)return;const w=(el.firstElementChild?.offsetWidth||200)+8;if(e.key==='ArrowRight'){el.scrollBy({left:w,behavior:'smooth'});e.preventDefault()}if(e.key==='ArrowLeft'){el.scrollBy({left:-w,behavior:'smooth'});e.preventDefault()}})}}
-function applyFs(){let on=false;try{on=localStorage.getItem('bvch-fs')==='1'}catch(e){}document.documentElement.classList.toggle('bigtext',on);const b=$('#fs-btn');if(b)b.setAttribute('aria-pressed',String(on))}
+const READ=[['fs','bigtext'],['sp','widesp'],['calm','calmbg']];
+function applyFs(){for(const[k,c]of READ){let on=false;try{on=localStorage.getItem('bvch-'+k)==='1'}catch(e){}document.documentElement.classList.toggle(c,on);const b=$('#'+k+'-btn');if(b)b.setAttribute('aria-pressed',String(on))}}
 
 /* ---------- udalosti ---------- */
 function focusKey(a){if(!a||a===document.body)return null;if(a.id)return '#'+CSS.escape(a.id);const k=Object.entries(a.dataset||{}).map(([n,v])=>`[data-${n.replace(/[A-Z]/g,m=>'-'+m.toLowerCase())}="${CSS.escape(v)}"]`).join('');return k?a.tagName.toLowerCase()+k:null}
@@ -786,7 +836,7 @@ document.addEventListener('click',async e=>{
   switch(b.id){
   case 'hh-done':S.done.hh=true;save();location.hash='audit';return;
   case 'more-x':closeMore();return;
-  case 'fs-btn':{let on=!document.documentElement.classList.contains('bigtext');try{localStorage.setItem('bvch-fs',on?'1':'0')}catch(e){}document.documentElement.classList.toggle('bigtext',on);b.setAttribute('aria-pressed',String(on));return}
+  case 'fs-btn':case 'sp-btn':case 'calm-btn':{const[k,c]=READ.find(r=>r[0]===b.dataset.read);let on=!document.documentElement.classList.contains(c);try{localStorage.setItem('bvch-'+k,on?'1':'0')}catch(e){}document.documentElement.classList.toggle(c,on);b.setAttribute('aria-pressed',String(on));return}
   case 'f-auto':{autoFill();S.fmode='buy';save();renderFood();const n=needs(S.p),x=foodTotals('all');toast(x.kcal+1<n.kcal*S.p.days?t('food.auto_partial'):t('food.auto_ok'));return}
   case 'f-clear':S.food.buy={};save();renderFood();return;
   case 'aud-reset':if(await ask(t('audit.reset_q'))){S.audit={};save();renderAudit()}return;
@@ -817,8 +867,10 @@ addEventListener('hashchange',()=>{closeMore();breath(false);show();scrollTo(0,0
 document.addEventListener('click',e=>{const d=$('#more');if(d&&d.open&&e.target===d)closeMore()});
 addEventListener('storage',e=>{if(e.key===KEY){S=load();show()}});
 addEventListener('claude:export',e=>{try{e.detail.setRows('#main',[{Plan:planText()}])}catch(x){}});
-window.__print=k=>{const r=$('#printroot');r.innerHTML=bookHtml(k);r.style.display='block';fitPages(r)};
-function openPrint(k){const r=$('#printroot');r.innerHTML=bookHtml(k);r.style.display='block';document.body.classList.add('pb');const old=document.title;document.title=fileName(k);
+window.__print=k=>{document.body.classList.add('pb');const r=$('#printroot');r.innerHTML=pageCss(k)+bookHtml(k);document.title='Buď v chille – '+titleOf(k);r.style.display='block';fitPages(r)};
+const cssStr=x=>'"'+String(x).replace(/[\\"]/g,'\\$&').replace(/[<\n\r]/g,' ')+'"';
+function pageCss(k){const f='font:14px "Atkinson Hyperlegible Next","Golos Text",Arial,sans-serif;color:#4a525a';return `<style>@media print{@page{@bottom-left{content:${cssStr('Buď v chille · '+titleOf(k)+' · vchille.sk')};${f}}@bottom-right{content:counter(page) " / " counter(pages);${f}}}}</style>`}
+function openPrint(k){const r=$('#printroot');r.innerHTML=pageCss(k)+bookHtml(k);r.style.display='block';document.body.classList.add('pb');const old=document.title;document.title='Buď v chille – '+titleOf(k);
   const done=()=>{r.innerHTML='';r.style.display='none';document.body.classList.remove('pb');document.title=old};
   let shown=false;try{shown=localStorage.getItem('bvch-ph')==='1';localStorage.setItem('bvch-ph','1')}catch(e){}if(!shown)toast(t('ui.print_hint'));
   addEventListener('afterprint',done,{once:true});
