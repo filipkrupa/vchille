@@ -1,0 +1,2144 @@
+{
+"meta": {
+"name": "Deutsch",
+"code": "de",
+"review": true
+},
+"views": {
+"domov": "Übersicht",
+"domacnost": "Haushalt",
+"audit": "Check",
+"zasoby": "Vorräte",
+"vybava": "Ausrüstung",
+"batoh": "Notgepäck",
+"rozhodovac": "Bleiben / gehen",
+"plan": "Plan",
+"karty": "Karten & Nummern",
+"dusa": "Seele & Ruhe",
+"tlac": "Drucken",
+"archiv": "Meldungen",
+"nomad": "Offline-Bibliothek",
+"data": "Daten & Backup"
+},
+"ui": {
+"skip": "Zum Inhalt springen",
+"home_aria": "Buď v chille, Startseite",
+"nav_aria": "Hauptnavigation",
+"lang": "Sprache",
+"less": "Weniger",
+"more": "Mehr",
+"yes": "Ja",
+"cancel": "Abbrechen",
+"copy": "Kopieren",
+"copied": "Kopiert",
+"copy_na": "Kopieren ist nicht möglich",
+"file_ready": "Datei ist bereit",
+"dl_cancel": "Download abgebrochen",
+"dl_na": "Download geht hier nicht. Nutze Anzeigen und speichere über Drucken (Strg+P) als PDF, oder Kopieren.",
+"one_person": "Mindestens eine Person muss bleiben",
+"pick_card": "Wähle mindestens eine Karte",
+"answer_first": "Beantworte zuerst mindestens eine Frage",
+"review_note": "Die Übersetzung wartet auf Prüfung durch Muttersprachler.",
+"feed_lang": "Die Kurzmeldungen sind auf Slowakisch.",
+"footer_t": "Unabhängiges, kostenloses Projekt. Keine offizielle Seite des Staates. Anweisungen der Behörden haben Vorrang.",
+"footer_mv": "Broschüre MV SR",
+"footer_shmu": "SHMÚ-Warnungen",
+"persons": "Personen: {n}",
+"animals": "Tiere: {n}",
+"days_goal": "Ziel {d} Tage",
+"days": "{d} Tage",
+"save_fail": "Die Daten konnten in diesem Browser nicht gespeichert werden. Lade dir ein Backup herunter.",
+"menu": "Alle Bereiche",
+"close": "Schließen",
+"sos_l": "Notrufnummern",
+"next": "Nächster Schritt",
+"row": "Karten, seitlich wischen",
+"fs": "Größere Schrift",
+"print_hint": "Wähle im Druckfenster Als PDF speichern.",
+"read": "Lesbarkeit",
+"sp": "Mehr Abstand",
+"calm": "Ruhiger Hintergrund"
+},
+"home": {
+"pill": "Ganz kostenlos · ohne Anmeldung · Daten bleiben bei dir",
+"h1": "Wenn es ernst wird: Buď v chille.",
+"lead": "Krisenvorsorge für den ganzen Haushalt an einem Ort: Check, Vorratsrechner, Ausrüstung, Notgepäck, Entscheidungshilfe, persönlicher Plan, Karten zum Drucken und Broschüren. Ruhig, Schritt für Schritt.",
+"cta1": "Start: Haushalt einrichten",
+"cta2": "Schnell-Check (4 Min.)",
+"note": "Beruht auf Empfehlungen des MV SR (slowakisches Innenministerium) und des Zivilschutzes. Anweisungen der Behörden und Rettungsdienste haben immer Vorrang.",
+"art": "Bauhaus-Bild: rote Chili, gelber Kreis der Ruhe und blaues Quadrat, darunter SOS im Morsecode",
+"state": "Dein Stand der Vorsorge",
+"news": "Aktuell von Behörden",
+"news_all": "Alle Meldungen und Archiv",
+"news_upd": "Aktualisiert {d}",
+"rule": "Dreier-Regel",
+"r1": [
+"3 Min.",
+"ohne Luft"
+],
+"r2": [
+"3 Std.",
+"ohne Wärme bei Frost"
+],
+"r3": [
+"3 Tage",
+"ohne Wasser"
+],
+"r4": [
+"3 Wo.",
+"ohne Essen"
+],
+"rule_p": "Deshalb kommen zuerst Sicherheit und Wärme, dann Wasser und erst dann Essen.",
+"sirens": "Wenn die Sirene heult",
+"t_hh": "Haushalt",
+"t_audit": "Check",
+"t_audit_s": "Vorsorge {p} %, {a}/{t} Antworten",
+"t_audit_0": "Noch nicht ausgefüllt",
+"t_food": "Vorräte",
+"t_food_s": "Reichen für {f} von {d} Tagen",
+"t_gear": "Ausrüstung",
+"t_gear_s": "{p} % komplett",
+"t_bag": "Notgepäck",
+"t_bag_s": "{p} % gepackt",
+"t_plan": "Plan",
+"t_plan_s": "{p} % fertig",
+"t_dec": "Bleiben / gehen",
+"t_dec_s": "Entscheidungshilfe für die Krise",
+"t_mind": "Seele & Ruhe",
+"t_mind_s": "Atmen, Erden, Hilfe-Telefone",
+"t_print": "Drucken",
+"t_print_s": "Broschüren, A4-Übersichten, Familienblatt, Heft",
+"lead2": "In wenigen Minuten weißt du, wie gut dein Haushalt vorbereitet ist. Du bekommst eine klare Liste, was du kaufen und packen sollst.",
+"cta_go": "Start in 3 Minuten",
+"cta_cont": "Weiter: {s}",
+"cta_done": "Druck deine Unterlagen aus",
+"trust": "Kostenlos, ohne Anmeldung. Deine Daten bleiben nur in deinem Browser.",
+"j_title": "Dein Weg in 3 Schritten",
+"j1": "Haushalt",
+"j2": "Check",
+"j3": "Vorräte",
+"j1_s0": "Fang hier an, dauert eine Minute",
+"j2_s": "{a} von {t} Fragen",
+"j2_s0": "20 Fragen, etwa 4 Minuten",
+"j3_s": "Reichen für {f} von {d} Tagen",
+"done": "Fertig",
+"more_t": "Weitere Werkzeuge",
+"src_open": "Quelle öffnen",
+"now_t": "Passiert es gerade jetzt?",
+"now1": "Lebensgefahr, Feuer oder Unfall: Ruf 112 an. Der Anruf ist kostenlos, auch eine SMS ist möglich.",
+"now2": "Die Sirene heult: Geh nach drinnen, schließ Fenster und Türen, mach Radio oder TV an und warte auf Anweisungen.",
+"now3": "Atme langsam. Zuerst Sicherheit und Wärme, dann Wasser und erst dann Essen.",
+"now_sir": "Was Sirenen bedeuten",
+"now_calm": "Beruhige dich"
+},
+"hh": {
+"h1": "Dein Haushalt",
+"lead": "Sag, wer bei euch wohnt. Vorräte, Ausrüstung, Notgepäck, Plan und Drucke nutzen diese Daten.",
+"who": "Wer bei euch wohnt",
+"home": "Wohnen und Umstände",
+"living": "Wohnen",
+"flat": "Wohnung",
+"house": "Haus",
+"heat": "Heizung",
+"days": "Für wie viele Tage du planst",
+"days_s": "Das MV SR empfiehlt bei Stromausfall mindestens 14 Tage",
+"days_own": "Eigene Anzahl Tage",
+"med": "Jemand nutzt ein medizinisches Gerät mit Strom",
+"note": "Kochen, Ernährung und Belastung stellst du im Vorratsrechner ein.",
+"done_btn": "Weiter zum Check"
+},
+"people": [
+[
+"Erwachsene",
+"18 – 64 Jahre"
+],
+[
+"Senioren",
+"65 und älter"
+],
+[
+"Teenager",
+"11 – 17 Jahre"
+],
+[
+"Kinder",
+"4 – 10 Jahre"
+],
+[
+"Kleinkinder",
+"1 – 3 Jahre"
+],
+[
+"Babys",
+"unter 1 Jahr, Milch und Brei extra"
+],
+[
+"Hunde",
+"Futter und Wasser"
+],
+[
+"Katzen",
+"Futter und Wasser"
+]
+],
+"heat": {
+"plyn": "Gasheizung",
+"elektrina": "Elektrisch",
+"tuhe": "Holz, Kohle, Kamin, Ofen",
+"cent": "Fernwärme",
+"tc": "Wärmepumpe"
+},
+"audit": {
+"h1": "Persönlicher Vorsorge-Check",
+"lead": "Der Schnell-Check hat 20 Fragen und dauert etwa 4 Minuten, der volle Check 39 Fragen. Die Antworten bleiben nur bei dir. Du kannst jede Frage überspringen.",
+"quick": "Schnell (20)",
+"full": "Voll (39)",
+"reset": "Neu beginnen",
+"reset_q": "Alle Antworten im Check löschen?",
+"result": "Auswertung",
+"back": "Zurück",
+"next": "Weiter",
+"eval": "Auswerten",
+"ready": "Vorsorge",
+"vuln": "Verletzlichkeit",
+"vuln_n": "Je niedriger, desto besser. Zählt Gesundheit, Wohnen, Mobilität und Menschen in der Nähe.",
+"answers": "{a} von {t} Antworten",
+"areas": "Bereiche",
+"risks": "Risiko-Kombinationen",
+"first": "Was du zuerst tun solltest",
+"noweak": "In den beantworteten Bereichen hast du keine Schwachstelle. Halte deine Vorräte aktuell und prüfe sie regelmäßig.",
+"sl": "Bleiben oder gehen",
+"open_dec": "Entscheidungshilfe öffnen",
+"open_plan": "Persönlichen Plan ansehen",
+"lv": [
+"Verletzlich",
+"Anfänger",
+"Auf dem Weg",
+"Gut vorbereitet"
+],
+"hint_stay": "Bei einer schweren Krise kannst du gut zu Hause bleiben, bis die Behörden eine Evakuierung anordnen.",
+"hint_leave": "Bei einer längeren Krise musst du wahrscheinlich früher gehen. Pack dein Notgepäck und plane, wohin du gehst.",
+"hint_mid": "Zu Hause bleiben schaffst du einige Tage. Stärke deine Vorräte an Wasser und Wärme und halte das Notgepäck bereit."
+},
+"areas": {
+"zd": "Gesundheit",
+"fy": "Fitness",
+"ps": "Psyche",
+"zr": "Fähigkeiten",
+"by": "Wohnen",
+"sl": "Dienste",
+"za": "Vorräte",
+"pl": "Plan",
+"fi": "Finanzen",
+"do": "Mobilität",
+"lu": "Menschen"
+},
+"yn": [
+"Ja",
+"Teilweise",
+"Nein"
+],
+"aq": {
+"zd1": [
+"Nimmst du regelmäßig Medikamente? Wenn ja, hast du einen Vorrat?",
+[
+"Ich nehme keine",
+"Ja, für 2+ Wochen",
+"Ja, nur für ein paar Tage"
+],
+"Vereinbare mit deinem Arzt einen Vorrat an Medikamenten für mindestens 14 Tage und hab die Rezepte auf Papier."
+],
+"zd2": [
+"Braucht jemand im Haushalt ein Gerät mit Strom (Sauerstoff, Dialyse, Absauggerät)?",
+[
+"Nein",
+"Ja, mit Notstrom",
+"Ja, ohne Notstrom"
+],
+"Sorge für Notstrom (USV, geladener Akku, Stromaggregat) und melde dich beim Stromanbieter als besonders schutzbedürftiger Kunde."
+],
+"zd3": [
+"Hast du in den letzten 5 Jahren einen Erste-Hilfe-Kurs gemacht?",
+[
+"Ja",
+"Vor langer Zeit",
+"Nein"
+],
+"Melde dich zu einem Erste-Hilfe-Kurs an (Rotes Kreuz, Fahrschulen, Arbeitgeber)."
+],
+"zd4": [
+"Ist dein Erste-Hilfe-Kasten voll und sind die Medikamente noch gültig?",
+null,
+"Prüfe den Erste-Hilfe-Kasten und die Haltbarkeit. Ergänze Verbände, Desinfektion und Mittel gegen Fieber und Schmerzen."
+],
+"zd5": [
+"Ist jemand im Haushalt in seiner Bewegung eingeschränkt?",
+[
+"Nein",
+"Ja, wir haben einen Plan",
+"Ja, ohne Plan"
+],
+"Plane, wer beim Verlassen des Hauses hilft und wie. Sprich Hilfe mit den Nachbarn ab."
+],
+"fy1": [
+"Schaffst du 10 km mit 10 kg Rucksack?",
+[
+"Ja",
+"Mit Mühe",
+"Nein"
+],
+"Plane mit Auto oder Mitfahrt und mach den Rucksack leichter. Regelmäßiges Gehen hilft."
+],
+"fy2": [
+"Kannst du 20 Liter Wasser bis in deine Wohnung tragen?",
+null,
+"Hab kleinere Behälter (5 l), die du tragen kannst, oder vereinbarte Hilfe."
+],
+"ps1": [
+"Wie reagierst du bei Stress?",
+[
+"Ich bleibe ruhig",
+"Kurz Panik, dann handle ich",
+"Ich erstarre"
+],
+"Probier die Atmung 4-4-4-4 im Bereich Seele & Ruhe. Hab einen geschriebenen Plan, damit du nicht nachdenken musst."
+],
+"ps2": [
+"Kannst du dich mit Atmen oder einer anderen Technik beruhigen?",
+null,
+"Lerne eine Technik zur Beruhigung, bevor du sie brauchst."
+],
+"ps3": [
+"Hast du jemanden zum Reden, wenn es schwer ist?",
+null,
+"Speichere Hilfe-Telefone (IPčko 0800 500 333, Nezábudka 0800 800 566)."
+],
+"zr1": [
+"Kannst du Wasser, Gas und Strom in Wohnung oder Haus abdrehen?",
+null,
+"Finde die Hauptabsperrungen, beschrifte sie und zeig sie dem ganzen Haushalt."
+],
+"zr2": [
+"Kannst du Wasser trinkbar machen (Abkochen, Tabletten, Filter)?",
+null,
+"Koche Wasser mindestens 1 Minute ab, oder hab Tabletten oder einen Filter zur Wasseraufbereitung."
+],
+"zr3": [
+"Kannst du ohne Strom sicher kochen und Licht machen?",
+null,
+"Hab einen Gaskocher mit Kartuschen und Lampen mit Batterien. Lüfte immer."
+],
+"zr4": [
+"Kennst du die Warnsignale der Sirenen?",
+null,
+"Sieh dir die Sirenen im Bereich Karten & Nummern an und druck die Karte für den Kühlschrank aus."
+],
+"by1": [
+"Wie hoch ist das Hochwasser-Risiko bei dir?",
+[
+"Niedrig",
+"Weiß nicht",
+"Hoch"
+],
+"Prüfe die Hochwasser-Karten und plane, wie du an einen höheren Ort kommst."
+],
+"by2": [
+"Kannst du dein Zuhause ohne Strom heizen?",
+[
+"Ja (Kamin, Ofen)",
+"Teilweise",
+"Nein"
+],
+"Richte einen warmen Raum ein: Decken, Schlafsäcke, abgedichtete Fenster, sichere Ersatz-Wärme."
+],
+"by3": [
+"Wo wohnst du?",
+[
+"Haus oder Erdgeschoss",
+"Bis zum 4. Stock",
+"Höher, auf den Aufzug angewiesen"
+],
+"Wohnst du weit oben, lagere Wasser oben und sprich Hilfe beim Tragen ab."
+],
+"by4": [
+"Hast du einen Rauchmelder (und CO-Melder, wenn du mit Gas oder Holz heizt)?",
+null,
+"Kauf einen Rauch- und CO-Melder. Er kostet ein paar Euro und rettet Leben."
+],
+"by5": [
+"Wohnst du nahe an einer Chemiefabrik, einem Atomkraftwerk oder einer Straße mit Gefahrgut?",
+[
+"Nein",
+"Weiß nicht",
+"Ja"
+],
+"Frag beim Gemeindeamt, welche Gefahren es gibt und wie ihr gewarnt werdet."
+],
+"sl1": [
+"Sind Apotheke und Arzt zu Fuß erreichbar?",
+null,
+"Finde die nächste Apotheke und den Notdienst, die du zu Fuß erreichst."
+],
+"sl2": [
+"Weißt du, wo in deiner Gemeinde der Sammelpunkt oder Schutzraum ist?",
+null,
+"Frag beim Gemeindeamt nach Sammelpunkten und Schutzräumen."
+],
+"za1": [
+"Für wie viele Tage hast du Essen, das nicht gekühlt werden muss?",
+[
+"14 und mehr",
+"7 – 13",
+"3 – 6",
+"Weniger"
+],
+"Stell im Vorratsrechner einen Essensvorrat für mindestens 14 Tage zusammen."
+],
+"za2": [
+"Wie viel Trinkwasser hast du?",
+[
+"4 l/Pers./Tag für 7+ Tage",
+"Für 3 Tage",
+"Fast nichts"
+],
+"Lagere 4 l Wasser pro Person und Tag. Fang mit 3 Tagen an, dann 14."
+],
+"za3": [
+"Kannst du ohne Strom kochen?",
+null,
+"Kauf einen Gaskocher und Kartuschen, oder nutze Spiritus oder Grillen draußen."
+],
+"za4": [
+"Hast du Licht und Ersatzbatterien?",
+null,
+"Eine Stirnlampe für jeden und ein Satz Batterien."
+],
+"za5": [
+"Hast du ein Radio mit Batterie oder Kurbel?",
+null,
+"Ein Batterie-Radio ist bei Stromausfall die sicherste Informationsquelle."
+],
+"za6": [
+"Hast du dein Notgepäck gepackt?",
+null,
+"Pack dein Notgepäck nach der Liste im Bereich Notgepäck."
+],
+"pl1": [
+"Habt ihr einen Treffpunkt für den Fall, dass das Telefon nicht geht?",
+null,
+"Vereinbart zwei Orte: nahe am Haus und außerhalb des Viertels. Schreib sie in den Plan."
+],
+"pl2": [
+"Hast du wichtige Kontakte auf Papier?",
+null,
+"Füll das Familienblatt im Bereich Drucken aus. Häng es an den Kühlschrank und steck es ins Notgepäck."
+],
+"pl3": [
+"Hast du Kopien deiner Dokumente (Ausweis, Pass, Versicherung) und Fotos im Handy?",
+null,
+"Fotografiere deine Dokumente und leg Kopien in eine wasserdichte Hülle."
+],
+"pl4": [
+"Weißt du, wohin ihr geht, wenn ihr weg müsst?",
+null,
+"Sprich mit Familie oder Freunden außerhalb der Stadt ab, dass ihr zu ihnen kommen könnt."
+],
+"fi1": [
+"Hast du Bargeld in kleinen Scheinen?",
+[
+"Ja, für mindestens 2 Wochen",
+"Ein bisschen",
+"Nein"
+],
+"Hab Bargeld für etwa das Doppelte deiner normalen Wochenausgaben, in kleinen Scheinen."
+],
+"fi2": [
+"Hast du eine Geldreserve für 3 Monate?",
+null,
+"Bau dir nach und nach eine Reserve auf. Auch ein kleiner Betrag regelmäßig hilft."
+],
+"do1": [
+"Hast du ein Auto oder eine sichere Mitfahrt?",
+[
+"Ja, eigenes",
+"Kann ich organisieren",
+"Nein"
+],
+"Sprich eine Mitfahrt mit Nachbarn oder Familie ab und informiere dich über Evakuierungs-Verbindungen der Gemeinde."
+],
+"do2": [
+"Tankst du, wenn der Tank halb leer ist?",
+[
+"Immer",
+"Manchmal",
+"Achte nicht darauf"
+],
+"Lass den Tank nicht unter die Hälfte fallen. In einer Krise gibt es Schlangen an Tankstellen."
+],
+"lu1": [
+"Lebst du allein?",
+[
+"Nein",
+"Ja, aber Menschen sind in der Nähe",
+"Ja, ohne Menschen in der Nähe"
+],
+"Vereinbare mit einem Nachbarn oder Bekannten, dass ihr in einer Krise nacheinander schaut."
+],
+"lu2": [
+"Kümmerst du dich um jemanden (Kinder, Senioren, Tier)?",
+[
+"Nein",
+"Ja, mit Plan",
+"Ja, ohne Plan"
+],
+"Denk die Bedürfnisse von Kindern, Senioren und Tieren in Plan und Notgepäck mit."
+],
+"lu3": [
+"Kennst du Nachbarn, an die du dich wenden kannst?",
+null,
+"Tausch mit mindestens zwei Nachbarn die Telefonnummer aus."
+],
+"lu4": [
+"Habt ihr ein Familien-Passwort gegen Betrug mit geklonter Stimme?",
+null,
+"Vereinbart ein geheimes Familienwort. Wenn jemand in Not anruft und Geld will, fragt danach."
+]
+},
+"risks": {
+"med": "Medizinisches Gerät mit Strom ohne Notstrom. Bei Stromausfall ist das das größte Risiko im Haushalt.",
+"alone": "Du lebst allein und bist wenig mobil. Vereinbare regelmäßige Besuche mit einem Nachbarn.",
+"flood": "Hohes Hochwasser-Risiko und kein Transport. Informiere dich über Evakuierungs-Verbindungen und sprich eine Mitfahrt vorher ab.",
+"heat": "Deine Heizung braucht Strom und du hast keine Ersatz-Wärme. Im Winter kann die Wohnung in wenigen Tagen unbewohnbar werden.",
+"water": "Fast kein Wasservorrat. Wasser ist wichtiger als Essen.",
+"cash": "Wenig Bargeld und kleiner Essensvorrat. Bei Stromausfall gehen Karten und Geldautomaten nicht.",
+"floor": "Hohes Stockwerk, bei Stromausfall kein Aufzug, und Wasser zu tragen ist schwer. Lagere Wasser oben.",
+"care": "Du kümmerst dich um jemanden, aber ohne Plan. Nimm ihre Bedürfnisse (Medikamente, Windeln, Futter) in Vorräte und Notgepäck auf."
+},
+"food": {
+"h1": "Vorratsrechner",
+"lead": "Berechnung von Energie, Eiweiß und Wasser je nachdem, wer bei euch wohnt und für wie viele Tage du planst. Wasser rechnen wir mit 4 Litern pro Erwachsenem und Tag (Kinder weniger) (2 l Trinken, 2 l Kochen und Hygiene), wie es das MV SR für Stromausfall empfiehlt. Mustervorrat und ganzer Katalog sind kostenlos.",
+"cook": "Kochen",
+"c_var": "Ich kann kochen",
+"c_voda": "Nur heißes Wasser",
+"c_nie": "Ohne Kochen",
+"diet": "Ernährung",
+"d_all": "Alles",
+"d_veg": "Vegetarisch",
+"d_vegan": "Vegan",
+"cold": "Kälte oder körperliche Arbeit (+15 % Energie)",
+"hh": "Haushalt: {n} Pers., {d} Tage.",
+"change": "Haushalt ändern",
+"have": "1. Was ich zu Hause habe",
+"buy": "2. Was ich kaufen muss",
+"auto": "Musterkauf ergänzen",
+"clear": "Einkaufsliste löschen",
+"auto_ok": "Einkauf passend zum Haushalt berechnet",
+"hint_have": "Trag die Packungen ein, die du schon hast. Sie zählen zur Bilanz und landen nicht im Einkauf.",
+"hint_buy": "Füg hinzu, was du kaufen willst, oder lass den Mustervorrat die fehlende Menge berechnen. Rechts findest du die Einkaufsliste.",
+"kcal": "kcal",
+"prot": "g Eiweiß",
+"l": "l",
+"mismatch": "passt nicht zur Einstellung",
+"remind": "Nicht vergessen: Salz, Gewürze, Dosenöffner{b}{p}. Die Nährwerte sind ungefähr, genaue Werte stehen auf der Packung.",
+"remind_b": ", Babymilch und Babynahrung",
+"remind_p": ", Tierfutter",
+"lasts": "Der Vorrat reicht für",
+"goal": "Ziel {d} Tage · {k} kcal und {w} l pro Tag",
+"energy": "Energie",
+"protein": "Eiweiß",
+"water": "Wasser",
+"of": "{v} von {n} {u}",
+"miss": "es fehlen {m} {u}",
+"shop": "Einkaufsliste",
+"empty": "Noch leer.",
+"athome": "Davon zu Hause: {k} kcal, {w} l Wasser",
+"shop_t": "Einkaufsliste (Buď v chille)",
+"auto_partial": "Der Haushalt ist sehr groß, der Mustervorrat deckt nur einen Teil. Ergänze den Rest von Hand.",
+"lead_s": "Finde heraus, wie viele Tage Essen und Wasser reichen und was du noch kaufen musst.",
+"how": "So rechnen wir"
+},
+"foodg": {
+"w": "Wasser",
+"b": "Eiweiß: Fleisch, Fisch, Hülsenfrüchte",
+"m": "Milch und Pflanzendrinks",
+"s": "Beilagen und Getreide",
+"t": "Fette, Nüsse, Aufstriche",
+"o": "Gemüse und Obst",
+"k": "Energie und Süßes"
+},
+"fi": {
+"voda6": [
+"Wasser in Flaschen 6 × 1,5 l",
+"Pack 9 l"
+],
+"voda5": [
+"Wasser im Kanister 5 l",
+"Kanister 5 l"
+],
+"tuna": [
+"Thunfisch im eigenen Saft",
+"Dose 160 g"
+],
+"sard": [
+"Sardinen in Öl",
+"Dose 125 g"
+],
+"mak": [
+"Makrele in Tomatensoße",
+"Dose 170 g"
+],
+"lanc": [
+"Fleischkonserve (Frühstücksfleisch)",
+"Dose 300 g"
+],
+"past": [
+"Pastete",
+"100 g"
+],
+"gul": [
+"Fertiggericht mit Fleisch",
+"Dose 400 g"
+],
+"cicer": [
+"Kichererbsen in der Dose",
+"Dose 400 g"
+],
+"faz": [
+"Kidneybohnen in der Dose",
+"Dose 400 g"
+],
+"fazp": [
+"Bohnen in Tomatensoße",
+"Dose 420 g"
+],
+"sos": [
+"Linsen, getrocknet",
+"500 g"
+],
+"syr": [
+"Schmelzkäse oder haltbarer Käse",
+"200 g"
+],
+"mlt": [
+"H-Milch 1,5 %",
+"1 l"
+],
+"mls": [
+"Milchpulver",
+"400 g"
+],
+"soj": [
+"Haltbarer Sojadrink",
+"1 l"
+],
+"ryza": [
+"Reis",
+"1 kg"
+],
+"cest": [
+"Nudeln",
+"500 g"
+],
+"kus": [
+"Couscous",
+"500 g"
+],
+"zem": [
+"Instant-Kartoffelbrei",
+"4 Portionen 160 g"
+],
+"vloc": [
+"Haferflocken",
+"500 g"
+],
+"knac": [
+"Knäckebrot, Zwieback",
+"250 g"
+],
+"susb": [
+"Kekse, Cracker",
+"250 g"
+],
+"torti": [
+"Tortillas",
+"6 Stück 370 g"
+],
+"inst": [
+"Instant-Nudeln",
+"70 g"
+],
+"pol": [
+"Tütensuppe",
+"Tüte für 4 Teller"
+],
+"arm": [
+"Erdnussbutter",
+"350 g"
+],
+"orech": [
+"Nüsse, Kerne",
+"200 g"
+],
+"olej": [
+"Öl",
+"1 l"
+],
+"pesto": [
+"Pesto, getrocknete Tomaten in Öl",
+"190 g"
+],
+"kuk": [
+"Mais, Erbsen in der Dose",
+"Dose 340 g"
+],
+"parad": [
+"Tomaten in der Dose",
+"Dose 400 g"
+],
+"komp": [
+"Obstkompott",
+"Glas 410 g"
+],
+"suso": [
+"Trockenobst",
+"200 g"
+],
+"zelz": [
+"Kartoffeln, Karotten, Kohl",
+"2 kg"
+],
+"dzem": [
+"Marmelade",
+"340 g"
+],
+"med": [
+"Honig",
+"500 g"
+],
+"cok": [
+"Schokolade",
+"100 g"
+],
+"tyc": [
+"Protein- oder Müsliriegel",
+"5 × 40 g"
+],
+"cukor": [
+"Zucker",
+"1 kg"
+],
+"kakao": [
+"Instant-Kakao, Tee, Kaffee",
+"Packung"
+]
+},
+"gear": {
+"h1": "Ausrüstung für zu Hause",
+"lead": "Die Liste passt sich an Wohnung, Heizung und Menschen im Haushalt an. Trag bei jedem Teil ein, wie viel du hast. Essen und Wasser regelt der Vorratsrechner.",
+"A": "Basis",
+"B": "Empfohlen",
+"C": "Erweitert",
+"tA": "Basis",
+"tB": "empfohlen",
+"tC": "erweitert",
+"need": "Nötig: {q}",
+"enough": "genug da",
+"missing": "es fehlen {m}",
+"of": "{a} von {b}",
+"tasks": "Aufgaben, die man nicht kauft",
+"t": [
+"Finde und beschrifte die Hauptabsperrungen für Wasser, Gas und Strom.",
+"Schreib Kontakte auf Papier und vereinbart einen Treffpunkt.",
+"Prüfe alle sechs Monate Haltbarkeit und Batterien.",
+"Sprich mit den Nachbarn gegenseitige Hilfe ab."
+],
+"ready": "Stand der Ausrüstung",
+"buy": "Was noch zu kaufen ist ({n})",
+"all": "Du hast alles.",
+"copy_t": "Ausrüstung zum Kaufen"
+},
+"gcat": {
+"en": "Licht und Energie",
+"ht": "Kochen und Wärme",
+"wa": "Wasser und Hygiene",
+"fi": "Feuer und Sicherheit",
+"to": "Werkzeug",
+"do": "Dokumente und Geld",
+"ch": "Kinder",
+"pe": "Tiere"
+},
+"gi": {
+"g-cel": "Stirnlampe oder Taschenlampe",
+"g-bat": "Ersatzbatterien (Sätze)",
+"g-rad": "Radio mit Batterie oder Kurbel",
+"g-pb": "Powerbank (mindestens 10 000 mAh)",
+"g-svi": "Kerzen und Streichhölzer oder Feuerzeug",
+"g-ups": "Notstrom für medizinisches Gerät (USV, Akku, Stromaggregat)",
+"g-cen": "Stromaggregat oder Solarstation",
+"g-var": "Gaskocher",
+"g-kar": "Gaskartuschen",
+"g-dek": "Decke oder Schlafsack",
+"g-ter": "Warme Kleidung, Mütze, Handschuhe",
+"g-tes": "Isolierfolie oder Band zum Abdichten der Fenster",
+"g-dre": "Holz- oder Brennstoffvorrat für 2 Wochen",
+"g-nah": "Ersatz-Wärmequelle für Innenräume",
+"g-kan": "Leerer Kanister 10 – 20 l zum Wasserholen",
+"g-tab": "Tabletten oder Filter zur Wasseraufbereitung",
+"g-wc": "WC-Beutel und Bindemittel",
+"g-tp": "Toilettenpapier (Rollen)",
+"g-obr": "Feuchttücher und Handdesinfektion",
+"g-vre": "Müllbeutel",
+"g-myd": "Seife, Zahnbürste und Zahnpasta, Hygieneartikel",
+"g-has": "Feuerlöscher",
+"g-hd": "Löschdecke",
+"g-dym": "Rauchmelder",
+"g-co": "CO-Melder",
+"g-lek": "Erste-Hilfe-Kasten",
+"g-lie": "Mittel gegen Fieber und Schmerzen, eigene Medikamente für 14 Tage",
+"g-mul": "Taschenmesser oder Multitool",
+"g-pas": "Klebeband und Schnur",
+"g-ruk": "Arbeitshandschuhe",
+"g-lop": "Schaufel und Axt oder Säge",
+"g-vre2": "Sandsäcke",
+"g-hot": "Bargeld in kleinen Scheinen",
+"g-kop": "Kopien der Dokumente in wasserdichter Hülle",
+"g-kon": "Kontakte auf Papier (Familienblatt)",
+"g-map": "Papierkarte der Umgebung",
+"g-ple": "Windeln (Stück)",
+"g-dov": "Babynahrung und Fläschchen",
+"g-hra": "Spiele, Bücher, Stifte ohne Strom",
+"g-kr": "Futter für die ganze Zeit",
+"g-pr": "Transportbox, Leine, Maulkorb, Napf, Impfpass"
+},
+"bag": {
+"h1": "Notgepäck",
+"lead": "Hak ab, was schon gepackt ist. Die Mengen passen sich an den Haushalt an. Beschrifte das Gepäck mit Name, Adresse und Telefon.",
+"packed": "Gepackt",
+"of": "{a} von {b}",
+"limit": "Limit bei organisierter Evakuierung",
+"limit_s": "{a} × 25 kg + {k} × 15 kg, plus 5 kg Handgepäck pro Person",
+"copy_t": "Notgepäck",
+"shelter": "Für den Schutzraum weniger packen: bis 15 kg Erwachsene, bis 10 kg Kinder, Essen für 3 Tage."
+},
+"bgrp": {
+"do": "Dokumente und Geld",
+"fo": "Essen und Wasser",
+"he": "Gesundheit",
+"li": "Licht und Kontakt",
+"cl": "Kleidung und Schlafen",
+"to": "Werkzeug",
+"ch": "Kinder",
+"pe": "Tiere"
+},
+"bi": {
+"b-dok": [
+"Dokumente",
+"Ausweis, Pass, Versichertenkarte, Geburtsurkunden der Kinder"
+],
+"b-kop": [
+"Kopien der Dokumente",
+"in wasserdichter Hülle, auch Fotos im Handy"
+],
+"b-hot": [
+"Bargeld",
+"kleine Scheine und Münzen"
+],
+"b-kar": [
+"Bankkarte und Ersatzkarte",
+""
+],
+"b-kon": [
+"Familienblatt mit Kontakten",
+""
+],
+"b-voda": [
+"Trinkwasser",
+"{w} l für 3 Tage (2 l pro Person und Tag)"
+],
+"b-jed": [
+"Essen für 72 Stunden",
+"für {n} Pers.: Riegel, Dosen, Trockenessen"
+],
+"b-otv": [
+"Öffner, Besteck, Becher",
+""
+],
+"b-fil": [
+"Wasserfilter oder Tabletten",
+""
+],
+"b-lie": [
+"Eigene Medikamente für 7 Tage und Rezepte",
+""
+],
+"b-lek": [
+"Kleiner Erste-Hilfe-Kasten",
+"Pflaster, Verband, Desinfektion, Schmerzmittel"
+],
+"b-hyg": [
+"Hygiene",
+"Zahnbürste, Seife, Toilettenpapier, Binden"
+],
+"b-ruk": [
+"Masken und Feuchttücher",
+""
+],
+"b-cel": [
+"Stirnlampe und Batterien",
+"{n} Stück, eine für jeden"
+],
+"b-pb": [
+"Geladene Powerbank und Kabel",
+""
+],
+"b-rad": [
+"Kleines Batterie-Radio",
+""
+],
+"b-pis": [
+"Trillerpfeife",
+""
+],
+"b-obl": [
+"Wechselkleidung und Unterwäsche",
+"für {n} Pers."
+],
+"b-tep": [
+"Warme Schicht, Mütze, Handschuhe",
+""
+],
+"b-pla": [
+"Regenponcho",
+""
+],
+"b-obu": [
+"Feste Schuhe",
+""
+],
+"b-spa": [
+"Decke oder Schlafsack",
+"{n} Stück"
+],
+"b-fol": [
+"Rettungsdecke",
+""
+],
+"b-noz": [
+"Messer oder Multitool",
+""
+],
+"b-pas": [
+"Klebeband, Schnur",
+""
+],
+"b-zap": [
+"Streichhölzer oder Feuerzeug",
+""
+],
+"b-vre": [
+"Müllbeutel",
+""
+],
+"b-pap": [
+"Papier und Bleistift",
+""
+],
+"b-stit": [
+"Anhänger mit Name, Adresse und Telefon am Gepäck",
+""
+],
+"b-ple": [
+"Windeln, Babynahrung, Fläschchen",
+"für 3 Tage"
+],
+"b-hrc": [
+"Lieblingsspielzeug und Kärtchen mit Kontakt der Eltern",
+""
+],
+"b-kr": [
+"Futter, Napf, Leine, Transportbox, Pass",
+""
+]
+},
+"dec": {
+"h1": "Bleiben oder gehen?",
+"lead": "Tipp alles an, was gerade zutrifft. Du siehst sofort, ob Bleiben oder Gehen sicherer ist. Der genaue Modus bewertet die Lage auf einer Skala von 1 bis 5.",
+"quick": "Schnelle Entscheidung",
+"det": "Genaue Bewertung",
+"reset": "Löschen",
+"red": "Was gerade passiert",
+"org": "Was knapp wird oder ausfällt",
+"grn": "Was du zur Verfügung hast",
+"scale": "1 = sehr schlecht, 5 = sehr gut.",
+"result": "Ergebnis",
+"start": "Fang an zu markieren",
+"start_s": "Das Ergebnis erscheint hier und ändert sich mit jeder Antwort.",
+"foot": "Notruf 112 · Feuerwehr 150 · Rettung 155 · Polizei 158. Anweisungen der Behörden haben immer Vorrang.",
+"v": {
+"fire": [
+"Verlass das Gebäude sofort",
+"Feuer oder ein beschädigtes Gebäude gehen vor. Verlass das Gebäude, bleib draußen weg von der Gefahr und ruf 112 an."
+],
+"mixed": [
+"Folge den Anweisungen der Behörden",
+"Die Lage ist gemischt. Wenn die Behörden eine Evakuierung angeordnet haben, geh auf dem angegebenen Weg. Sonst bleib geschützt drinnen und hör Radio."
+],
+"leave": [
+"Geh jetzt",
+"Es besteht direkte Gefahr. Nimm Notgepäck, Dokumente und Medikamente, dreh Gas, Wasser und Strom ab, schließ ab und geh auf dem angegebenen Weg oder an einen höheren Ort."
+],
+"shelter": [
+"Bleib drinnen und schütz dich",
+"Bleib drinnen, schließ und dichte Fenster und Türen ab, schalte die Lüftung aus und hör Radio. Bei Chemie-Unfall nicht in den Keller."
+],
+"go": [
+"Bereite dich aufs Gehen vor",
+"Zu Hause ist die Lage nicht mehr haltbar und du hast ein Ziel. Geh rechtzeitig, solange die Straßen frei sind, und sag deinen Lieben Bescheid."
+],
+"help": [
+"Such Hilfe",
+"Zu Hause hältst du es nicht lange aus, aber du hast kein Ziel. Wende dich an Gemeinde, Nachbarn und Familie und frag nach Notunterkünften."
+],
+"ready": [
+"Bleib, aber sei bereit",
+"Bleib vorerst. Pack das Notgepäck, tanke und verfolge die Lage. Leg eine Grenze fest, ab wann du gehst."
+],
+"stay": [
+"Bleib zu Hause",
+"Du hast gute Bedingungen zum Bleiben. Spar die Vorräte, folge geprüften Informationen und hilf deinen Nachbarn."
+]
+},
+"det_stay": "Die Lage zu Hause bewertest du mit {s} von 5. Bleiben ist sicherer als Reisen, bis sich das ändert.",
+"det_go": "Zu Hause {s} von 5, Gehen {g} von 5. Gehen scheint besser, solange die Straßen frei sind.",
+"det_help": "Zu Hause {s} von 5, aber Gehen ist schwer ({g}). Wende dich an Gemeinde und Nachbarn, kümmere dich um die größte Schwachstelle.",
+"det_mid": "Die Lage ist grenzwertig. Pack das Notgepäck und verfolge die Lage.",
+"na": "nicht bewertet"
+},
+"dq": {
+"r1": "Evakuierung angeordnet",
+"r2": "Feuer oder Rauch im Gebäude",
+"r3": "Gebäude beschädigt, Einsturzgefahr",
+"r4": "Wasser steigt, Überflutung droht",
+"r5": "Behörden rufen zum Schutz drinnen auf",
+"r6": "Chemie-Unfall oder Strahlengefahr ohne Aufruf zur Evakuierung",
+"r7": "Draußen ist es gefährlich (Gewalt, Sturm)",
+"o1": "Stromausfall länger als 2 Tage",
+"o2": "Wasser wird knapp",
+"o3": "Essen wird knapp",
+"o4": "Die Wohnung lässt sich nicht heizen",
+"o5": "Lebenswichtige Medikamente oder Pflege fehlen",
+"o6": "Die Lage wird schlimmer, Straßen werden gesperrt",
+"o7": "Treibstoff wird knapp",
+"g1": "Vorräte für 14 Tage",
+"g2": "Wasserquelle oder Wasservorrat",
+"g3": "Ersatz-Wärme",
+"g4": "Nachbarn helfen sich",
+"g5": "Ich habe geprüfte Infos",
+"g6": "Ich habe einen sicheren Ort zum Hingehen",
+"g7": "Ich habe ein Fahrzeug",
+"g8": "Mein Notgepäck ist gepackt"
+},
+"dd": {
+"d1": "Ist dein Zuhause sicher (Gebäude, Umgebung)?",
+"d2": "Wie lange reichen die Essensvorräte?",
+"d3": "Hast du genug Wasser?",
+"d4": "Kannst du es warm halten?",
+"d5": "Gibt es ärztliche Hilfe und Medikamente?",
+"d6": "Hast du verlässliche Informationen?",
+"d7": "Ist der Weg nach draußen sicher?",
+"d8": "Hast du ein Ziel?",
+"d9": "Hast du Fahrzeug und Treibstoff?",
+"d10": "Schaffen die Schwächsten im Haushalt die Reise?"
+},
+"plan": {
+"h1": "Persönlicher Krisenplan",
+"lead": "Der Plan entsteht aus deinen Antworten in Check, Vorräten, Ausrüstung und Notgepäck. Ergänze Angaben, die nur du kennst. Dann lade ihn herunter oder druck ihn aus.",
+"hh": "Mein Haushalt",
+"sup": "Vorräte",
+"w": "Wasser: {w} l pro Tag, {t} l für {d} Tage",
+"k": "Energie: {k} kcal pro Tag",
+"f": "Der jetzige Vorrat reicht für {f} Tage",
+"b": "Notgepäck: {b} % gepackt",
+"steps": "Erste Schritte",
+"noaudit": "Füll den Check aus, dann erscheinen hier Schritte.",
+"noweak": "Keine Schwachstellen im Check.",
+"watch": "Achtung bei",
+"buy": "Aus der Ausrüstung kaufen",
+"sir": "Bei Sirenen",
+"sir_t": "Auf- und abschwellender Ton 2 Min.: Schutz suchen, Radio an. Dauerton 6 Min.: Wasser, nach oben gehen. Dauerton 2 Min.: Ende der Gefahr.",
+"only": "Angaben, die nur du kennst",
+"local": "Wird nur in diesem Browser gespeichert.",
+"dl": "Plan zum Drucken laden",
+"cp": "Plan als Text kopieren",
+"title": "PERSÖNLICHER KRISENPLAN",
+"house": "Haus",
+"flat": "Wohnung"
+},
+"pf": {
+"meet1": [
+"Treffpunkt am Haus",
+"z. B. Straßenecke bei der Apotheke"
+],
+"meet2": [
+"Treffpunkt außerhalb des Viertels",
+"z. B. bei den Großeltern"
+],
+"away": [
+"Kontakt außerhalb der Stadt (Name und Telefon)",
+""
+],
+"c1": [
+"Kontakt 1 (Name und Telefon)",
+""
+],
+"c2": [
+"Kontakt 2 (Name und Telefon)",
+""
+],
+"doc": [
+"Arzt und Apotheke (Telefon)",
+""
+],
+"dest": [
+"Wohin wir bei Evakuierung gehen",
+""
+],
+"water": [
+"Wo der Hauptwasserhahn ist",
+""
+],
+"gas": [
+"Wo der Haupt-Gashahn ist",
+""
+],
+"elec": [
+"Wo die Hauptsicherung ist",
+""
+],
+"meds": [
+"Medikamente und Dosierung",
+""
+],
+"health": [
+"Gesundheitsinfos (Allergien, Blutgruppe)",
+""
+],
+"pets": [
+"Tiere (Name, Chip, Tierarzt)",
+""
+],
+"roles": [
+"Wer was macht (Aufgaben)",
+""
+]
+},
+"nums": {
+"112": "Notruf (auch SMS)",
+"150": "Feuerwehr",
+"155": "Rettungsdienst",
+"158": "Polizei",
+"159": "Stadtpolizei",
+"153": "Bergrettung (auch 18 300)"
+},
+"help": [
+[
+"Krisen-Hilfetelefon IPčko",
+"rund um die Uhr, anonym, kostenlos; auch Chat, Video und E-Mail auf ipcko.sk"
+],
+[
+"IPčko auf Ukrainisch",
+"rund um die Uhr, kostenlos"
+],
+[
+"Linka dôvery Nezábudka (Sorgentelefon)",
+"rund um die Uhr, anonym, kostenlos"
+],
+[
+"Linka detskej istoty (Kinder-Sorgentelefon)",
+"für Kinder und Jugendliche, rund um die Uhr"
+],
+[
+"Nationales Hilfetelefon für Frauen, die Gewalt erleben",
+"rund um die Uhr, anonym, kostenlos"
+],
+[
+"Lebensgefahr",
+"Notruf, auch SMS"
+]
+],
+"sirens": [
+[
+"Allgemeine Gefahr",
+"2 Minuten auf- und abschwellender Ton",
+"Such Schutz in einem Gebäude, schließ die Fenster, mach Radio oder TV an und folge den Anweisungen. Das gleiche Signal meldet auch Luftalarm."
+],
+[
+"Gefahr durch Wasser",
+"6 Minuten Dauerton",
+"Geh an einen höheren Ort, dreh Gas, Wasser und Strom ab. Versteck dich nicht im Keller."
+],
+[
+"Ende der Gefahr",
+"2 Minuten Dauerton ohne Wiederholung",
+"Hör auf die gesprochenen Anweisungen, bevor du zum normalen Leben zurückkehrst."
+],
+[
+"Sirenentest",
+"2 Minuten Dauerton",
+"Meist am zweiten Freitag im Monat um 12:00, vorher angekündigt."
+]
+],
+"sir_note": "Nach den Signalen folgt eine gesprochene Info im Radio, im TV und über die Gemeinde-Lautsprecher. Bei einem Chemie-Unfall geh nicht in den Keller und nicht in tiefes Gelände.",
+"cards": {
+"h1": "Notfallkarten und Nummern",
+"nums": "Wichtige Nummern",
+"sirens": "Wenn die Sirene heult",
+"print": "Karten zum Drucken",
+"lead": "Jede Karte lädst du mit einem Tippen herunter. Deine Angaben kommen aus dem Plan, leere Felder füllst du mit dem Stift aus.",
+"all": "Alle wählen",
+"dl": "Auswahl zum Drucken laden",
+"pdf": "Auswahl als PDF laden",
+"more": "Weitere Nummern und Hilfetelefone",
+"all_pdf": "Alle Karten herunterladen (PDF)"
+},
+"ci": {
+"kon": [
+"Notfallkontakte",
+"Kontakte und Nummern für den Kühlschrank"
+],
+"pen": [
+"Karte für den Geldbeutel",
+"Kontakte, Gesundheit, Medikamente"
+],
+"die": [
+"Karte für das Kind",
+"Name, Eltern, Telefon, Treffpunkt"
+],
+"sir": [
+"Sirenen",
+"Was die Signale bedeuten"
+],
+"cis": [
+"Wichtige Nummern",
+"112, 150, 155, 158 und Hilfe-Telefone"
+],
+"vyp": [
+"Stromausfall",
+"Die ersten 60 Minuten Schritt für Schritt"
+],
+"sig": [
+"Signalkarten fürs Fenster",
+"OK, HILFE, VERLETZT, WASSER"
+],
+"sti": [
+"Schilder für Absperrungen",
+"Wasser, Gas, Strom, Vorrat"
+],
+"kal": [
+"Prüfkalender",
+"Was wann zu prüfen ist"
+],
+"pla": [
+"Persönlicher Krisenplan",
+"Der ganze Plan auf einer Seite"
+]
+},
+"ct": {
+"kon_ppl": "Unsere Leute",
+"meet": "Treffpunkte",
+"help": "Hilfe-Telefone",
+"fridge": "Karte für den Kühlschrank",
+"pen_cut": "Ausschneiden, in der Mitte falten und laminieren oder mit Klebeband bekleben.",
+"pen_call": "Im Notfall bitte anrufen",
+"health": "Gesundheit",
+"meds": "Medikamente",
+"kid_name": "Ich heiße:",
+"kid_parent": "Meine Mama / mein Papa:",
+"kid_phone": "Telefon:",
+"kid_meet": "Wir treffen uns:",
+"kid_lost": "Wenn ich verloren gehe: Ich bleibe stehen, sage es einem Polizisten oder einer Frau im Geschäft und zeige diese Karte. Ich rufe 112 an.",
+"kid_t": "Meine Karte",
+"sir_t": "Wenn die Sirene heult",
+"nums_t": "Wichtige Nummern",
+"mind": "Wenn die Seele schwer ist",
+"out_t": "Stromausfall: die ersten 60 Minuten",
+"out": [
+"Bleib ruhig. Prüfe, ob nur bei dir das Licht aus ist (Nachbarn, Straße).",
+"Mach die Stirnlampe an, keine Kerzen bei Kindern und Vorhängen.",
+"Mach das Batterie-Radio an und folge den Anweisungen.",
+"Schalte empfindliche Geräte aus. Lass eine Lampe an, damit du merkst, wann der Strom wiederkommt.",
+"Öffne Kühlschrank und Gefrierfach nicht unnötig. Iss zuerst das Essen aus dem Kühlschrank.",
+"Schau nach Menschen mit Geräten, Kindern, Senioren und Nachbarn.",
+"Füll Wasser in Behälter, solange es noch läuft.",
+"Spar Handy-Akku: Sparmodus, nur anrufen wenn nötig, lieber SMS.",
+"Wenn es kalt ist: alle in einen Raum, Kleidung in Schichten, Fenster abdichten.",
+"Bei langem Ausfall: tanken, Bargeld holen, auf Gemeinde-Durchsagen achten."
+],
+"out_k": "Bei Stromausfall empfiehlt das MV SR einen Vorrat an Essen und Getränken für mindestens 14 Tage und 4 Liter Wasser pro Person und Tag.",
+"sig": [
+"OK",
+"HILFE",
+"VERLETZT",
+"WASSER"
+],
+"sig_s": [
+"Uns geht es gut",
+"Wir brauchen Hilfe",
+"Wir haben Verletzte",
+"Wir brauchen Wasser"
+],
+"sig_t": "Signalkarte fürs Fenster",
+"lab_t": "Schilder für Absperrungen und Vorräte",
+"lab": [
+[
+"WASSER",
+"Hauptabsperrung"
+],
+[
+"GAS",
+"Hauptabsperrung"
+],
+[
+"STROM",
+"Hauptsicherung"
+],
+[
+"VORRAT",
+"verbrauchen bis: ________"
+],
+[
+"WASSER",
+"gefüllt am: ________"
+],
+[
+"ERSTE HILFE",
+"geprüft: ________"
+]
+],
+"cal_t": "Prüfkalender",
+"cal_h": [
+"Was",
+"Wie oft",
+"Geprüft"
+],
+"cal": [
+[
+"Wasservorrat: austauschen",
+"6 Monate"
+],
+[
+"Essen: Haltbarkeit prüfen, essen und ergänzen",
+"6 Monate"
+],
+[
+"Batterien, Stirnlampen, Radio",
+"6 Monate"
+],
+[
+"Erste-Hilfe-Kasten und eigene Medikamente",
+"6 Monate"
+],
+[
+"Powerbanks laden",
+"3 Monate"
+],
+[
+"Gaskartuschen und Kocher",
+"jährlich"
+],
+[
+"Rauch- und CO-Melder testen",
+"monatlich"
+],
+[
+"Feuerlöscher",
+"jährlich (Prüfung laut Etikett)"
+],
+[
+"Notgepäck: Kleidung je nach Jahreszeit",
+"beim Wechsel der Jahreszeit"
+],
+[
+"Kontakte, Plan und Familienblatt aktualisieren",
+"jährlich"
+],
+[
+"Dokumente und Kopien",
+"jährlich"
+]
+],
+"plan_t": "Persönlicher Krisenplan",
+"sup": "Vorräte",
+"sup_t": "Wasser {w} l pro Tag ({t} l für {d} Tage), Energie {k} kcal pro Tag, jetziger Vorrat für {f} Tage.",
+"hh": "Haushalt"
+},
+"mind": {
+"h1": "Seele & Ruhe",
+"lead": "Eine Krise passiert auch im Kopf. Ein ruhiger Kopf entscheidet besser. Deshalb ist dieser Teil so wichtig wie die Vorräte.",
+"breath": "Atme mit mir",
+"press": "Drück auf Start",
+"start": "Start",
+"stop": "Stopp",
+"ph": [
+"Einatmen",
+"Halten",
+"Ausatmen",
+"Halten"
+],
+"bnote": "Einatmen 4 s, halten 4 s, ausatmen 4 s, halten 4 s. Wiederhole das 4- bis 6-mal.",
+"g_t": "Schnelles Erden 5-4-3-2-1",
+"g": [
+"Nenne 5 Dinge, die du siehst.",
+"4 Dinge, die du berührst.",
+"3 Geräusche, die du hörst.",
+"2 Gerüche.",
+"1 Geschmack."
+],
+"h_t": "Was in der Krise hilft",
+"h": [
+"Infos nur aus geprüften Quellen, Nachrichten 2- bis 3-mal am Tag, nicht ständig.",
+"Routine: Essen, Schlaf, kurz bewegen, auch wenn alles anders ist.",
+"Eine Aufgabe für jeden im Haushalt, auch für Kinder. Etwas tun beruhigt.",
+"Ruf einen Nachbarn oder einen lieben Menschen an. Anderen helfen hilft auch dir.",
+"Sag laut, was du fühlst. Angst ist eine normale Reaktion, kein Versagen."
+],
+"k_t": "Mit Kindern",
+"k": "Sprich einfach und ruhig, passend zum Alter. Versichere dem Kind, dass es nicht allein sein wird, und lass es sagen, wovor es Angst hat. Gib ihm eine kleine Aufgabe (Taschenlampe, sein eigener kleiner Rucksack) und halte die normalen Rituale bei. Für Kinder in Kita und Schule gibt es im Bereich Drucken spielerische Materialien.",
+"s_t": "Familien-Passwort gegen Stimmen-Klone",
+"s": [
+"Betrüger können aus einer kurzen Aufnahme die Stimme eines lieben Menschen nachmachen und anrufen, er sei in Not.",
+"Vereinbart ein geheimes Wort oder eine Frage, die ihr nirgends veröffentlicht oder in Nachrichten schreibt.",
+"Wenn jemand um Hilfe ruft und Geld will, fragt nach dem Passwort. Ohne Passwort schickt ihr nichts.",
+"Legt auf und ruft unter der Nummer zurück, die ihr kennt.",
+"Bringt das Passwort auch Kindern und Großeltern bei. Wenn es jemand verrät, ändert es."
+],
+"l_t": "Hilfe-Telefone, wenn es schwer ist",
+"l_note": "Bei Lebensgefahr ruf 112 an. Die Hilfe-Telefone sind anonym und kostenlos."
+},
+"print": {
+"h1": "Drucken",
+"lead": "Alle Materialien kannst du als PDF laden oder ausdrucken. Sie beruhen auf der Broschüre des MV SR „Was tun bei einer Krise oder einem bewaffneten Konflikt“. Materialien mit deinen Daten werden aus den Rechnern und dem Plan ergänzt.",
+"mv": "Broschüre MV SR (PDF)",
+"pdf": "PDF laden",
+"view": "Anzeigen",
+"html": "Zum Drucken laden (HTML)",
+"close": "Vorschau schließen",
+"prep": "PDF wird erstellt…",
+"page": "PDF wird erstellt… Seite {i} von {n}",
+"done": "Das PDF ist fertig.",
+"fail": "Das PDF konnte nicht erstellt werden. Versuch Anzeigen und drucke über den Browser.",
+"na": "Download geht hier nicht. Klick auf Anzeigen und speichere über Drucken (Strg+P) als PDF.",
+"pages": "{n} S. A4",
+"hint": "Drucken mit Strg+P oder Cmd+P (A4, ohne Ränder).",
+"items": {
+"kids": [
+"Mission: Buď v chille",
+"Spielerisches Heft für Grundschulkinder: Nummern, Sirenen, mein kleiner Rucksack, Plan, wenn ich Angst habe, Quiz und Urkunde."
+],
+"adult": [
+"Handbuch für den Haushalt",
+"Die Empfehlungen des MV SR in unserem Design: 6 Schritte, Vorräte, Sirenen, Schutzraum und Evakuierung, Notfälle, Stromausfall, Kontakte und deine Nummern."
+],
+"onekg": [
+"A4 für die Kita",
+"Eine Seite für die Pinnwand: Regeln in Bildern für Kinder von 3 bis 6 Jahren."
+],
+"onezs": [
+"A4 für die Schule",
+"Eine Seite fürs Klassenzimmer: Nummern, Sirenen, kleiner Rucksack und was zu tun ist, für Kinder von 6 bis 12 Jahren."
+],
+"onead": [
+"A4-Übersicht für Erwachsene",
+"Alles Wichtige auf einer Seite."
+],
+"fam": [
+"Familienblatt zum Ausfüllen",
+"Versicherungen, Energie, Nachbarn, Arzt, Schule, Treffpunkte und geheimes Familien-Passwort."
+],
+"wb": [
+"Mein Arbeitsheft",
+"Passend zu deinen Rechnern: Einkaufslisten, Ausrüstung, Notgepäck und Aufgaben zum Abhaken und Ergänzen."
+]
+},
+"list_pdf": "Liste laden (PDF)"
+},
+"kids": {
+"foot": "Mission: Buď v chille",
+"cover1": "Mission:",
+"cover2": "Buď v chille!",
+"cover_s": "Heft für kleine Retter",
+"agent": "Agent / Agentin:",
+"p2_t": "Hallo, ich bin Čili!",
+"p2_b": "Ich bin eine Chili, aber ich bin nicht scharf. Ich bleibe ruhig, auch wenn etwas passiert. Ich zeige dir, was du tun kannst, wenn das Licht ausgeht, wenn die Sirene heult oder wenn man schnell packen muss. Zusammen schaffen wir das!",
+"rules_t": "Meine drei goldenen Regeln",
+"rules": [
+[
+"Bleib stehen",
+"Atme ein und renn nicht kopflos los."
+],
+[
+"Hör zu",
+"Den Erwachsenen, dem Radio und der Feuerwehr."
+],
+[
+"Hilf",
+"Kleinen Geschwistern, dem Haustier, der Oma."
+]
+],
+"p2_n": "Eine Krise ist nicht immer Krieg. Meist ist es ein Stromausfall, Wasser, ein Gewitter oder Hochwasser. Die gute Nachricht: Wenn du weißt, was zu tun ist, ist die Angst kleiner.",
+"p3_t": "Nummern, die ich mir merke",
+"p3_112": "Wenn es um Leben geht. Geht auch ohne Guthaben.",
+"n150": "Feuerwehr",
+"n155": "Rettung",
+"n158": "Polizei",
+"say_t": "Wenn ich 112 anrufe, sage ich:",
+"say": [
+"Wer ich bin und von wo ich anrufe (Adresse).",
+"Was passiert ist.",
+"Wie viele Menschen Hilfe brauchen.",
+"Ich lege erst auf, wenn man es mir sagt."
+],
+"train": "Übung: Kennst du deine Adresse auswendig? Schreib sie hier hin:",
+"p4_t": "Wenn die Sirene heult",
+"p4_l": "Die Sirene ist wie ein großer Wecker für die ganze Stadt. Am Ton erkennst du, was los ist.",
+"s": [
+[
+"Huuu-iiii-huuu (steigt und fällt, 2 Minuten)",
+"Etwas passiert. Wir gehen rein, schließen die Fenster und machen das Radio an."
+],
+[
+"Huuuuuuu lang und gleich (6 Minuten)",
+"Großes Wasser droht. Wir gehen nach oben, nicht in den Keller."
+],
+[
+"Huuuu gleich (2 Minuten)",
+"Ende, alles ist gut. Oder ein Test, jeden zweiten Freitag um 12:00."
+]
+],
+"p4_g": "Spiel: Heul wie die Sirene für „etwas passiert“. Jetzt wie für „Ende“. Welche war länger?",
+"p5_t": "Mein kleiner Rucksack",
+"p5_l": "Wenn man schnell weg muss, hat jeder seinen Rucksack. Du auch! Kreuz an, was du schon hast.",
+"b1": [
+"Flasche mit Wasser",
+"Etwas zu essen (Riegel, Zwieback)",
+"Taschenlampe oder Stirnlampe",
+"Warmer Pulli und Mütze",
+"Regenponcho",
+"Ersatz-Socken und T-Shirt",
+"Meine Karte mit Telefon der Eltern"
+],
+"b2": [
+"Lieblingsspielzeug oder Kuscheltier",
+"Buch oder Buntstifte",
+"Trillerpfeife",
+"Feuchttücher",
+"Zahnbürste",
+"Kleine Decke",
+"Etwas, das mich beruhigt"
+],
+"p5_w": "Achtung: Den Rucksack musst du selbst tragen können. Lauf damit einmal durch die Wohnung. Ist er schwer? Nimm raus, was du nicht brauchst.",
+"draw_bag": "Mal hier deinen Rucksack",
+"p6_t": "Unser Familienplan",
+"p6_l": "Füll ihn zusammen mit deinen Eltern aus.",
+"f": [
+"Mein Name:",
+"Meine Adresse:",
+"Telefon Mama:",
+"Telefon Papa:",
+"Noch jemand, den ich anrufen kann:"
+],
+"meet": "Wenn die Telefone nicht gehen, treffen wir uns hier:",
+"task": "Meine Aufgabe zu Hause in der Krise (z. B. Taschenlampen holen, für die Katze sorgen):",
+"secret": "Unser geheimes Familien-Passwort kenne ich auswendig (ich schreibe es nicht hier hin):",
+"p6_n": "Häng den Plan an den Kühlschrank. Lest ihn ab und zu zusammen.",
+"p7_t": "Wenn ich Angst habe",
+"p7_b": "Angst ist normal. Auch Erwachsene und Feuerwehrleute haben sie. Es hilft, darüber zu reden.",
+"bal_t": "Puste die Chili auf",
+"bal": "Atme durch die Nase ein, zähl bis 4. Dein Bauch wird dick wie eine Chili. Halten, 4. Langsam durch den Mund auspusten, 4. Noch 4-mal.",
+"g_t": "Spiel 5-4-3-2-1",
+"g": "Finde 5 Dinge, die du siehst. 4, die du anfassen kannst. 3 Geräusche. 2 Gerüche. 1 Geschmack.",
+"who_t": "Wem kann ich sagen, was ich fühle?",
+"who": [
+"Mama, Papa, Oma, meiner Lehrerin.",
+"Linka detskej istoty (Kinder-Sorgentelefon) 116 111, kostenlos, jederzeit.",
+"IPčko: Chat auf ipcko.sk oder 0800 500 333."
+],
+"calm": "Mal oder schreib, was dich beruhigt:",
+"p8_t": "Quiz und Urkunde",
+"quiz": [
+"Wenn das Licht aus ist, zünde ich eine Kerze am Vorhang an. Ja / Nein",
+"Die Nummer 112 geht auch ohne Guthaben. Ja / Nein",
+"Bei großem Wasser verstecke ich mich im Keller. Ja / Nein",
+"Meinen Rucksack muss ich selbst tragen können. Ja / Nein",
+"Wenn ich Angst habe, ist es gut, es jemandem zu sagen. Ja / Nein"
+],
+"ans": "Richtig: Nein, Ja, Nein, Ja, Ja.",
+"dip": "URKUNDE",
+"dip_s": "für kleine Retter",
+"dip_g": "erhält",
+"dip_f": "für die erfüllte Mission Buď v chille",
+"date": "Datum:",
+"sign": "Unterschrift:",
+"know": "weiß ich ohne Zettel",
+"escape": "Mal unsere Wohnung oder unser Haus und zwei Wege nach draußen:",
+"mnemo": "Merk dir: Die 0 ist ein See, aus dem die Feuerwehr Wasser holt. Die 5 ist ein Mensch im Rollstuhl, dem der Rettungsdienst hilft. Die 8 sind die Handschellen der Polizei."
+},
+"adult": {
+"foot": "Handbuch für den Haushalt",
+"src": "Erstellt nach der Broschüre des MV SR „Was tun bei einer Krise oder einem bewaffneten Konflikt“ (minv.sk).",
+"cover_s": "Handbuch zur Krisenvorsorge für den Haushalt",
+"cover_n": "Nach den Empfehlungen des slowakischen Innenministeriums · ergänzt um die Zahlen deines Haushalts",
+"s6_t": "6 Schritte in der Krise",
+"s6": [
+[
+"Bleib ruhig",
+"Folge den Anweisungen der Behörden und achte auf offizielle Warnungen."
+],
+[
+"Sichere das Wichtigste",
+"Wasser, Essen, Medikamente, Erste-Hilfe-Kasten."
+],
+[
+"Bleib warm und sicher",
+"Kleidung in Schichten, Familie in einem sicheren Raum, Ersatz-Wärme, Türen und Fenster verschlossen."
+],
+[
+"Bleib in Kontakt",
+"TV, Radio, Internet, Gemeinde-Durchsagen. Halte Kontakt zu Familie und Nachbarn, prüfe Informationen."
+],
+[
+"Plane die Evakuierung",
+"Kenne Wege und Sammelpunkte, hab das Notgepäck gepackt."
+],
+[
+"Hilf anderen",
+"Schau nach Familie und Nachbarn."
+]
+],
+"yours": "Dein Haushalt: {p}. Vorratsziel {d} Tage, Wasser {w} l pro Tag, zusammen {t} l. Energie {k} kcal pro Tag. Der jetzige Vorrat reicht für {f} Tage.",
+"sup_t": "Vorräte zu Hause",
+"water_t": "Wasser",
+"water": [
+"3 bis 5 Liter pro Person und Tag, bei Stromausfall mindestens 4 l (2 l Trinken, 2 l Kochen und Hygiene).",
+"Denk auch an die Tiere.",
+"Lagere es in sauberen, geschlossenen Behältern, kühl und dunkel. Im Zweifel abkochen.",
+"Du kannst Wasser in PET-Flaschen einfrieren (Platz lassen).",
+"Plane WC und Hygiene, falls tagelang kein Wasser fließt."
+],
+"food_t": "Essen",
+"food": [
+"Kalorienreiches Essen ohne Kochen und Kühlen.",
+"Iss zuerst das Essen aus dem Kühlschrank, öffne das Gefrierfach nicht unnötig.",
+"Bei Stromausfall mindestens 14 Tage für den ganzen Haushalt."
+],
+"buy_t": "Was kaufen",
+"buy": [
+"Reis, Nudeln, Couscous, Haferflocken, Zwieback, Salz",
+"Kartoffeln, Karotten, Kohl",
+"Dosen: Tomaten, Gemüse, Obst, Fertiggerichte",
+"Fleisch und Fisch in Dosen, Kichererbsen, Bohnen, Linsen",
+"Öl, Erdnussbutter, Nüsse",
+"Marmelade, Honig, Schokolade, Riegel, Trockenobst",
+"Tee, Kaffee, H-Milch oder Sojamilch",
+"Für Kinder: Brei, Babymilch",
+"Tierfutter"
+],
+"med_t": "Medikamente und Dokumente",
+"med": [
+"Erste-Hilfe-Kasten, regelmäßige Medikamente, Mittel gegen Fieber und Schmerzen. Prüfe die Haltbarkeit, bewahre alles außer Reichweite von Kindern auf.",
+"Dokumente und Versichertenkarte, auch als Foto im Handy.",
+"Bargeld in kleinen Scheinen, etwa das Doppelte der normalen Wochenausgaben.",
+"Wichtige Nummern auf Papier."
+],
+"sh_t": "Sirenen und Schutz",
+"how_t": "So schützt du dich",
+"how": [
+"Allgemeine Gefahr: sicherer Ort, Keller oder geschlossener Raum.",
+"Gefahr durch Wasser: höher gelegener Ort.",
+"Gefährlicher Stoff: Fenster, Türen und Lüftung schließen und abdichten."
+],
+"room_t": "Schutzraum zu Hause",
+"room": [
+"Innenraum im Erdgeschoss oder im Untergeschoss.",
+"Fenster und Türen abdichten, Lüftung aus.",
+"Bei Chemie-Unfall nie in den Keller oder in tiefes Gelände."
+],
+"ev_t": "Evakuierung",
+"before": "Vorher",
+"before_l": [
+"Kenne die Fluchtwege, hab das Notgepäck gepackt.",
+"Verfolge offizielle Seiten, TV und Radio.",
+"Vereinbart einen Treffpunkt und einen zweiten Weg, Kontakt zu halten."
+],
+"during": "Währenddessen",
+"during_l": [
+"Hilf Kindern, Senioren und Menschen mit Behinderung.",
+"Dreh Gas, Wasser und Strom ab. Schließ ab.",
+"Bei Hochwasser bring Wertsachen so hoch wie möglich.",
+"Folge Polizei und Feuerwehr, meide überflutete und eingestürzte Orte."
+],
+"after": "Danach",
+"after_l": [
+"Melde dich bei den Behörden.",
+"Geh erst nach Freigabe nach Hause.",
+"Fotografiere die Schäden und melde dich bei der Versicherung."
+],
+"bag_t": "Notgepäck für die Evakuierung",
+"bag_lim": "Limit: 25 kg Erwachsene, 15 kg Kinder, plus 5 kg Handgepäck.",
+"bag": [
+"Dokumente, Geld, Karten",
+"Medikamente und Hilfsmittel",
+"Essen und Wasser für 2 bis 3 Tage",
+"Hygiene",
+"Taschenlampe",
+"Decke oder Schlafsack",
+"Wechselwäsche, Kleidung, Schuhe, Regenponcho",
+"Anhänger mit Name, Adresse und Telefon"
+],
+"bag_y": "Für deinen Haushalt: {b} % des Notgepäcks gepackt. Treffpunkt:",
+"em_t": "Notfälle",
+"em": [
+[
+"Hochwasser",
+"Schließ die Fenster, schalte Strom, Wasser und Gas ab. Fahr nicht durch überflutete Straßen. Geh nach oben und ruf 112 aus sicherer Lage an."
+],
+[
+"Erdrutsch",
+"Bei Starkregen achte auf knackende Bäume und sich bewegenden Boden. Geh aus der Rutschbahn heraus und nach oben."
+],
+[
+"Erdbeben",
+"Bleib, wo du bist. An einer tragenden Wand oder unter dem Tisch, weg von Fenstern. Kein Aufzug, kein Feuer."
+],
+[
+"Sturm und Schnee",
+"Bleib drinnen, sichere Fenster und lose Dinge. Park nicht unter Bäumen. Fahr wenig Auto."
+],
+[
+"Frost und Hitze",
+"Kleidung in Schichten, wenig draußen sein. Bei Hitze Schatten und trinken, lass nie Kinder oder Tiere im Auto."
+],
+[
+"Feuer",
+"Melde es aus sicherer Lage unter 150 oder 112. Lösch, wenn es sicher ist. Dreh Gas und Strom ab, warne andere."
+],
+[
+"Chemie-Unfall",
+"Verlass schnell den Ort, schütz dich in einem abgedichteten Raum, Lüftung und Gas aus, schütz deine Atmung. Nicht in den Keller."
+],
+[
+"Strahlenunfall",
+"Innenraum, Fenster zu. Kleidung von draußen in einen Beutel, duschen. Evakuierung nur auf Anweisung."
+],
+[
+"Bewaffneter Angriff",
+"Lauf weg, wenn du kannst, Handy leise. Wenn nicht, versteck dich, schließ ab, halte dich von Fenstern fern. Ruf 158 oder 112 an."
+],
+[
+"Verdächtiger Gegenstand",
+"Nicht anfassen, nicht öffnen. Verlass den Ort, wasch dir die Hände, ruf 158 oder 112 an."
+]
+],
+"bo_t": "Stromausfall",
+"have_t": "Hab zu Hause",
+"have": [
+"Essen und Trinken für mindestens 14 Tage, Wasser 4 l pro Person und Tag",
+"LED-Lampen, Stirnlampe, Ersatzbatterien",
+"Kerzen und Feuerzeug, vorsichtig",
+"Gas- oder Spirituskocher, Grill draußen",
+"Batterie-Radio (auch Autoradio)",
+"Erste-Hilfe-Kasten und Medikamente",
+"Bargeld",
+"Hygiene: Seife, Toilettenpapier, Desinfektion, Beutel",
+"Warme Kleidung, Decken, Schlafsäcke",
+"Feuerlöscher"
+],
+"warm_t": "So bleibt es warm",
+"warm": [
+"Kleidung in Schichten.",
+"Alle in einem Raum, Fenster und Türen abdichten, Boden abdecken.",
+"Ersatz-Wärme sicher nutzen und lüften.",
+"Vor dem Schlafen Kerzen löschen."
+],
+"bo_y": "Für deinen Haushalt: {w} l Wasser für 14 Tage, {k} kcal Essen. Heizung: {h}.",
+"ct_t": "Kontakte und Seele",
+"ours": "Unsere Kontakte",
+"c1": "Kontakt 1:",
+"away": "Außerhalb der Stadt:",
+"meet": "Treffpunkt:",
+"hard": "Wenn es schwer ist",
+"info_t": "Informationen",
+"info": [
+"Verlass dich nur auf offizielle Quellen, prüfe vor dem Teilen.",
+"minv.sk, shmu.sk, Civilná ochrana & 112 auf Facebook.",
+"Sprich mit Kindern einfach und ruhig, versichere ihnen, dass sie nicht allein sein werden.",
+"Vereinbart ein Familien-Passwort gegen Betrug mit geklonter Stimme."
+],
+"breath": "Atmung 4-4-4-4: einatmen 4 s, halten 4 s, ausatmen 4 s, halten 4 s. Ein ruhiger Kopf entscheidet besser.",
+"iodine": "Jodtabletten: In der Nähe von Atomkraftwerken (etwa 20 km um Bohunice und Mochovce) verteilen die Gemeinden sie an die Haushalte. Nur auf Anweisung der Behörden einnehmen."
+},
+"one": {
+"kg_t": "Čili gibt dir Tipps",
+"kg_s": "Für Kita-Kinder: was tun, wenn etwas passiert",
+"kg": [
+[
+"Wenn etwas heult oder das Licht ausgeht, gehe ich zu einem Erwachsenen.",
+"circle"
+],
+[
+"Die Hilfe-Nummer ist 112. Eins, eins, zwei.",
+"square"
+],
+[
+"Ich kenne meinen Namen, meine Adresse und den Namen von Mama oder Papa.",
+"triangle"
+],
+[
+"Ich gehe nirgendwo mit Fremden hin.",
+"circle"
+],
+[
+"Wenn Rauch da ist, gehe ich tief unten am Boden nach draußen.",
+"square"
+],
+[
+"Bei großem Wasser gehe ich nicht in den Keller, sondern nach oben.",
+"triangle"
+],
+[
+"Wenn ich Angst habe, puste ich die Chili auf: einatmen, ausatmen.",
+"circle"
+],
+[
+"Mein Spielzeug und meine Karte kommen mit.",
+"square"
+]
+],
+"kg_n": "Für Erzieherinnen und Eltern: Schaut die Bilder mit den Kindern an, übt Namen, Adressen und das Verlassen des Raums.",
+"zs_t": "Buď v chille in der Schule",
+"zs_s": "Für Schulkinder von 6 bis 12 Jahren",
+"zs_nums": "Hilfe-Nummern",
+"zs_sir": "Sirenen",
+"zs_sir_l": [
+"Auf und ab 2 Min.: rein, Fenster zu, zuhören.",
+"Gleicher Ton 6 Min.: Wasser, nach oben.",
+"Gleicher Ton 2 Min.: Ende oder Test."
+],
+"zs_do": "In der Schule mache ich das",
+"zs_do_l": [
+"Ich höre auf die Lehrkraft und gehe mit der Klasse.",
+"Ich gehe nicht zurück, um Sachen zu holen.",
+"Bei Feuer gehe ich den Schildern nach raus, nicht mit dem Aufzug.",
+"Am Sammelpunkt melde ich mich."
+],
+"zs_bag": "Mein kleiner Rucksack",
+"zs_bag_l": [
+"Wasser",
+"Essen",
+"Taschenlampe",
+"Pulli",
+"Karte mit Telefon der Eltern",
+"Spielzeug"
+],
+"zs_calm": "Wenn ich Angst habe",
+"zs_calm_l": [
+"Ich atme auf 4 ein und auf 4 aus.",
+"Ich sage es einem Erwachsenen.",
+"Linka detskej istoty 116 111."
+],
+"zs_card": "Ausschneiden: meine Karte",
+"zs_card_f": [
+"Name:",
+"Telefon Eltern:",
+"Wir treffen uns:"
+],
+"ad_t": "Buď v chille · alles auf einer Seite",
+"ad_s": "Krisenvorsorge für den Haushalt nach MV SR",
+"ad_blocks": [
+[
+"Wasser",
+"4 l pro Person und Tag (2 l Trinken, 2 l Kochen und Hygiene). Ziel 14 Tage. Kühl und dunkel lagern."
+],
+[
+"Essen",
+"Haltbares Essen ohne Kühlung für 14 Tage. Kocher und Kartuschen, Dosenöffner."
+],
+[
+"Medikamente",
+"Erste-Hilfe-Kasten, eigene Medikamente für 14 Tage, Rezepte auf Papier."
+],
+[
+"Licht und Info",
+"Stirnlampe für jeden, Batterien, Batterie-Radio, Powerbank."
+],
+[
+"Wärme",
+"Ein warmer Raum, Decken, Schlafsäcke, Fenster abdichten. CO-Melder."
+],
+[
+"Geld und Dokumente",
+"Bargeld in kleinen Scheinen, Kopien der Dokumente, Kontakte auf Papier."
+],
+[
+"Notgepäck",
+"Dokumente, Wasser und Essen für 3 Tage, Medikamente, Licht, Kleidung, Decke. 25 kg Erwachsene, 15 kg Kinder."
+],
+[
+"Plan",
+"2 Treffpunkte, Kontakt außerhalb der Stadt, Absperrungen für Wasser, Gas und Strom, Familien-Passwort."
+]
+],
+"ad_sir": "Sirenen: auf und ab 2 Min. = Schutz suchen und zuhören · Dauerton 6 Min. = Wasser, nach oben · Dauerton 2 Min. = Ende.",
+"ad_y": "Dein Haushalt: Wasser {w} l pro Tag, für {d} Tage {t} l, Essen {k} kcal pro Tag."
+},
+"fam": {
+"t": "Familienblatt",
+"s": "Mit Kuli ausfüllen, an den Kühlschrank hängen und eine Kopie ins Notgepäck legen. Einmal im Jahr aktualisieren.",
+"warn": "Schreibt hier nie Passwörter, PINs oder ganze Kartennummern hin.",
+"members": "Mitglieder des Haushalts",
+"mh": [
+"Name",
+"Geb.-Datum",
+"Blutgr.",
+"Allergien, Medikamente",
+"Handy"
+],
+"ins": "Versicherungen",
+"ins_h": [
+"Art",
+"Versicherung",
+"Vertrags- / Versichertennr.",
+"Telefon (Schäden)"
+],
+"ins_r": [
+"Kranken",
+"Hausrat / Gebäude",
+"Auto (Haftpflicht / Kasko)",
+"Leben / Unfall"
+],
+"util": "Energie und Dienste",
+"util_h": [
+"Dienst",
+"Anbieter",
+"Zähler- / Abnahmenr.",
+"Störungsnummer"
+],
+"util_r": [
+"Strom",
+"Gas",
+"Wasser",
+"Internet / Handy"
+],
+"near": "Nachbarn und Umgebung",
+"near_h": [
+"Name",
+"Wohnung / Haus",
+"Telefon"
+],
+"imp": "Wichtige Kontakte",
+"imp_r": [
+"Hausarzt",
+"Kinderarzt",
+"Apotheke",
+"Tierarzt",
+"Schule / Kita",
+"Wer die Kinder abholt, wenn wir nicht können",
+"Arbeit (Erwachsene/r 1)",
+"Arbeit (Erwachsene/r 2)",
+"Kontakt außerhalb der Region",
+"Gemeindeamt und nächster Schutzraum",
+"Hausverwaltung",
+"Bank (Karten sperren)",
+"Mobilfunkanbieter"
+],
+"meet": "Treffpunkte",
+"meet_r": [
+"Am Haus",
+"Außerhalb des Viertels",
+"Außerhalb der Stadt"
+],
+"secret": "Geheimes Familien-Passwort",
+"secret_s": "Schreibt das Passwort nicht hierhin, wenn das Blatt gut sichtbar hängt. Schreibt nur einen Hinweis, den nur ihr versteht.",
+"secret_f": "Hinweis zum Passwort:",
+"secret_c": "Kontrollfrage (Ersatz):",
+"misc": "Weiteres",
+"misc_r": [
+"Autokennzeichen, Pannenhilfe",
+"Wo die Absperrungen sind (Wasser, Gas, Sicherung)",
+"Wo Notgepäck und Vorräte sind",
+"Wo die Kopien der Dokumente sind"
+],
+"secret_y": "Wir haben ein Familien-Passwort:  ☐ ja   ☐ nein",
+"upd": "Aktualisiert am:",
+"sign": "Unterschrift:"
+},
+"wb": {
+"t": "Mein Arbeitsheft",
+"s": "Persönlich erstellt am {d}. Abhaken, ergänzen, zum Einkaufen mitnehmen.",
+"p1": "Mein Haushalt",
+"goal": "Ziel: Vorräte für {d} Tage, Wasser {w} l pro Tag ({t} l insgesamt), Energie {k} kcal pro Tag.",
+"now": "Heute reicht der Vorrat für {f} Tage. Check: {a}.",
+"noa": "nicht ausgefüllt",
+"shop": "Einkaufsliste Lebensmittel",
+"nobuy": "Im Vorratsrechner steht nichts zum Kaufen. Schreib hier auf, was du kaufen willst:",
+"price": "Preis",
+"gear": "Fehlende Ausrüstung",
+"nogear": "Die Ausrüstung ist komplett. Schreib auf, was du noch ergänzen willst:",
+"bag": "Notgepäck",
+"steps": "Meine Aufgaben aus dem Check",
+"done": "Erledigt am",
+"plan": "Im Plan ergänzen",
+"notes": "Notizen",
+"check": "Prüfungen fürs ganze Jahr",
+"months": [
+"Jan",
+"Feb",
+"Mär",
+"Apr",
+"Mai",
+"Jun",
+"Jul",
+"Aug",
+"Sep",
+"Okt",
+"Nov",
+"Dez"
+]
+},
+"news": {
+"h1": "Meldungen und Archiv",
+"lead": "Eine Auswahl nützlicher Meldungen von slowakischen, europäischen und weltweiten Institutionen: Warnungen, Ausfälle, Gesundheit, Betrug, Katastrophen. Die Quelle öffnest du immer mit einem Klick.",
+"search": "In Meldungen suchen",
+"all": "Alle",
+"sk": "Slowakei",
+"eu": "Europa",
+"world": "Welt",
+"src": "Quellen",
+"why": "Warum",
+"none": "Nichts gefunden.",
+"upd": "Stand vom {d}. Die Seite kann fremde Webseiten nicht selbst laden, deshalb werden die Meldungen bei jedem Update erneuert.",
+"fail": "Die Meldungen konnten nicht geladen werden.",
+"rss": "RSS",
+"web": "Web",
+"topic": {
+"počasie": "Wetter",
+"zdravie": "Gesundheit",
+"kyber": "Cyber und Betrug",
+"civilná ochrana": "Zivilschutz",
+"katastrofy": "Katastrophen",
+"energia": "Energie"
+},
+"topic_l": "Thema"
+},
+"nomad": {
+"h1": "Offline-Bibliothek: Project NOMAD",
+"lead": "Project NOMAD (Node for Offline Media, Archives, and Data) ist ein kostenloser Open-Source-Server, den du auf deinem eigenen Computer installierst. Nach dem Download der Inhalte läuft er ohne Internet: offline Wikipedia und medizinische Handbücher, Kurse, Karten und auf Wunsch eine lokale KI. Du bedienst ihn im Browser von jedem Gerät im Heimnetz. Lizenz Apache 2.0, Autor Crosstalk Solutions.",
+"repo": "Repository auf GitHub",
+"guide": "Offizielle Anleitung (EN)",
+"what": "Was drin ist",
+"w": [
+"Wissensbibliothek (Kiwix): offline Wikipedia, medizinische Handbücher, E-Books",
+"KI-Assistent (Ollama + Qdrant): Chat, Dokumente hochladen, semantische Suche",
+"Lernen (Kolibri): Kurse der Khan Academy mit Lernfortschritt",
+"Offline-Karten (ProtoMaps)",
+"Daten-Werkzeuge (CyberChef) und Notizen (FlatNotes)",
+"Katalog weiterer Apps, Benchmark, Einrichtungs-Assistent"
+],
+"need": "Was du brauchst",
+"th": [
+"",
+"Minimum",
+"Für KI"
+],
+"tr": [
+[
+"Prozessor",
+"2 GHz, 2 Kerne",
+"Ryzen 7 / Core i7"
+],
+[
+"RAM",
+"4 GB",
+"32 GB"
+],
+[
+"Festplatte",
+"5 GB (besser 10 GB)",
+"250 GB SSD"
+],
+[
+"Grafik",
+"nicht nötig",
+"NVIDIA RTX 3060 oder besser"
+]
+],
+"os": "System",
+"os_v": "Ubuntu 26.04 LTS (auch 24.04 LTS, Debian 12)",
+"hw": "Offiziell nur x86-PCs (alter PC, Gaming-PC oder Mini-PC). Raspberry Pi, ARM, macOS und virtuelle Maschinen werden offiziell nicht unterstützt. Windows: Anleitung aus der Community über WSL2. Internet brauchst du nur bei Installation und Download der Inhalte. Die ganze Wikipedia mit Bildern und die Khan Academy passen auf eine 1-TB-Festplatte.",
+"steps_t": "Installation Schritt für Schritt",
+"st": [
+[
+"Lade Ubuntu Desktop herunter",
+"Von ubuntu.com, empfohlen 26.04 LTS (etwa 6 GB)."
+],
+[
+"Erstelle einen bootfähigen USB-Stick",
+"Rufus (Windows) oder balenaEtcher. Der Inhalt des Sticks wird gelöscht."
+],
+[
+"Starte vom USB-Stick",
+"Beim Start Entf oder F2 drücken, unter Boot den USB-Stick an erste Stelle setzen. Achtung: Die Festplatte des Ziel-PCs wird gelöscht."
+],
+[
+"Installiere Ubuntu",
+"Interactive installation, Default apps, Grafik- und WLAN-Treiber von Drittanbietern ankreuzen, Erase disk and install Ubuntu."
+],
+[
+"Aktualisiere das System",
+"Öffne das Terminal (Strg+Alt+T):"
+],
+[
+"Optional: SSH einschalten",
+"Zur Verwaltung von einem anderen Computer:"
+],
+[
+"Installiere NOMAD",
+"Ein Befehl aus dem README des Repositorys:"
+],
+[
+"Öffne das Command Center",
+"Im Browser auf diesem Computer http://localhost:8080, von einem anderen Gerät im Netz http://IP-ADRESSE:8080."
+],
+[
+"Easy Setup",
+"Wähle Apps (Bibliothek, Lernen, KI), Kartenregionen (auch ein paar GB), KI-Modelle und den Umfang der Wikipedia. Achte auf die Anzeige des Speicherplatzes und klick auf Complete Setup. Der Download kann lange dauern."
+]
+],
+"done": "Fertig. Alles dauert etwa eine Stunde, Download inklusive. Wenn mit einer NVIDIA-Karte das Logo hängen bleibt, wähle „safe graphics“.",
+"sec": "Sicherheit: NOMAD hat keine Anmeldung. Stell ihn nie ins Internet. Wenn auch andere Menschen im Netz Zugang haben, empfehlen die Autoren, Caddy mit Name und Passwort davorzuschalten (projectnomad.us/install/caddy).",
+"adm": "Server verwalten",
+"a": [
+"Starten",
+"Stoppen",
+"Command Center aktualisieren (Apps werden in der Oberfläche aktualisiert)",
+"Deinstallieren (endgültig)"
+],
+"src": "Quelle: README des Repositorys Crosstalk-Solutions/project-nomad und offizielle Anleitung auf projectnomad.us. Stand Dezember 2026, prüfe vor der Installation die aktuelle Version."
+},
+"data": {
+"h1": "Backup und Datenschutz",
+"lead": "Alles, was du ausfüllst, wird nur in diesem Browser gespeichert. Nichts wird gesendet, wir haben keine Konten und keine Analyse. Du kannst ein Backup laden oder kopieren und auf einem anderen Gerät einfügen.",
+"dl": "Backup laden (JSON)",
+"cp": "Backup kopieren",
+"reset": "Alles löschen",
+"reset_q": "Wirklich alle Daten in diesem Browser löschen? Das lässt sich nicht rückgängig machen.",
+"reset_ok": "Alles gelöscht.",
+"restore": "Aus Backup wiederherstellen",
+"paste": "Füg hier den Inhalt des Backups ein",
+"imp": "Wiederherstellen",
+"file": "Datei laden",
+"big": "Die Datei ist zu groß für ein Backup.",
+"ok": "Backup wiederhergestellt.",
+"bad": "Das ist kein gültiges Backup von Buď v chille."
+}
+}

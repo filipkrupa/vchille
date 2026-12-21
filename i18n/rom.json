@@ -1,0 +1,2144 @@
+{
+"meta": {
+"name": "Romani čhib",
+"code": "rom",
+"review": true
+},
+"views": {
+"domov": "Šerutno rig",
+"domacnost": "Kher",
+"audit": "Audit",
+"zasoby": "Zásobi",
+"vybava": "Veci khere",
+"batoh": "Batohos",
+"rozhodovac": "Ačhel / džal het",
+"plan": "Plan",
+"karty": "Karti the čísla",
+"dusa": "Pokojno jilo",
+"tlac": "Tlač",
+"archiv": "Nevipena",
+"nomad": "Offline knižnica",
+"data": "Dáta the záloha"
+},
+"ui": {
+"skip": "Dža pre obsah",
+"home_aria": "Buď v chille, šerutno rig",
+"nav_aria": "Šerutno navigácia",
+"lang": "Čhib",
+"less": "Menej",
+"more": "Buter",
+"yes": "Hi",
+"cancel": "Ačhav",
+"copy": "Ker kopija",
+"copied": "Kopija kerdi",
+"copy_na": "Kopija akaj na džal",
+"file_ready": "Súbor hin kerdo",
+"dl_cancel": "Stiahnutie ačhiľa",
+"dl_na": "Stiahnutie akaj na džal. Klikin pre „Sikhav“ the uložin sar PDF prekal tlač (Ctrl+P), abo „Ker kopija“.",
+"one_person": "Jekh manuš musaj te ačhel.",
+"pick_card": "Le aspoň jekh karta",
+"answer_first": "Jekhto odphen aspoň pre jekh pučhiben",
+"review_note": "Kada preklad mek musaj te dikhel Rom, so vakerel romanes.",
+"feed_lang": "Nevipena hine ča slovensky.",
+"footer_t": "Kada projektos hin bi love, kerdo korkoro. Nane oficiálno rig le štatoskero. So phenen o urada, oda hin angluno.",
+"footer_mv": "Brožúra MV SR",
+"footer_shmu": "SHMÚ výstrahy",
+"persons": "Manuša: {n}",
+"animals": "Zviri: {n}",
+"days_goal": "ciľ {d} dživesa",
+"days": "{d} dživesa",
+"save_fail": "O dáta pes na uložinde andre kada prehliadačis. Stiahnin tuke záloha.",
+"menu": "Savore kotora",
+"close": "Phand",
+"sos_l": "SOS čísla",
+"next": "Dureder",
+"row": "Karti, cirde pre rig",
+"fs": "Bareder písmo",
+"print_hint": "Andre tlač le „Uložiť ako PDF“.",
+"read": "Lokeder te genel",
+"sp": "Bareder than maškar",
+"calm": "Pokojno farba"
+},
+"home": {
+"pill": "Savoro bi love · bi registrácia · o dáta ačhen paš tu",
+"h1": "Kana avel oda, buď v chille.",
+"lead": "Pripravenosť pre kríza vaš calo kher pre jekh than: audit, kalkulačka vaš chaben the paňi, veci khere, batohos vaš evakuácia, rozhodovač, tiro plan, karti the brožúry vaš tlač. Lokes, krok pal krok.",
+"cta1": "Kezdin: tiro kher",
+"cta2": "Sig audit (4 min)",
+"note": "Kerdo pal o odporúčania MV SR the civilno ochrana. So phenen o urada the o záchranári, oda hin furt angluno.",
+"art": "Bauhaus kompozícia: lolo paprička, žlto kruhos le pokojoskero the modro štvorcos, tel lende SOS andre morzeovka",
+"state": "Sar hin tiri pripravenosť",
+"news": "Neve nevipena katar o inštitúcie",
+"news_all": "Savore nevipena the archív",
+"news_upd": "Nevo kerdo {d}",
+"rule": "Pravidlo trin",
+"r1": [
+"3 min",
+"bi vazducho"
+],
+"r2": [
+"3 ori",
+"bi tatipen andro šil"
+],
+"r3": [
+"3 dživesa",
+"bi paňi"
+],
+"r4": [
+"3 kurke",
+"bi chaben"
+],
+"rule_p": "Vaš oda jekhto bezpečie the tatipen, paľis paňi, ča paľis chaben.",
+"sirens": "Kana bašel e siréna",
+"t_hh": "Kher",
+"t_audit": "Audit",
+"t_audit_s": "Pripravenosť {p} %, {a}/{t} odpovede",
+"t_audit_0": "Mek na kerďal",
+"t_food": "Chaben the paňi",
+"t_food_s": "Ela dosta pre {f} andal {d} dživesa",
+"t_gear": "Veci khere",
+"t_gear_s": "{p} % hin",
+"t_bag": "Batohos",
+"t_bag_s": "{p} % hin andre",
+"t_plan": "Plan",
+"t_plan_s": "{p} % kerdo",
+"t_dec": "Ačhel / džal het",
+"t_dec_s": "Rozhodovač vaš kríza",
+"t_mind": "Pokojno jilo",
+"t_mind_s": "Phurdiben, pokoj, linki vaš pomoc",
+"t_print": "Tlač",
+"t_print_s": "Brožúry, A4 zhrnutia, famelijakero lil, zošitos",
+"lead2": "Pal pár minuti dikhesa, sar hin tiro kher, the ľidžesa tuha konkrétno zoznamos, so te kinel the so te thovel andro batohos.",
+"cta_go": "Kezdin (3 minuti)",
+"cta_cont": "Dža dureder: {s}",
+"cta_done": "Vytlačin tire materiály",
+"trust": "Bi love, bi registrácia. O dáta ačhen ča andro tiro prehliadačis.",
+"j_title": "Tiro drom andre 3 kroki",
+"j1": "Kher",
+"j2": "Audit",
+"j3": "Zásobi",
+"j1_s0": "Kezdin akaj, ela jekh minuta",
+"j2_s": "{a} andal {t} pučhibena",
+"j2_s0": "20 pučhibena, pašes 4 minuti",
+"j3_s": "Ela dosta pre {f} andal {d} dživesa",
+"done": "Kerdo",
+"more_t": "Aver nástroje",
+"src_open": "Phundrav zdroj",
+"now_t": "Hin oda akana?",
+"now1": "Kana džal pal o dživipen, hin jag abo úrazos: akhar 112. Oda hin bi love, šaj bičhaves the SMS.",
+"now2": "Bašľa e siréna: dža andre, phand o obloki the o vudara, zapin rádio abo TV the užar pre pokyny.",
+"now3": "Phurde lokes. Jekhto bezpečie the tatipen, paľis paňi, ča paľis chaben.",
+"now_sir": "So phenen o siréni",
+"now_calm": "Ačh pokojno"
+},
+"hh": {
+"h1": "Tiro kher",
+"lead": "Phen, ko dživel tumende. O dáta ľena o zásobi, o veci, o batohos, o plan the o tlač.",
+"who": "Ko dživel tumende",
+"home": "Kaj dživen the sar",
+"living": "Kaj džives",
+"flat": "Bytos",
+"house": "Kher",
+"heat": "Tatariben",
+"days": "Pre keci dživesa pes pripravines",
+"days_s": "Kana nane prúdos, MV SR phenel aspoň 14 dživesa",
+"days_own": "Aver počet dživesa",
+"med": "Vareko khere užinel prístroj pre elektrika vaš sasťipen",
+"note": "Taviben, chaben the buťi thovesa andre kalkulačka.",
+"done_btn": "Dža dureder pre audit"
+},
+"people": [
+[
+"Bare manuša",
+"18 – 64 berša"
+],
+[
+"Phure manuša",
+"65 the buter"
+],
+[
+"Terne",
+"11 – 17 berša"
+],
+[
+"Čhavore",
+"4 – 10 berša"
+],
+[
+"Cikne čhavore",
+"1 – 3 berša"
+],
+[
+"Bábätká",
+"dži 1 berš, thud the chaben korkores"
+],
+[
+"Rikone",
+"chaben the paňi"
+],
+[
+"Mački",
+"chaben the paňi"
+]
+],
+"heat": {
+"plyn": "Kotlos pre plyn",
+"elektrina": "Elektrika",
+"tuhe": "Kašt, uhlie, krbos, bov",
+"cent": "Centrálno (CZT)",
+"tc": "Tepelné čerpadlo"
+},
+"audit": {
+"h1": "Tiro audit pripravenosti",
+"lead": "Sig audit hin 20 pučhibena the ľel pašes 4 minuti, calo 39 pučhibena. O odpovede ačhen ča paš tu the sako pučhiben šaj mukhes.",
+"quick": "Sig (20)",
+"full": "Calo (39)",
+"reset": "Kezdin pale",
+"reset_q": "Te khosel savore odpovede andro audit?",
+"result": "So avľa avri",
+"back": "Pale",
+"next": "Dureder",
+"eval": "Dikh výsledok",
+"ready": "Pripravenosť",
+"vuln": "Zraniteľnosť",
+"vuln_n": "So cikneder, oda feder. Genel sasťipen, kher, sar šaj phires the manušen paš tu.",
+"answers": "{a} andal {t} odpovede",
+"areas": "Oblasti",
+"risks": "Riziká khetane",
+"first": "So te kerel jekhto",
+"noweak": "Andre oblasti, so odphenďal, nane tut slabo than. Iker o zásobi the dikh pre lende pravidelno.",
+"sl": "Ačhel, abo džal het",
+"open_dec": "Phundrav rozhodovač",
+"open_plan": "Dikh tiro plan",
+"lv": [
+"Zraniteľno",
+"Mek kezdines",
+"Pro drom",
+"Lačhes pripravimen"
+],
+"hint_stay": "Te avla bari kríza, šaj ačhes khere, kim o urada na phenen evakuácia.",
+"hint_leave": "Te e kríza ela but dživesa, pravdepodobno musaj te džas het sigeder. Pripravin batohos the than, kaj džaha.",
+"hint_mid": "Pár dživesa šaj ačhes khere. Thov buter paňi the tatipen the iker o batohos pripravimen."
+},
+"areas": {
+"zd": "Sasťipen",
+"fy": "Zor",
+"ps": "Psychika",
+"zr": "So džanes",
+"by": "Kaj džives",
+"sl": "Služby",
+"za": "Zásobi",
+"pl": "Plan",
+"fi": "Love",
+"do": "Doprava",
+"lu": "Manuša paš tu"
+},
+"yn": [
+"Hi",
+"Jekh kotor",
+"Na"
+],
+"aq": {
+"zd1": [
+"Les furt drabi? Te hi, hin tut zásoba?",
+[
+"Na lav",
+"Hi, pre 2+ kurke",
+"Hi, ča pre pár dživesa"
+],
+"Vaker le doktoriha pal o drabi aspoň pre 14 dživesa the iker o recepty pre papiris."
+],
+"zd2": [
+"Kampel varekaske khere prístroj pre elektrika (kyslík, dialýza, odsávačka)?",
+[
+"Na",
+"Hi, the hin záložno zdroj",
+"Hi, nane záloha"
+],
+"Ker tuke záložný zdroj (UPS, nabitá batéria, centrála). Phen le dodávateľoske elektrikakero, hoj tumen hin citlivý odberateľ."
+],
+"zd3": [
+"Sanas pre kurz prvej pomoci andre posledne 5 berša?",
+[
+"Hi",
+"But časos angloda",
+"Na"
+],
+"Zapisin tut pre kurz prvej pomoci (Červený kríž, autoškoly, kaj keres buťi)."
+],
+"zd4": [
+"Hin tut lekárnička, kaj hin drabi, so mek šaj les?",
+null,
+"Dikh andre lekárnička the pre o dátumy, thov obväzy, dezinfekcia, drabi pre horúčka the dukh."
+],
+"zd5": [
+"Hin khere vareko, ko phares phirel?",
+[
+"Na",
+"Hi, hin amen plan",
+"Hi, nane plan"
+],
+"Ker plan, ko the sar pomožinela, kana kampela te džal het, the vaker le susedenca pal pomoc."
+],
+"fy1": [
+"Šaj džas 10 km le 10 kg batohoha?",
+[
+"Hi",
+"Phares",
+"Na"
+],
+"Ker plan le autoha abo le manušeha, ko tut ľidžala, the ker o batohos lokeder. Te phires pravidelno, pomožinel."
+],
+"fy2": [
+"Ľidžes 20 litry paňi khere?",
+null,
+"Iker cikneder nádoby (5 l), so ľidžes, abo vareko, ko pomožinela."
+],
+"ps1": [
+"So keres, kana hin stres?",
+[
+"Ačhav pokojno",
+"Pre chviľa man hin panika, paľis kerav",
+"Na džanav te kerel ňič"
+],
+"Skušin phurdiben 4-4-4-4 andre sekcia Pokojno jilo the iker o plan pre papiris, kaj te na musaj te gondolines."
+],
+"ps2": [
+"Džanes te aves pokojno le phurdibnaha abo avre technikaha?",
+null,
+"Sikh tut jekh technika vaš pokoj imar akana, angloda, sar la kampela."
+],
+"ps3": [
+"Hin tut kaha te vakeres, kana hin pharo?",
+null,
+"Uložin tuke o linky vaš pomoc (IPčko 0800 500 333, Nezábudka 0800 800 566)."
+],
+"zr1": [
+"Džanes te phandel o paňi, plyn the elektrika khere?",
+null,
+"Rode o šerutne uzávery, thov pre lende štítky the sikhav len savorenge khere."
+],
+"zr2": [
+"Džanes te kerel paňi vaš piiben (te tavel, tablety, filter)?",
+null,
+"Tav o paňi aspoň 1 minuta, abo iker tablety abo filter vaš paňi."
+],
+"zr3": [
+"Džanes bezpečno te tavel the te kerel udud bi elektrika?",
+null,
+"Iker plynový varič le kartušenca, svietidlá le baterkenca the furt phundrav o oblokos."
+],
+"zr4": [
+"Džanes, so phenen o siréni?",
+null,
+"Dikh pre siréni andre sekcia Karti the čísla the vytlačin karta pre chladnička."
+],
+"by1": [
+"Hin kaj džives riziko, hoj avla baro paňi (povodeň)?",
+[
+"Cikno",
+"Na džanav",
+"Baro"
+],
+"Dikh pre mapy povodňového ohrozenia the iker plan, sar te džas upre, pre učeder than."
+],
+"by2": [
+"Šaj tatares khere bi elektrika?",
+[
+"Hi (krbos, bov)",
+"Jekh kotor",
+"Na"
+],
+"Ker jekh tati izba: deky, spacáky, lačhes phande obloki, bezpečno aver tatipen."
+],
+"by3": [
+"Kaj džives?",
+[
+"Kher abo prízemie",
+"Dži 4. poschodie",
+"Učeder, kampel výťah"
+],
+"Te džives učes, iker o paňi upre the vareko, ko pomožinela te ľidžal."
+],
+"by4": [
+"Hin tut detektor pre thuv (the CO, te tatares le plynoha abo le kaštenca)?",
+null,
+"Kin detektor pre thuv the CO. Hin ča pár eura the ačhavel manušen džide."
+],
+"by5": [
+"Džives paš chemicko fabrika, jadrová elektráreň abo drom, kaj ľidžan nebezpečno náklad?",
+[
+"Na",
+"Na džanav",
+"Hi"
+],
+"Pučh pre obecný úrad, save riziká hine the sar tumen varovinena."
+],
+"sl1": [
+"Šaj džas pešo ke lekárňa the ko doktoris?",
+null,
+"Rode, kaj hin najpašeder lekárňa the pohotovosť, kaj šaj džas pešo."
+],
+"sl2": [
+"Džanes, kaj hin andro gav evakuačné miesto abo úkryt?",
+null,
+"Pučh pre obecný úrad pal evakuačné miesta the úkryty."
+],
+"za1": [
+"Pre keci dživesa hin tut chaben, so na kampel te iker andre chladnička?",
+[
+"14 the buter",
+"7 – 13",
+"3 – 6",
+"Menej"
+],
+"Ker zásoba chabeneskeri aspoň pre 14 dživesa andre kalkulačka."
+],
+"za2": [
+"Keci paňi vaš piiben hin tut?",
+[
+"4 l/manuš/džives pre 7+ dživesa",
+"Pre 3 dživesa",
+"Skoro ňič"
+],
+"Thov paňi 4 l pre manuš the džives. Kezdin pre 3 dživesa, paľis 14."
+],
+"za3": [
+"Džanes te tavel bi elektrika?",
+null,
+"Kin plynový varič the kartuše, abo lieh, abo grilin avri."
+],
+"za4": [
+"Hin tut udud the aver baterky?",
+null,
+"Čelovka vaš sako manuš the sada baterky."
+],
+"za5": [
+"Hin tut rádio pre baterky abo pre kľuka?",
+null,
+"Rádio pre baterky hin najfeder, te džanes nevipena, kana nane prúdos."
+],
+"za6": [
+"Hin tut imar kerdo batohos vaš evakuácia?",
+null,
+"Thov o veci andro batohos pal o zoznamos andre sekcia Batohos."
+],
+"pl1": [
+"Hin tumen than, kaj pes arakhena, kana o telefonos na džal?",
+null,
+"Dohodnin tut la famelijaha pre duj thana: paš o kher the avri andal tumari štvrť. Pisin len andro plan."
+],
+"pl2": [
+"Hin tut važna kontakty pre papiris?",
+null,
+"Pisin o famelijakero lil andre sekcia Tlač the iker les pre chladnička the andro batohos."
+],
+"pl3": [
+"Hin tut kopiji le dokladendar (OP, pas, poistenie) the fotky andro mobil?",
+null,
+"Fotin o doklady the thov o kopiji andre obal, so na mukhel paňi andre."
+],
+"pl4": [
+"Džanes, kaj džana, te kampela te džal het?",
+null,
+"Vaker la famelijaha abo le kamaratenca avri andal o foros, hoj šaj aven ke lende."
+],
+"fi1": [
+"Hin tut hotovosť andre cikne bankovky?",
+[
+"Hi, aspoň pre 2 kurke",
+"Jekh čepo",
+"Na"
+],
+"Iker hotovosť: pašes duvar ajci, keci les vaš jekh kurko. Andre cikne bankovky."
+],
+"fi2": [
+"Hin tut love pre rezerva pre 3 čhona?",
+null,
+"Thov love pre rezerva lokes. The cikno suma pravidelno pomožinel."
+],
+"do1": [
+"Hin tut auto abo vareko, ko tut ľidžala?",
+[
+"Hi, miro",
+"Šaj vareko arakhav",
+"Na"
+],
+"Vaker le susedenca abo la famelijaha, ko tut ľidžala, the pučh pre obec pal evakuačné spoje."
+],
+"do2": [
+"Tankines, kana hin e nádrž pre jepaš?",
+[
+"Furt",
+"Varekana",
+"Na dikhav"
+],
+"Ma mukh e nádrž tel jepaš. Andre kríza hin pre čerpačka bare rady."
+],
+"lu1": [
+"Džives korkoro?",
+[
+"Na",
+"Hi, aľe hin man pašes manuša",
+"Hi, nane man ňiko pašes"
+],
+"Vaker le susedoha abo le pindžarde manušeha, hoj pes dikhena jekh pre aver andre kríza."
+],
+"lu2": [
+"Dikhes pre vareko (čhavore, phure manuša, zviris)?",
+[
+"Na",
+"Hi, the hin plan",
+"Hi, nane plan"
+],
+"Thov andro plan the andro batohos, so kampel le čhavorenge, le phure manušenge the le zvirenge."
+],
+"lu3": [
+"Pindžares susedos, kaj šaj džas pal pomoc?",
+null,
+"Paruv telefonos aspoň duje susedenca."
+],
+"lu4": [
+"Hin tumen famelijakero heslo proti chochavne, so kopirinen o hangos?",
+null,
+"Dohodnin tut pre garudo famelijakero lav. Kana vareko akharel, hoj hin andre bida the mangel love, pučh les pre oda lav."
+]
+},
+"risks": {
+"med": "Prístroj vaš sasťipen pre elektrika bi záložno zdroj. Kana nane prúdos, oda hin najbareder riziko khere.",
+"alone": "Džives korkoro the phares phires. Vaker le susedoha, hoj tut avela te dikhel pravidelno.",
+"flood": "Baro riziko, hoj avla baro paňi, the nane tut sar te džas. Rode evakuačné spoje the vaker pal o drom angloda.",
+"heat": "O tatariben hin pre elektrika the nane tut aver tatipen. Andro jevend šaj ela khere ajci šil, hoj na šaj ačhes, imar pal pár dživesa.",
+"water": "Skoro nane tut paňi. Paňi hin važneder sar chaben.",
+"cash": "Čepo hotovosť the cikno zásoba chabeneskeri. Kana nane prúdos, na džan karty aňi bankomaty.",
+"floor": "Džives učes, o výťah bi prúdos na džal the phares ľidžes paňi. Iker paňi upre.",
+"care": "Dikhes pre vareko the nane plan. So lenge kampel (drabi, plienky, chaben), thov andre zásobi the andro batohos."
+},
+"food": {
+"h1": "Kalkulačka: chaben the paňi",
+"lead": "Kalkulačka genel energia, bielkoviny the paňi pal oda, ko tumende dživel the pre keci dživesa pes pripravines. Paňi genel 4 litry pre baro manuš the džives (čhavore menej): 2 l te pijel, 2 l te tavel the vaš hygiena. Ajsi zásoba phenel MV SR, kana nane prúdos. Vzorová zásoba the calo katalógos hine bi love.",
+"cook": "Taviben",
+"c_var": "Šaj tavav",
+"c_voda": "Ča tato paňi",
+"c_nie": "Na tavav",
+"diet": "Chaben",
+"d_all": "Savoro",
+"d_veg": "Vegetariánska",
+"d_vegan": "Vegánska",
+"cold": "Šil abo phari buťi (+15 % energia)",
+"hh": "Kher: {n} manuša, {d} dživesa.",
+"change": "Paruv kher",
+"have": "1. So hin man khere",
+"buy": "2. So te kinel",
+"auto": "Thov vzorový nákup",
+"clear": "Khos zoznamos vaš nákup",
+"auto_ok": "Nákup genďam pal tiro kher",
+"hint_have": "Pisin o balenia, so imar hin tut khere. Genen pes andre bilancia the na džan andro nákup.",
+"hint_buy": "Thov, so kames te kinel, abo mukh, kaj e vzorová zásoba genel, so mek kampel. Pre čači rig hin zoznamos vaš nákup.",
+"kcal": "kcal",
+"prot": "g bielkoviny",
+"l": "l",
+"mismatch": "na pasinel ke nastavenie",
+"remind": "Ma bister: lon, koreňi, otvárač pre konzervy{b}{p}. Nutričné hodnoty hine ča pašes, čače hine pre obal.",
+"remind_b": ", thud vaš bábätká the výživa",
+"remind_p": ", chaben vaš o zviri",
+"lasts": "Zásoba ela dosta pre",
+"goal": "ciľ {d} dživesa · {k} kcal the {w} l pre džives",
+"energy": "Energia",
+"protein": "Bielkoviny",
+"water": "Paňi",
+"of": "{v} andal {n} {u}",
+"miss": "mek kampel {m} {u}",
+"shop": "Zoznamos vaš nákup",
+"empty": "Mek nane ňič.",
+"athome": "Khere hin: {k} kcal, {w} l paňi",
+"shop_t": "Zoznamos vaš nákup (Buď v chille)",
+"auto_partial": "O kher hin igen baro, e vzorová zásoba dela ča jekh kotor. So mek kampel, thov korkoro.",
+"lead_s": "Dikh, pre keci dživesa hin tut chaben the paňi, the so mek te kinel.",
+"how": "Sar genas"
+},
+"foodg": {
+"w": "Paňi",
+"b": "Bielkoviny: mas, mačhe, strukoviny",
+"m": "Thud the rastlinné nápoje",
+"s": "Prílohy the obilniny",
+"t": "Tuky (khil), orechy, nátierky",
+"o": "Zelenina the ovocie",
+"k": "Energia the guľo"
+},
+"fi": {
+"voda6": [
+"Paňi andre fľašky 6 × 1,5 l",
+"balík 9 l"
+],
+"voda5": [
+"Paňi andro kanister 5 l",
+"kanister 5 l"
+],
+"tuna": [
+"Tuniak andre konzerva",
+"konzerva 160 g"
+],
+"sard": [
+"Sardinky andro olej",
+"konzerva 125 g"
+],
+"mak": [
+"Makrela le paradajkenca",
+"konzerva 170 g"
+],
+"lanc": [
+"Mas andre konzerva (lančmít)",
+"konzerva 300 g"
+],
+"past": [
+"Paštéta",
+"100 g"
+],
+"gul": [
+"Kerdo chaben le maseha",
+"konzerva 400 g"
+],
+"cicer": [
+"Cícer andre konzerva",
+"konzerva 400 g"
+],
+"faz": [
+"Lolo fazuľa andre konzerva",
+"konzerva 400 g"
+],
+"fazp": [
+"Fazuľa le paradajkenca",
+"konzerva 420 g"
+],
+"sos": [
+"Šuki šošovica",
+"500 g"
+],
+"syr": [
+"Tavený abo trvanlivý kiral",
+"200 g"
+],
+"mlt": [
+"Trvanlivo thud 1,5 %",
+"1 l"
+],
+"mls": [
+"Šuko thud",
+"400 g"
+],
+"soj": [
+"Trvanlivý sójový nápoj",
+"1 l"
+],
+"ryza": [
+"Ryža",
+"1 kg"
+],
+"cest": [
+"Cestoviny",
+"500 g"
+],
+"kus": [
+"Kuskus",
+"500 g"
+],
+"zem": [
+"Instantná kaša andal o phuvale",
+"4 porcie 160 g"
+],
+"vloc": [
+"Ovsené vločky",
+"500 g"
+],
+"knac": [
+"Knäckebrot, šuko maro (sucháre)",
+"250 g"
+],
+"susb": [
+"Sušienky, krekry",
+"250 g"
+],
+"torti": [
+"Tortilly",
+"6 kotora 370 g"
+],
+"inst": [
+"Instantné rezance",
+"70 g"
+],
+"pol": [
+"Zumin andro vreckos",
+"vreckos pre 4 čare"
+],
+"arm": [
+"Arašidové maslo",
+"350 g"
+],
+"orech": [
+"Orechy, semienka",
+"200 g"
+],
+"olej": [
+"Olej",
+"1 l"
+],
+"pesto": [
+"Pesto, šuke paradajky andro olej",
+"190 g"
+],
+"kuk": [
+"Kukurica, hrášok andre konzerva",
+"konzerva 340 g"
+],
+"parad": [
+"Paradajky andre konzerva",
+"konzerva 400 g"
+],
+"komp": [
+"Ovocný kompót",
+"pohár 410 g"
+],
+"suso": [
+"Šuko ovocie",
+"200 g"
+],
+"zelz": [
+"Phuvale, mrkva, šach",
+"2 kg"
+],
+"dzem": [
+"Džem",
+"340 g"
+],
+"med": [
+"Avgin",
+"500 g"
+],
+"cok": [
+"Čokoláda",
+"100 g"
+],
+"tyc": [
+"Proteínové abo müsli tyčinky",
+"5 × 40 g"
+],
+"cukor": [
+"Cukros",
+"1 kg"
+],
+"kakao": [
+"Instantno kakao, čajos, kava",
+"balenie"
+]
+},
+"gear": {
+"h1": "Veci khere",
+"lead": "O zoznamos pes paruvel pal o kher, o tatariben the o manuša khere. Ke sako vec pisin, keci hin tut. Chaben the paňi hine andre kalkulačka.",
+"A": "Základ",
+"B": "Odporúčaná",
+"C": "Rozšírená",
+"tA": "základ",
+"tB": "odporúčané",
+"tC": "rozšírené",
+"need": "Kampel {q}",
+"enough": "hin tut dosta",
+"missing": "mek kampel {m}",
+"of": "{a} andal {b}",
+"tasks": "So kampel te kerel (na te kinel)",
+"t": [
+"Rode the označin o šerutne uzávery pre paňi, plyn the elektrika.",
+"Pisin o kontakty pre papiris the dohodnin than, kaj pes arakhena.",
+"Jekhvar pal jepaš berš dikh o dátumy the o baterky.",
+"Vaker le susedenca, hoj jekh avreske pomožinena."
+],
+"ready": "Pripravenosť: veci",
+"buy": "So mek te kinel ({n})",
+"all": "Savoro hin tut.",
+"copy_t": "Veci te kinel"
+},
+"gcat": {
+"en": "Udud the energia",
+"ht": "Taviben the tatipen",
+"wa": "Paňi the hygiena",
+"fi": "Jag the bezpečie",
+"to": "Náradie",
+"do": "Doklady the love",
+"ch": "Čhavore",
+"pe": "Zviri"
+},
+"gi": {
+"g-cel": "Čelovka abo baterka",
+"g-bat": "Aver baterky (sady)",
+"g-rad": "Rádio pre baterky abo pre kľuka",
+"g-pb": "Powerbanka (aspoň 10 000 mAh)",
+"g-svi": "Momeľa the zápalky abo zapaľovač",
+"g-ups": "Záložný zdroj vaš prístroj pre sasťipen (UPS, batéria, centrála)",
+"g-cen": "Elektrocentrála abo solárna stanica",
+"g-var": "Plynový varič",
+"g-kar": "Plynové kartuše",
+"g-dek": "Deka abo spací vak",
+"g-ter": "Tate gada, čiapka, rukavice",
+"g-tes": "Fólia abo páska, te phandes lačhes o obloki",
+"g-dre": "Kašt abo palivo pre 2 kurke",
+"g-nah": "Aver zdroj tatipnaskero, so šaj andre khere",
+"g-kan": "Čučo kanister 10 – 20 l vaš paňi",
+"g-tab": "Tablety abo filter vaš paňi",
+"g-wc": "Vreca vaš WC the posyp",
+"g-tp": "Toaletný papier (rolky)",
+"g-obr": "Vlhčené obrúsky the dezinfekcia pre o vasta",
+"g-vre": "Vreca pre odpad",
+"g-myd": "Sapuňis, kefka the pasta pre o dand, hygiena",
+"g-has": "Hasiaci prístroj",
+"g-hd": "Hasiaca deka",
+"g-dym": "Detektor pre thuv",
+"g-co": "Detektor CO",
+"g-lek": "Lekárnička",
+"g-lie": "Drabi pre horúčka the dukh, tire drabi pre 14 dživesa",
+"g-mul": "Čhuri abo kliešte (multitool)",
+"g-pas": "Lepiaca páska the šelo",
+"g-ruk": "Rukavice vaš buťi",
+"g-lop": "Lopata the tover abo píla",
+"g-vre2": "Vreca vaš piesok",
+"g-hot": "Hotovosť andre cikne bankovky",
+"g-kop": "Kopiji le dokladendar andre obal, so na mukhel paňi",
+"g-kon": "Kontakty pre papiris (famelijakero lil)",
+"g-map": "Papierová mapa paš tumende",
+"g-ple": "Plienky (kotora)",
+"g-dov": "Chaben vaš bábätko the fľaša",
+"g-hra": "Khelibena, kňižky, pastelky bi elektrika",
+"g-kr": "Chaben vaš o zviri pre calo časos",
+"g-pr": "Prepravka, vôdzka, náhubok, čaro, očkovací preukaz"
+},
+"bag": {
+"h1": "Batohos vaš evakuácia",
+"lead": "Označin, so imar hin andro batohos. O keci pes genel pal tiro kher. Pre batožina pisin anav, adresa the telefonos.",
+"packed": "Andre hin",
+"of": "{a} andal {b}",
+"limit": "Limitos vaš organizovaná evakuácia",
+"limit_s": "{a} × 25 kg + {k} × 15 kg, the 5 kg cikňi batožina pre sako manuš",
+"copy_t": "Batohos vaš evakuácia",
+"shelter": "Andro úkryt ľidža menej: dži 15 kg baro manuš, dži 10 kg čhavoro, chaben pre 3 dživesa."
+},
+"bgrp": {
+"do": "Doklady the love",
+"fo": "Chaben the paňi",
+"he": "Sasťipen",
+"li": "Udud the komunikácia",
+"cl": "Gada the soviben",
+"to": "Náradie",
+"ch": "Čhavore",
+"pe": "Zviri"
+},
+"bi": {
+"b-dok": [
+"Doklady",
+"OP, pas, kartička poistenca, rodné listy le čhavorengere"
+],
+"b-kop": [
+"Kopiji le dokladendar",
+"andre obal, so na mukhel paňi, the fotky andro mobil"
+],
+"b-hot": [
+"Hotovosť",
+"cikne bankovky the mince"
+],
+"b-kar": [
+"Platobná karta the aver karta",
+""
+],
+"b-kon": [
+"Famelijakero lil le kontaktenca",
+""
+],
+"b-voda": [
+"Paňi vaš piiben",
+"{w} l pre 3 dživesa (2 l pre manuš the džives)"
+],
+"b-jed": [
+"Chaben pre 72 ori",
+"vaš {n} manuša: tyčinky, konzervy, šuko chaben"
+],
+"b-otv": [
+"Otvárač, roj, čhuri, čaša",
+""
+],
+"b-fil": [
+"Filter abo tablety vaš paňi",
+""
+],
+"b-lie": [
+"Tire drabi pre 7 dživesa the recepty",
+""
+],
+"b-lek": [
+"Cikňi lekárnička",
+"náplasti, obväz, dezinfekcia, drabi pre dukh"
+],
+"b-hyg": [
+"Hygiena",
+"kefka pre o dand, sapuňis, toaletný papier, hygienické vložky"
+],
+"b-ruk": [
+"Rúška the vlhčené obrúsky",
+""
+],
+"b-cel": [
+"Čelovka the baterky",
+"{n} kotora, vaš sako jekh"
+],
+"b-pb": [
+"Nabitá powerbanka the káble",
+""
+],
+"b-rad": [
+"Cikno rádio pre baterky",
+""
+],
+"b-pis": [
+"Píšťalka",
+""
+],
+"b-obl": [
+"Aver gada the bielizeň",
+"vaš {n} manuša"
+],
+"b-tep": [
+"Tato gad, čiapka, rukavice",
+""
+],
+"b-pla": [
+"Pršiplášť",
+""
+],
+"b-obu": [
+"Zorale topanky",
+""
+],
+"b-spa": [
+"Deka abo spací vak",
+"{n} kotora"
+],
+"b-fol": [
+"Izotermická fólia",
+""
+],
+"b-noz": [
+"Čhuri abo multitool",
+""
+],
+"b-pas": [
+"Lepiaca páska, šelo",
+""
+],
+"b-zap": [
+"Zápalky abo zapaľovač",
+""
+],
+"b-vre": [
+"Vreca pre odpad",
+""
+],
+"b-pap": [
+"Papiris the ceruzka",
+""
+],
+"b-stit": [
+"Štítok le anaveha, adresaha the telefonoha pre batožina",
+""
+],
+"b-ple": [
+"Plienky, chaben, fľaša",
+"pre 3 dživesa"
+],
+"b-hrc": [
+"Kamľi hračka the kartička le kontaktoha pre dad abo daj",
+""
+],
+"b-kr": [
+"Chaben, čaro, vôdzka, prepravka, preukaz vaš o zviris",
+""
+]
+},
+"dec": {
+"h1": "Ačhel, abo džal het?",
+"lead": "Klikin pre savoro, so akana hin čačo, the dikhesa, či hin bezpečneder te ačhel abo te džal het. Podrobno režim dikhel pre situácia pre škála 1 dži 5.",
+"quick": "Sig rozhodnutie",
+"det": "Podrobno hodnotenie",
+"reset": "Khos",
+"red": "So pes kerel akana",
+"org": "So mek nane abo na džal",
+"grn": "So hin tut",
+"scale": "1 = igen nalačhes, 5 = igen lačhes.",
+"result": "So avľa",
+"start": "Kezdin te označinel",
+"start_s": "Akaj dikhesa výsledok the paruvel pes pal sako odpoveď.",
+"foot": "SOS 112 · hasiči 150 · záchranka 155 · policija 158. So phenen o urada, oda hin furt angluno.",
+"v": {
+"fire": [
+"Dža avri andal o kher akana",
+"Jag abo phagerdo kher hin angluno. Dža avri, avri ačh dur le nebezpečno thanestar the akhar 112."
+],
+"mixed": [
+"Ker, so phenen o urada",
+"E situácia nane jasno. Te o urada phende evakuácia, dža pal o drom, so phende. Te na, ačh garudo the šun o rádio."
+],
+"leave": [
+"Dža het akana",
+"Hin priamo nebezpečie. Le batohos, doklady the drabi, vypin plyn, paňi the elektrika, zamkin the dža pal o drom, so phende, abo upre, pre učeder than."
+],
+"shelter": [
+"Ačh the garuv tut",
+"Ačh andre, phand lačhes o obloki the o vudara, vypin vetranie the šun rádio. Kana hin chemikália avri, na andre pivnica."
+],
+"go": [
+"Pripravin tut te džal het",
+"Khere imar na džal te ačhel the hin tut kaj te džas. Dža het pre časos, kim o droma hine volné, the de te džanel tire manušenge."
+],
+"help": [
+"Rode pomoc",
+"Khere dlho na ačheha, aľe nane tut kaj te džas. Vaker la obecaha, le susedenca the la famelijaha the pučh pal evakuačné strediská."
+],
+"ready": [
+"Ačh, aľe av pripravimen",
+"Akana ačh. Thov o veci andro batohos, tankin the dikh, so pes kerel. Phen tuke, kana džaha het."
+],
+"stay": [
+"Ačh khere",
+"Hin tut lačhe podmienky te ačhes. Šetrin o zásobi, šun ča čače informácie the pomožin le susedenge."
+]
+},
+"det_stay": "Khere dikhes pre {s} andal 5. Te ačhes hin bezpečneder sar te džas, kim pes na paruvel.",
+"det_go": "Khere {s} andal 5, te džas het {g} andal 5. Te džas het dikhel feder, kim o droma hine volné.",
+"det_help": "Khere {s} andal 5, aľe te džas het hin pharo ({g}). Vaker la obecaha the le susedenca, lačhar oda, so hin najnalačhes.",
+"det_mid": "O podmienky hine pre hranica. Thov o veci andro batohos the dikh, so pes kerel.",
+"na": "mek na"
+},
+"dq": {
+"r1": "Phende evakuácia",
+"r2": "Jag abo thuv andro kher",
+"r3": "Phagerdo kher, šaj perel tele",
+"r4": "O paňi barol, šaj avel baro paňi",
+"r5": "O urada phenen: garuven tumen",
+"r6": "Chemikália avri abo radiácia, aľe nane pokyn te džal het",
+"r7": "Avri hin nebezpečno (násilie, baro balval)",
+"o1": "Nane prúdos buter sar 2 dživesa",
+"o2": "Mek čepo paňi",
+"o3": "Mek čepo chaben",
+"o4": "O kher na džal te tatarel",
+"o5": "Nane drabi abo starostlivosť, so kampel vaš o dživipen",
+"o6": "E situácia hin furt nalačheder, o droma pes phanden",
+"o7": "Mek čepo palivo",
+"g1": "Zásobi pre 14 dživesa",
+"g2": "Zdroj abo zásoba paňi",
+"g3": "Aver tatipen",
+"g4": "O susedi pes pomožinen",
+"g5": "Hin man čače informácie",
+"g6": "Hin man bezpečno than, kaj te džav",
+"g7": "Hin man doprava",
+"g8": "Hin man kerdo batohos"
+},
+"dd": {
+"d1": "Hin o kher the so hin paš leste bezpečno?",
+"d2": "Pre keci dživesa ela dosta chaben?",
+"d3": "Hin tut dosta paňi?",
+"d4": "Šaj ikres tatipen?",
+"d5": "Šaj džas ko doktoris the hin drabi?",
+"d6": "Hin tut čače informácie?",
+"d7": "Hin o drom avri bezpečno?",
+"d8": "Hin tut kaj te džas?",
+"d9": "Hin tut doprava the palivo?",
+"d10": "Šaj džan o drom the o manuša khere, so hine najslabeder?"
+},
+"plan": {
+"h1": "Tiro plan vaš kríza",
+"lead": "O plan pes kerel andal tire odpovede andro audit, zásobi, veci the batohos. Pisin, so džanes ča tu. Paľis les stiahnin abo vytlačin.",
+"hh": "Miro kher",
+"sup": "Zásobi",
+"w": "Paňi: {w} l pre džives, {t} l pre {d} dživesa",
+"k": "Energia: {k} kcal pre džives",
+"f": "Akanutno zásoba ela dosta pre {f} dživesa",
+"b": "Batohos vaš evakuácia: {b} % hin andre",
+"steps": "Jekhto kroky",
+"noaudit": "Ker o audit, paľis akaj aven o kroky.",
+"noweak": "Andro audit nane slabe thana.",
+"watch": "Dikh pre",
+"buy": "Kin andal o veci",
+"sir": "Kana bašen o siréni",
+"sir_t": "Kolísavý tón 2 min: garuv tut the zapin rádio. Stály tón 6 min: paňi, dža upre. Stály tón 2 min: imar nane nebezpečie.",
+"only": "So džanes ča tu",
+"local": "Ačhel ča andre kada prehliadačis.",
+"dl": "Stiahnin plan vaš tlač",
+"cp": "Ker kopija le planoskeri sar tekstos",
+"title": "TIRO PLAN VAŠ KRÍZA",
+"house": "kher",
+"flat": "bytos"
+},
+"pf": {
+"meet1": [
+"Than, kaj pes arakhas paš o kher",
+"napr. pre roh ulica paš lekárňa"
+],
+"meet2": [
+"Than, kaj pes arakhas avri andal o štvrť",
+"napr. ke papus the baba"
+],
+"away": [
+"Kontaktos avri andal o foros (anav the telefonos)",
+""
+],
+"c1": [
+"Kontakt 1 (anav the telefonos)",
+""
+],
+"c2": [
+"Kontakt 2 (anav the telefonos)",
+""
+],
+"doc": [
+"Doktoris the lekárňa (telefonos)",
+""
+],
+"dest": [
+"Kaj džaha, te avla evakuácia",
+""
+],
+"water": [
+"Kaj hin šerutno uzáver pre paňi",
+""
+],
+"gas": [
+"Kaj hin šerutno uzáver pre plyn",
+""
+],
+"elec": [
+"Kaj hin šerutno istič pre elektrika",
+""
+],
+"meds": [
+"Drabi the keci te les",
+""
+],
+"health": [
+"Informácie pal sasťipen (alergie, krvná skupina)",
+""
+],
+"pets": [
+"Zviri (anav, čip, veterinár)",
+""
+],
+"roles": [
+"Ko so kerel (buťi vaš sako)",
+""
+]
+},
+"nums": {
+"112": "Tiesňová linka (the SMS)",
+"150": "Hasiči",
+"155": "Záchranka",
+"158": "Policija",
+"159": "Mestská policija",
+"153": "Horská záchranná služba (the 18 300)"
+},
+"help": [
+[
+"Krízová linka pomoci IPčko",
+"nonstop, bi anav, bi love; the chat, video the e-mail pre ipcko.sk"
+],
+[
+"IPčko pre ukrajinsko čhib",
+"nonstop, bi love"
+],
+[
+"Linka dôvery Nezábudka",
+"nonstop, bi anav, bi love"
+],
+[
+"Linka detskej istoty",
+"vaš čhavore the terne, nonstop"
+],
+[
+"Národná linka pre ženy zažívajúce násilie",
+"nonstop, bi anav, bi love"
+],
+[
+"Kana džal pal o dživipen",
+"SOS linka, the SMS"
+]
+],
+"sirens": [
+[
+"Nebezpečie vaš savore",
+"2 minuty kolísavý tón",
+"Garuv tut andro kher, phand o obloki, zapin rádio abo TV the šun o pokyny. Ajso signál hin the vaš vzdušný poplach."
+],
+[
+"Baro paňi",
+"6 minuty stály tón",
+"Dža upre, pre učeder than, vypin plyn, paňi the elektrika. Ma garuv tut andre pivnica."
+],
+[
+"Imar nane nebezpečie",
+"2 minuty stály tón, na pale",
+"Šun, so phenen andro rádio, kim na džas pale ko bežno dživipen."
+],
+[
+"Skúška le sirénengeri",
+"2 minuty stály tón",
+"Furt o dujto piatok andro čhon pre 12:00, phenen oda angloda."
+]
+],
+"sir_note": "Pal o signály avel vakeriben andro rozhlas, TV the obecný rozhlas. Kana hin chemikália avri, ma garuv tut andre pivnica aňi tele pre nízky terén.",
+"cards": {
+"h1": "SOS karty the čísla",
+"nums": "Važna čísla",
+"sirens": "Kana bašel e siréna",
+"print": "Karty vaš tlač",
+"lead": "Sako karta ľidžes jekhe kliknutimaha. Tire dáta pes doplňinena andal o plan, o čuče rigi pherdžares la perahar.",
+"all": "Le savore",
+"dl": "Stiahnin vybrané vaš tlač",
+"pdf": "Stiahnin vybrané sar PDF",
+"more": "Aver čísla the linki pomoci",
+"all_pdf": "Ľiker savore karti (PDF)"
+},
+"ci": {
+"kon": [
+"SOS kontakty",
+"Kontakty the čísla pre chladnička"
+],
+"pen": [
+"Karta andre peňaženka",
+"Kontakty, sasťipen, drabi"
+],
+"die": [
+"Karta vaš čhavoro",
+"Anav, dad abo daj, telefonos, than kaj pes arakhen"
+],
+"sir": [
+"Siréni",
+"So phenen o signály"
+],
+"cis": [
+"Važna čísla",
+"112, 150, 155, 158 the linky vaš pomoc"
+],
+"vyp": [
+"Nane prúdos",
+"Jekhto 60 minuty krok pal krok"
+],
+"sig": [
+"Signálne karty andro oblokos",
+"OK, POMOC, ZRANENÝ, VODA"
+],
+"sti": [
+"Štítky pre uzávery",
+"Paňi, plyn, elektrika, zásoba"
+],
+"kal": [
+"Kalendáris vaš kontroly",
+"So the kana te dikhel"
+],
+"pla": [
+"Tiro plan vaš kríza",
+"Calo plan pre jekh rig"
+]
+},
+"ct": {
+"kon_ppl": "Amare manuša",
+"meet": "Thana, kaj pes arakhas",
+"help": "Linky vaš pomoc",
+"fridge": "Karta pre chladnička",
+"pen_cut": "Čhin avri, ker pre jepaš the zalaminin abo thov upre páska.",
+"pen_call": "Kana hin bida, akharen",
+"health": "Sasťipen",
+"meds": "Drabi",
+"kid_name": "Bučhav man:",
+"kid_parent": "Miri daj / miro dad:",
+"kid_phone": "Telefonos:",
+"kid_meet": "Arakhaha amen:",
+"kid_lost": "Kana som korkoro the na džanav, kaj som: ačhav pre jekh than, phenav le policajtoske abo la džuvľake andro obchod the sikhavav kaja kartička. Akharav 112.",
+"kid_t": "Miri kartička",
+"sir_t": "Kana bašel e siréna",
+"nums_t": "Važna čísla",
+"mind": "Kana hin pharo pre jilo",
+"out_t": "Nane prúdos: jekhto 60 minuty",
+"out": [
+"Ačh pokojno. Dikh, či nane prúdos ča tumende (susedi, ulica).",
+"Zapin čelovka, na momeľa paš o čhavore the záclony.",
+"Zapin rádio pre baterky, šun o pokyny.",
+"Vypin citlivé spotrebiče, mukh jekh žiarovka te phabol, kaj te džanes, kana avel o prúdos pale.",
+"Ma phundrav e chladnička the mrazák, te na kampel. Jekhto cha o chaben andal e chladnička.",
+"Dikh pre manuša pre prístroje, čhavore, phure manuša the susedi.",
+"Pher paňi andro nádoby, kim mek čhorel.",
+"Šetrin baterka andro mobil: úsporný režim, akhar ča kana kampel, feder SMS.",
+"Te hin šil: savore andre jekh izba, buter gada, phand lačhes o obloki.",
+"Te nane prúdos dlho: tankin, le hotovosť, šun obecný rozhlas."
+],
+"out_k": "Kana nane prúdos, MV SR phenel: chaben the piiben aspoň pre 14 dživesa the paňi 4 litry pre manuš the džives.",
+"sig": [
+"OK",
+"POMOC",
+"ZRANENÝ",
+"VODA"
+],
+"sig_s": [
+"Sam lačhes",
+"Kampel amenge pomoc",
+"Hin amen zraneno manuš",
+"Kampel amenge paňi"
+],
+"sig_t": "Signálna karta andro oblokos",
+"lab_t": "Štítky pre uzávery the zásobi",
+"lab": [
+[
+"PAŇI",
+"šerutno uzáver"
+],
+[
+"PLYN",
+"šerutno uzáver"
+],
+[
+"ELEKTRIKA",
+"šerutno istič"
+],
+[
+"ZÁSOBA",
+"te chal dži: ________"
+],
+[
+"PAŇI",
+"pherdo: ________"
+],
+[
+"LEKÁRNIČKA",
+"dikhlo: ________"
+]
+],
+"cal_t": "Kalendáris vaš kontroly",
+"cal_h": [
+"So",
+"Kecivar",
+"Dikhlo"
+],
+"cal": [
+[
+"Paňi andre zásoba: paruv",
+"6 čhona"
+],
+[
+"Chaben: dátumy, cha the thov nevo",
+"6 čhona"
+],
+[
+"Baterky, čelovky, rádio",
+"6 čhona"
+],
+[
+"Lekárnička the tire drabi",
+"6 čhona"
+],
+[
+"Nabin powerbanky",
+"3 čhona"
+],
+[
+"Plynové kartuše the varič",
+"sako berš"
+],
+[
+"Skušin detektory pre thuv the CO",
+"sako čhon"
+],
+[
+"Hasiaci prístroj",
+"sako berš (revízia pal o štítok)"
+],
+[
+"Batohos: gada pal sezóna",
+"kana pes paruvel sezóna"
+],
+[
+"Kontakty, plan the famelijakero lil: ker neve",
+"sako berš"
+],
+[
+"Doklady the kopiji",
+"sako berš"
+]
+],
+"plan_t": "Tiro plan vaš kríza",
+"sup": "Zásobi",
+"sup_t": "paňi {w} l pre džives ({t} l pre {d} dživesa), energia {k} kcal pre džives, akanutno zásoba pre {f} dživesa.",
+"hh": "Kher"
+},
+"mind": {
+"h1": "Pokojno jilo",
+"lead": "Kríza hin the andro šero. Pokojno šero kerel feder rozhodnutia, vaš oda kada kotor hin ajso važno sar o zásobi.",
+"breath": "Phurde manca",
+"press": "Klikin pre Štart",
+"start": "Štart",
+"stop": "Stop",
+"ph": [
+"Phurde andre",
+"Iker",
+"Phurde avri",
+"Iker"
+],
+"bnote": "Andre 4 s, iker 4 s, avri 4 s, iker 4 s. Ker oda 4 dži 6 var.",
+"g_t": "Sig pokoj 5-4-3-2-1",
+"g": [
+"Phen 5 veci, so dikhes.",
+"4 veci, so chudes.",
+"3 hangy, so šunes.",
+"2 sungi.",
+"1 chuť."
+],
+"h_t": "So pomožinel andre kríza",
+"h": [
+"Informácie ča andal čače zdroje, nevipena 2 dži 3 var pre džives, na furt.",
+"Rutina: chaben, soviben, cikno pohyb, the kana hin savoro aver.",
+"Buťi vaš sako khere, the vaš o čhavore. Buťi del pokoj.",
+"Akhar le susedos abo le kamarátos. Kana pomožines avrenge, pomožinel the tuke.",
+"Phen zorales, so hin tut pro jilo. Dar hin normálno, nane oda chiba."
+],
+"k_t": "Le čhavorenca",
+"k": "Vaker lokes the pokojnes, pal leskere berša. Phen le čhavoreske, hoj na ela korkoro, the mukh les te phenel, sostar darol. De leske cikňi buťi (baterka, leskero batohos) the iker o bežne rituály. Vaš o čhavore andre škôlka the škola hin andre sekcia Tlač materiály te khelen.",
+"s_t": "Famelijakero heslo proti chochavne, so kopirinen o hangos",
+"s": [
+"O chochavne džanen andal cikňi nahrávka te kerel o hangos tire manušeskero the te akharel, hoj hin andre bida.",
+"Dohodninen tumen pre garudo lav abo pučhiben, so ňikaj na phenena aňi na pisinena andre správy.",
+"Kana vareko akharel pal pomoc the mangel love, pučhen les pre heslo. Bi oleste ma bičhaven ňič.",
+"Phanden the akharen pale pre čislo, so pindžaren.",
+"Sikhaven o heslo the le čhavoren the le phure manušen andre famelija. Te les vareko phenel avreske, paruven les."
+],
+"l_t": "Linky vaš pomoc, kana hin pharo",
+"l_note": "Kana džal pal o dživipen, akhar 112. O linky vaš pomoc hine bi anav the bi love."
+},
+"print": {
+"h1": "Tlač",
+"lead": "Savore materiály šaj stiahnes sar PDF abo vytlačines. Hine kerde pal e brožúra MV SR „Čo robiť v prípade krízy alebo ozbrojeného konfliktu“. Kola tire datenca pes pheren andal o kalkulačky the o plan.",
+"mv": "Brožúra MV SR (PDF)",
+"pdf": "Stiahnin PDF",
+"view": "Sikhav",
+"html": "Stiahnin vaš tlač (HTML)",
+"close": "Phand o náhľad",
+"prep": "Kerav PDF…",
+"page": "Kerav PDF… rig {i} andal {n}",
+"done": "PDF hin kerdo.",
+"fail": "PDF pes na kerďa. Skušin „Sikhav“ the vytlačin prekal o prehliadačis.",
+"na": "Stiahnutie akaj na džal. Klikin pre „Sikhav“ the uložin sar PDF prekal tlač (Ctrl+P).",
+"pages": "{n} str. A4",
+"hint": "Vytlačin prekal Ctrl+P abo Cmd+P (A4, bez okrajov).",
+"items": {
+"kids": [
+"Misia: Buď v chille",
+"Príručka te khelen vaš o čhavore andre základno škola: čísla, siréni, miro batohos, plan, kana hin dar, kvízos the diplomos."
+],
+"adult": [
+"Príručka vaš o kher",
+"Verzia le odporúčaniendar MV SR: 6 kroky, zásobi, siréni, úkryt the evakuácia, mimoriadne udalosti, kana nane prúdos, kontakty the tire čísla."
+],
+"onekg": [
+"A4 vaš škôlka",
+"Jekh rig pre nástenka: pravidla andre obrázky vaš čhavore 3 dži 6 berša."
+],
+"onezs": [
+"A4 vaš škola",
+"Jekh rig andre trieda: čísla, siréni, batohos the so te kerel, vaš čhavore 6 dži 12 berša."
+],
+"onead": [
+"A4 vaš bare manuša",
+"Savoro važno pre jekh rig."
+],
+"fam": [
+"Famelijakero lil te pisines",
+"Poistky, energie, susedi, doktoris, škola, kaj pes arakhen the garudo famelijakero heslo."
+],
+"wb": [
+"Miro pracovno zošitos",
+"Kerdo pal tire kalkulačky: zoznamy vaš nákup, veci, batohos the buťi te označines the te pisines."
+]
+},
+"list_pdf": "Stiahnin zoznamos (PDF)"
+},
+"kids": {
+"foot": "Misia: Buď v chille",
+"cover1": "Misia:",
+"cover2": "Buď v chille!",
+"cover_s": "Príručka vaš cikno záchranáris",
+"agent": "Agentos / agentka:",
+"p2_t": "Ahoj, me som Čili!",
+"p2_b": "Som paprička, aľe na phabarav. Som v chille, the kana pes vareso kerel. Sikhavava tut, so te keres, kana nane udud, kana bašel e siréna abo kana kampel sig te thovel o veci andro batohos. Khetane oda keraha!",
+"rules_t": "Mire trin somnakune pravidla",
+"rules": [
+[
+"Ačh",
+"Phurde andre the ma denaš sar dilino."
+],
+[
+"Šun",
+"Le bare manušen, o rádio the o hasiči."
+],
+[
+"Pomožin",
+"Le cikneder phraleske abo pheňake, le zviriske, la babake."
+]
+],
+"p2_n": "Kríza nane furt mariben (vojna). Najbuter oda hin, kana nane prúdos, paňi, baro brišind abo baro paňi. Lačho nevipen: kana džanes, so te keres, hin tut cikneder dar.",
+"p3_t": "Čísla, so ikrava andro šero",
+"p3_112": "Kana džal pal o dživipen. Džal the bi kredit.",
+"n150": "Hasiči",
+"n155": "Záchranka",
+"n158": "Policija",
+"say_t": "Kana akharav 112, phenava:",
+"say": [
+"Ko som the khatar akharav (adresa).",
+"So pes ačhiľa.",
+"Keci manušenge kampel pomoc.",
+"Na phandava, kim mange na phenen."
+],
+"train": "Trening: Džanes tiri adresa andal o šero? Pisin la akaj:",
+"p4_t": "Kana bašel e siréna",
+"p4_l": "E siréna hin sar baro budíkos vaš calo foros. Pal o hangos džanes, so pes kerel.",
+"s": [
+[
+"Húúú-íííí-húúú (džal upre the tele, 2 minuty)",
+"Vareso pes kerel. Džas andre, phandas o obloki the zapinas o rádio."
+],
+[
+"Húúúúúúú dlho rovno (6 minuty)",
+"Avela baro paňi. Džas upre, na andre pivnica."
+],
+[
+"Húúúú rovno (2 minuty)",
+"Imar hin lačhes. Abo skúška, sako dujto piatok pre 12:00."
+]
+],
+"p4_g": "Khelipen: Bašav sar e siréna vaš „vareso pes kerel“. Akana sar „imar hin lačhes“. Savi bašľa buter časos?",
+"p5_t": "Miro batohos",
+"p5_l": "Kana kampel sig te džal het, sakones hin peskero batohos. The tut! Označin, so imar hin tut.",
+"b1": [
+"Fľaša le paňeha",
+"Vareso te chal (tyčinka, sucháre)",
+"Baterka abo čelovka",
+"Tati mikina the čiapka",
+"Pršiplášť",
+"Aver ponožky the tričko",
+"Miri kartička le telefonoha pre daj the dad"
+],
+"b2": [
+"Kamľi hračka abo plyšákos",
+"Kňižka abo pastelky",
+"Píšťalka",
+"Vlhčené obrúsky",
+"Kefka pre o dand",
+"Cikňi deka",
+"Vareso, so mange del pokoj"
+],
+"p5_w": "Dikh: o batohos musaj te ľidžes korkoro. Skušin te phires leha khere. Hin pharo? Čhiv avri, so na kampel.",
+"draw_bag": "Malin akaj tiro batohos",
+"p6_t": "Amaro famelijakero plan",
+"p6_l": "Pisin khetane la dajaha abo le dadeha.",
+"f": [
+"Miro anav:",
+"Miri adresa:",
+"Telefonos la dakero:",
+"Telefonos le dadeskero:",
+"Mek vareko, kaske šaj akharav:"
+],
+"meet": "Kana na džan o telefony, arakhaha amen akaj:",
+"task": "Miri buťi khere andre kríza (napr. dav baterky, dikhav pre mačka):",
+"secret": "Amaro garudo famelijakero heslo džanav andal o šero (na pisinav les akaj):",
+"p6_n": "O plan thov pre chladnička. Varekana les khetane genen.",
+"p7_t": "Kana man hin dar",
+"p7_b": "Dar hin normálno. Hin la the le bare manušen the le hasičen. Pomožinel te vakeres pal late.",
+"bal_t": "Phurde e paprička",
+"bal": "Phurde andre le nakhaha, gen dži 4. O per barol sar paprička. Iker, 4. Lokes phurde avri le mujeha, 4. Mek 4 var.",
+"g_t": "Khelipen 5-4-3-2-1",
+"g": "Rode 5 veci, so dikhes. 4, so šaj chudes. 3 hangy. 2 sungi. 1 chuť.",
+"who_t": "Kaske šaj phenav, so hin man pro jilo?",
+"who": [
+"La dake, le dadeske, la babake, la učiteľkake.",
+"Linka detskej istoty 116 111, bi love, kana kames.",
+"IPčko: chat pre ipcko.sk abo 0800 500 333."
+],
+"calm": "Malin abo pisin, so tuke del pokoj:",
+"p8_t": "Kvízos the diplomos",
+"quiz": [
+"Kana nane udud, labarav momeľi paš e záclona. Hi / Na",
+"Čislo 112 džal the bi kredit. Hi / Na",
+"Kana hin baro paňi, garuvav man andre pivnica. Hi / Na",
+"Miro batohos musaj te ľidžav korkoro. Hi / Na",
+"Kana man hin dar, lačhes hin te phenel varekaske. Hi / Na"
+],
+"ans": "Čačes: Na, Hi, Na, Hi, Hi.",
+"dip": "DIPLOM",
+"dip_s": "vaš cikno záchranáris",
+"dip_g": "lel",
+"dip_f": "vaš oda, hoj kerďa e misia Buď v chille",
+"date": "Dátum:",
+"sign": "Podpis:",
+"know": "džanav andal o šero",
+"escape": "Malin amaro bytos abo kher the duj droma avri:",
+"mnemo": "Leperav: 0 hino jazero, khatar o hasiči len o paňi. 5 hino manuš pro vozíčkos, kaske pomožinel e záchranka. 8 hine e policajtoskere puta."
+},
+"adult": {
+"foot": "Príručka vaš o kher",
+"src": "Kerdo pal e brožúra MV SR „Čo robiť v prípade krízy alebo ozbrojeného konfliktu“ (minv.sk).",
+"cover_s": "Príručka vaš krízová pripravenosť khere",
+"cover_n": "Pal o odporúčania Ministerstva vnútra SR · the le čislenca vaš tiro kher",
+"s6_t": "6 kroky andre kríza",
+"s6": [
+[
+"Ačh pokojno",
+"Ker, so phenen o urada, the šun oficiálne varovania."
+],
+[
+"Ker o základ",
+"Paňi, chaben, drabi, lekárnička."
+],
+[
+"Ačh andro tatipen the bezpečie",
+"Buter gada, e famelija andre jekh bezpečno izba, aver tatipen, phande vudara the obloki."
+],
+[
+"Ačh andro kontaktos",
+"TV, rádio, internet, obecný rozhlas. Iker kontaktos tire manušenca the le susedenca, dikh, či hin o informácie čače."
+],
+[
+"Ker plan vaš evakuácia",
+"Dikh tuke o droma the o zhromaždiská, iker o batohos kerdo."
+],
+[
+"Pomožin avrenge",
+"Dikh pre famelija the pre susedi."
+]
+],
+"yours": "Tiro kher: {p}. Ciľ vaš zásobi {d} dživesa, paňi {w} l pre džives, savoro {t} l. Energia {k} kcal pre džives. Akanutno zásoba ela dosta pre {f} dživesa.",
+"sup_t": "Zásobi khere",
+"water_t": "Paňi",
+"water": [
+"3 dži 5 litry pre manuš the džives, kana nane prúdos aspoň 4 l (2 l te pijel, 2 l te tavel the vaš hygiena).",
+"Ma bister the pre zviri.",
+"Iker andre žuže phande nádoby, andro chladno the bi udud. Kana na džanes, či hin lačho, tav les.",
+"Paňi šaj zamrazines andre PET fľašky (mukh than).",
+"Ker plan vaš WC the hygiena, te o paňi na čhorel but dživesa."
+],
+"food_t": "Chaben",
+"food": [
+"Chaben le buteha kalorienca, so na kampel te tavel aňi te iker andre chladnička.",
+"Jekhto cha o chaben andal e chladnička, e mrazák ma phundrav, te na kampel.",
+"Kana nane prúdos, aspoň 14 dživesa vaš calo kher."
+],
+"buy_t": "So te kinel",
+"buy": [
+"Ryža, cestoviny, kuskus, vločky, sucháre, lon",
+"Phuvale, mrkva, šach",
+"Konzervy: paradajky, zelenina, ovocie, kerdo chaben",
+"Mas the mačhe andre konzerva, cícer, fazuľa, šošovica",
+"Olej, arašidové maslo, orechy",
+"Džem, avgin, čokoláda, tyčinky, šuko ovocie",
+"Čajos, kava, trvanlivo abo sójovo thud",
+"Vaš o čhavore: kaši, thud vaš bábätká",
+"Chaben vaš o zviri"
+],
+"med_t": "Drabi the doklady",
+"med": [
+"Lekárnička, drabi so les furt, drabi pre horúčka the dukh. Dikh o dátumy, iker dur le čhavorendar.",
+"Doklady the kartička poistenca, the fotky andro mobil.",
+"Hotovosť andre cikne bankovky, pašes duvar ajci, keci les pre jekh kurko.",
+"Važna čísla pre papiris."
+],
+"sh_t": "Siréni the úkryt",
+"how_t": "Sar te garuves tut",
+"how": [
+"Nebezpečie vaš savore: bezpečno than, pivnica abo phandli izba.",
+"Baro paňi: učeder than.",
+"Nebezpečno látka: phand lačhes o obloki, vudara the vypin vetranie."
+],
+"room_t": "Izba vaš úkryt",
+"room": [
+"Izba andre maškar o kher pre prízemie abo andro suterén.",
+"Phand lačhes o obloki the vudara, vypin vetranie.",
+"Kana hin chemikália avri, šoha na andre pivnica aňi tele pre nízky terén."
+],
+"ev_t": "Evakuácia",
+"before": "Anglal",
+"before_l": [
+"Dikh tuke o evakuačné trasy, iker o batohos kerdo.",
+"Šun oficiálne stránky, TV the rádio.",
+"Dohodninen tumen pre than, kaj pes arakhena, the pre aver drom, sar te vakeren."
+],
+"during": "Kana džas",
+"during_l": [
+"Pomožin le čhavorenge, le phure manušenge the le manušenge, so hin len postihnutie.",
+"Vypin plyn, paňi the elektrika. Zamkin.",
+"Kana hin baro paňi, ľidža o drahe veci upre, so učeder.",
+"Ker, so phenen o policija the o hasiči, ma dža pre thana tel o paňi abo pre phagerde thana."
+],
+"after": "Pal oda",
+"after_l": [
+"Zapisin tut pre úrad.",
+"Dža khere ča kana phenen.",
+"Fotin o škody the akhar la poisťovňa."
+],
+"bag_t": "Batožina vaš evakuácia",
+"bag_lim": "Limitos: 25 kg baro manuš, 15 kg čhavoro, the 5 kg cikňi batožina.",
+"bag": [
+"Doklady, love, karty",
+"Drabi the pomôcky vaš sasťipen",
+"Chaben the paňi pre 2 dži 3 dživesa",
+"Hygiena",
+"Baterka",
+"Deka abo spací vak",
+"Aver bielizeň, gada, topanky, pršiplášť",
+"Štítok le anaveha, adresaha the telefonoha"
+],
+"bag_y": "Vaš tiro kher: {b} % batohoskero hin andre. Than, kaj pes arakhena:",
+"em_t": "Mimoriadne udalosti",
+"em": [
+[
+"Baro paňi (povodeň)",
+"Phand o obloki, vypin prúdos, paňi the plyn. Ma tradin pre drom tel o paňi. Dža upre the akhar 112 andal bezpečno than."
+],
+[
+"Phuv džal tele (zosuv)",
+"Kana del baro brišind, šun, či na phagen o stromy, the dikh, či e phuv na džal. Dža het andal o than, kaj džal e phuv, the upre."
+],
+[
+"Phuv izdral (zemetrasenie)",
+"Ačh, kaj sal. Paš e zorali stena abo tel o stolos, dur le oblokendar. Ma le výťah aňi jag."
+],
+[
+"Baro balval the jiv",
+"Ačh andre, phand lačhes o obloki the o veci avri. Ma parkovin tel o stromy. Tradin le autoha ča kana musaj."
+],
+[
+"Bari šil the baro tatipen",
+"Buter gada, ačh avri čepo. Kana hin baro tatipen: tieň, pi paňi, šoha na mukh čhavoren aňi zviren andro auto."
+],
+[
+"Jag (požiar)",
+"Akhar 150 abo 112 andal bezpečno than. Te hin bezpečno, hasin. Vypin plyn the prúdos, phen avrenge."
+],
+[
+"Chemikália avri (únik)",
+"Sig dža het andal o than, garuv tut andre phandli izba, vypin vetranie the plyn, phand o muj the o nakh le gadeha. Na andre pivnica."
+],
+[
+"Radiácia (nehoda)",
+"Izba andre maškar o kher, phande obloki. Gada andal avri thov andro vreco, osprchin tut. Evakuácia ča kana phenen."
+],
+[
+"Ozbrojený útok",
+"Denaš, te šaj, ker o mobil ticho. Te na, garuv tut, zamkin, ačh dur le oblokendar. Akhar 158 abo 112."
+],
+[
+"Podozrivý predmet",
+"Ma chude, ma phundrav. Dža het andal o than, thov tire vasta, akhar 158 abo 112."
+]
+],
+"bo_t": "Nane prúdos",
+"have_t": "Iker khere",
+"have": [
+"Chaben the piiben aspoň pre 14 dživesa, paňi 4 l pre manuš the džives",
+"LED svietidlá, čelovka, aver baterky",
+"Momeľa the zapaľovač (dikh, kaj te na avel jag)",
+"Plynovo abo liehovo varič, grilos avri",
+"Rádio pre baterky (the rádio andro auto)",
+"Lekárnička the drabi",
+"Hotovosť",
+"Hygiena: sapuňis, toaletný papier, dezinfekcia, vreca",
+"Tate gada, deky, spacáky",
+"Hasiaci prístroj"
+],
+"warm_t": "Sar te iker tatipen",
+"warm": [
+"But gada jekh pre aver.",
+"Savore andre jekh izba, phand lačhes o obloki the vudara, thov vareso pre podlaha.",
+"Aver tatipen užin bezpečnes the phundrav o oblokos.",
+"Angla soviben zahasin o momeľa."
+],
+"bo_y": "Vaš tiro kher: {w} l paňi pre 14 dživesa, {k} kcal chaben. Tatariben: {h}.",
+"ct_t": "Kontakty the pokojno jilo",
+"ours": "Amare kontakty",
+"c1": "Kontakt 1:",
+"away": "Avri andal o foros:",
+"meet": "Kaj pes arakhas:",
+"hard": "Kana hin pharo",
+"info_t": "Informácie",
+"info": [
+"Pačan ča oficiálne zdrojenge, dikh, či hin čačo, angloda sar bičhaves dureder.",
+"minv.sk, shmu.sk, Civilná ochrana & 112 pre Facebook.",
+"Le čhavorenca vaker lokes the pokojnes, phen lenge, hoj na ena korkore.",
+"Dohodninen tumen pre famelijakero heslo proti chochavne, so kopirinen o hangos."
+],
+"breath": "Phurdiben 4-4-4-4: andre 4 s, iker 4 s, avri 4 s, iker 4 s. Pokojno šero kerel feder rozhodnutia.",
+"iodine": "Jódové tablety: paš o jadrové elektrárne (pašes 20 km katar Bohunice the Mochovce) len o obce den le manušenge khere. Le len ča kana phenen o urada."
+},
+"one": {
+"kg_t": "Čili tuke phenel",
+"kg_s": "Vaš o čhavore andre škôlka: so te kerel, kana pes vareso kerel",
+"kg": [
+[
+"Kana vareso bašel abo nane udud, džav ko baro manuš.",
+"circle"
+],
+[
+"Čislo vaš pomoc hin 112. Jekh, jekh, duj.",
+"square"
+],
+[
+"Džanav miro anav, adresa the anav la dakero abo le dadeskero.",
+"triangle"
+],
+[
+"Ňikaj na džav le manušeha, so na pindžarav.",
+"circle"
+],
+[
+"Kana hin thuv, džav tele paš e phuv the avri.",
+"square"
+],
+[
+"Kana hin baro paňi, na džav andre pivnica, aľe upre.",
+"triangle"
+],
+[
+"Kana man hin dar, phurdav e paprička: andre, avri.",
+"circle"
+],
+[
+"Miri hračka the kartička džan manca.",
+"square"
+]
+],
+"kg_n": "Vaš o učiteľky the dad the daj: dikhen o obrázky le čhavorenca, sikhaven lenge lengere anava, adresy the sar te džal avri andal e trieda.",
+"zs_t": "Buď v chille andre škola",
+"zs_s": "Vaš o čhavore 6 dži 12 berša",
+"zs_nums": "Čísla vaš pomoc",
+"zs_sir": "Siréni",
+"zs_sir_l": [
+"Kolísavý tón 2 min: džas andre, phandas o obloki, šunas.",
+"Rovno tón 6 min: paňi, džas upre.",
+"Rovno tón 2 min: imar lačhes abo skúška."
+],
+"zs_do": "Andre škola kerav kada",
+"zs_do_l": [
+"Šunav le učiteľos the džav la triedaha.",
+"Na džav pale pal o veci.",
+"Kana hin jag, džav avri pal o značky, na le výťahoha.",
+"Pre zhromaždisko phenav, hoj som akaj."
+],
+"zs_bag": "Miro batohos",
+"zs_bag_l": [
+"paňi",
+"chaben",
+"baterka",
+"mikina",
+"kartička le telefonoha pre dad the daj",
+"hračka"
+],
+"zs_calm": "Kana man hin dar",
+"zs_calm_l": [
+"Phurdav andre pre 4, avri pre 4.",
+"Phenav oda le bare manušeske.",
+"Linka detskej istoty 116 111."
+],
+"zs_card": "Čhin avri: miri kartička",
+"zs_card_f": [
+"Anav:",
+"Telefonos pre dad abo daj:",
+"Arakhaha amen:"
+],
+"ad_t": "Buď v chille · savoro pre jekh rig",
+"ad_s": "Krízová pripravenosť khere pal o MV SR",
+"ad_blocks": [
+[
+"Paňi",
+"4 l pre manuš the džives (2 l te pijel, 2 l te tavel the vaš hygiena). Ciľ 14 dživesa. Iker andro chladno the bi udud."
+],
+[
+"Chaben",
+"Chaben, so ačhel dlho the na kampel chladnička, pre 14 dživesa. Varič the kartuše, otvárač."
+],
+[
+"Drabi",
+"Lekárnička, tire drabi pre 14 dživesa, recepty pre papiris."
+],
+[
+"Udud the info",
+"Čelovka vaš sako, baterky, rádio pre baterky, powerbanka."
+],
+[
+"Tatipen",
+"Jekh tati izba, deky, spacáky, lačhes phande obloki. Detektor CO."
+],
+[
+"Love the doklady",
+"Hotovosť andre cikne bankovky, kopiji le dokladendar, kontakty pre papiris."
+],
+[
+"Batohos",
+"Doklady, paňi the chaben pre 3 dživesa, drabi, udud, gada, deka. 25 kg baro manuš, 15 kg čhavoro."
+],
+[
+"Plan",
+"2 thana, kaj pes arakhen, kontaktos avri andal o foros, uzávery pre paňi, plyn the elektrika, famelijakero heslo."
+]
+],
+"ad_sir": "Siréni: kolísavý 2 min = garuv tut the šun · stály 6 min = paňi, dža upre · stály 2 min = imar lačhes.",
+"ad_y": "Tiro kher: paňi {w} l pre džives, pre {d} dživesa {t} l, chaben {k} kcal pre džives."
+},
+"fam": {
+"t": "Famelijakero lil",
+"s": "Pisinen le peroha, zaven les pre chladnička the e kopija thoven andro batohos. Paruven, so kampel, jekhvar pre berš.",
+"warn": "Šoha akaj na pisinen heslá, PIN kódy aňi cele čísla platobných kariet.",
+"members": "Manuša khere",
+"mh": [
+"Anav",
+"Dátum nar.",
+"Krvná sk.",
+"Alergie, drabi",
+"Mobil"
+],
+"ins": "Poistenie",
+"ins_h": [
+"Savo",
+"Poisťovňa",
+"Čislo zmluvy / poistenca",
+"Telefonos (škody)"
+],
+"ins_r": [
+"Zdravotné",
+"Kher / nehnuteľnosť",
+"Auto (PZP / havarijné)",
+"Životné / úrazové"
+],
+"util": "Energie the služby",
+"util_h": [
+"Služba",
+"Dodávateľ",
+"Č. meradla / odb. miesta",
+"Poruchová linka"
+],
+"util_r": [
+"Elektrika",
+"Plyn",
+"Paňi",
+"Internet / mobil"
+],
+"near": "Susedi the paš amende",
+"near_h": [
+"Anav",
+"Bytos / kher",
+"Telefonos"
+],
+"imp": "Važna kontakty",
+"imp_r": [
+"Doktoris (všeobecný)",
+"Doktoris vaš čhavore",
+"Lekáreň",
+"Veterinár",
+"Škola / škôlka",
+"Ko ľela o čhavoren, kana amen na šaj",
+"Buťi (baro manuš 1)",
+"Buťi (baro manuš 2)",
+"Kontaktos avri andal o regiónos",
+"Obecný úrad the najpašeder úkryt",
+"Správca domu",
+"Banka (blokovanie kariet)",
+"Mobilný operátor"
+],
+"meet": "Thana, kaj pes arakhas",
+"meet_r": [
+"Paš o kher",
+"Avri andal o štvrť",
+"Avri andal o foros"
+],
+"secret": "Garudo famelijakero heslo",
+"secret_s": "Ma pisinen akaj o heslo, te o lil visinel kaj les dikhen. Pisinen ča nápoveda, so haľuven ča tumen.",
+"secret_f": "Nápoveda vaš o heslo:",
+"secret_c": "Kontrolno pučhiben (aver):",
+"misc": "Aver",
+"misc_r": [
+"EČV le autoskeri, asistenčná služba",
+"Kaj hine o uzávery (paňi, plyn, istič)",
+"Kaj hin o batohos the o zásobi",
+"Kaj hine o kopiji le dokladendar"
+],
+"secret_y": "Hin amen famelijakero heslo:  ☐ hi   ☐ na",
+"upd": "Aktualizované:",
+"sign": "Podpis:"
+},
+"wb": {
+"t": "Miro pracovno zošitos",
+"s": "Kerdo vaš tu {d}. Označin, pisin, ľidža tuha pre nákup.",
+"p1": "Miro kher",
+"goal": "Ciľ: zásobi pre {d} dživesa, paňi {w} l pre džives ({t} l savoro), energia {k} kcal pre džives.",
+"now": "Adaďives ela zásoba dosta pre {f} dživesa. Audit: {a}.",
+"noa": "mek na kerdo",
+"shop": "Zoznamos vaš nákup: chaben",
+"nobuy": "Andre kalkulačka nane tut ňič vaš nákup. Pisin akaj, so kames te kinel:",
+"price": "Cena",
+"gear": "Veci, so mek kampen",
+"nogear": "Savore veci hin tut. Pisin, so mek kames te thovel:",
+"bag": "Batohos vaš evakuácia",
+"steps": "Miri buťi andal o audit",
+"done": "Kerdo:",
+"plan": "Pisin andro plan",
+"notes": "Poznámky",
+"check": "Kontroly pre calo berš",
+"months": [
+"Jan",
+"Feb",
+"Mar",
+"Apr",
+"Máj",
+"Jún",
+"Júl",
+"Aug",
+"Sep",
+"Okt",
+"Nov",
+"Dec"
+]
+},
+"news": {
+"h1": "Nevipena the archív",
+"lead": "Užitočna nevipena katar slovenské, európske the svetové inštitúcie: varovania, kana nane prúdos, sasťipen, chochaviben, katastrofy. Zdroj šaj phundraves pre jekh klik.",
+"search": "Rode andro nevipena",
+"all": "Savoro",
+"sk": "Slovensko",
+"eu": "Európa",
+"world": "Svetos",
+"src": "Zdroje",
+"why": "Soske",
+"none": "Ňič pes na arakhľa.",
+"upd": "Stav katar {d}. E rig na šaj korkori te ľel avre weby, vaš oda o nevipena aven neve ča pal aktualizácia.",
+"fail": "O nevipena pes na sikhade.",
+"rss": "RSS",
+"web": "Web",
+"topic": {
+"počasie": "Počasie",
+"zdravie": "Sasťipen",
+"kyber": "Kyber the chochaviben",
+"civilná ochrana": "Civilná ochrana",
+"katastrofy": "Katastrofy",
+"energia": "Energia"
+},
+"topic_l": "Téma"
+},
+"nomad": {
+"h1": "Offline knižnica: Project NOMAD",
+"lead": "Project NOMAD (Node for Offline Media, Archives, and Data) hin open-source serveris bi love, so instalines pre tiro počítačis. Pal o stiahnutie džal bi internet: offline Wikipédia the zdravotnícke príručky, kurzy, mapy the te kames, lokálno AI. Ovládines les prekal o prehliadačis andal savo zariadenie andre khereski siť. Licencia Apache 2.0, autoris Crosstalk Solutions.",
+"repo": "Repozitár pre GitHub",
+"guide": "Oficiálny návod (EN)",
+"what": "So hin andre",
+"w": [
+"Knižnica vaš informácie (Kiwix): offline Wikipédia, zdravotnícke príručky, e-knihy",
+"AI asistentos (Ollama + Qdrant): chat, nahrávanie dokumentov, sémantické vyhľadávanie",
+"Vzdelávanie (Kolibri): kurzy Khan Academy, dikhes, sar džas dureder",
+"Offline mapy (ProtoMaps)",
+"Nástroje vaš dáta (CyberChef) the poznámky (FlatNotes)",
+"Katalógos avre aplikaciendar, benchmark, sprievodca nastavením"
+],
+"need": "So kampel",
+"th": [
+"",
+"Minimum",
+"Vaš AI"
+],
+"tr": [
+[
+"Procesor",
+"2 GHz, 2 jadrá",
+"Ryzen 7 / Core i7"
+],
+[
+"RAM",
+"4 GB",
+"32 GB"
+],
+[
+"Disk",
+"5 GB (gen 10 GB)",
+"250 GB SSD"
+],
+[
+"Grafika",
+"na kampel",
+"NVIDIA RTX 3060 the feder"
+]
+],
+"os": "Systémos",
+"os_v": "Ubuntu 26.04 LTS (the 24.04 LTS, Debian 12)",
+"hw": "Oficiálno ča x86 PC (phuro, herno abo mini PC). Raspberry Pi, ARM, macOS the virtuálky nane oficiálno podporované. Windows: komunitný návod prekal WSL2. Internet kampel ča vaš inštalácia the stiahnutie. Calo Wikipédia le obrázkenca the Khan Academy pes thoven pre 1 TB disk.",
+"steps_t": "Inštalácia krok pal krok",
+"st": [
+[
+"Stiahnin Ubuntu Desktop",
+"Andal ubuntu.com, feder 26.04 LTS (pašes 6 GB)."
+],
+[
+"Ker bootovací USB kľúč",
+"Rufus (Windows) abo balenaEtcher. So hin pre kľúč, pes khosela."
+],
+[
+"Nabootin andal USB",
+"Pre štart Delete abo F2, andro Boot thov USB pre jekhto than. Dikh: o disk andro cieľový PC pes khosela."
+],
+[
+"Instalin Ubuntu",
+"Interactive installation, Default apps, označin ovládače grafiky the Wi-Fi tretích strán, Erase disk and install Ubuntu."
+],
+[
+"Aktualizin systémos",
+"Phundrav Terminál (Ctrl+Alt+T):"
+],
+[
+"Te kames, zapin SSH",
+"Vaš správa andal aver počítačis:"
+],
+[
+"Instalin NOMAD",
+"Jekh príkaz andal README repozitára:"
+],
+[
+"Phundrav Command Center",
+"Andro prehliadačis pre oda počítačis http://localhost:8080, andal aver zariadenie andre siť http://IP-ADRESA:8080."
+],
+[
+"Easy Setup",
+"Vyberin aplikácie (knižnica, vzdelávanie, AI), regióny mapengere (the pár GB), modely AI the keci Wikipédia. Dikh pre ukazovateľ miesta pre disk the klikin Complete Setup. Stiahnutie šaj ľel but časos."
+]
+],
+"done": "Kerdo. Savoro ľel pašes jekh ora the stiahnutie. Te pes pri NVIDIA karta zasekinel o logo, le „safe graphics“.",
+"sec": "Bezpečie: NOMAD nane prihlasovanie. Šoha les na sikhav andro internet. Te ke leste šaj aven the aver manuša andre siť, o autora phenen te thovel angla leste Caddy le anaveha the heslo (projectnomad.us/install/caddy).",
+"adm": "Správa le serveroskeri",
+"a": [
+"Spustin",
+"Ačhav",
+"Aktualizin Command Center (o aplikácie pes aktualizinen andro rozhranie)",
+"Odinštalin (na džal pale)"
+],
+"src": "Zdroj: README repozitára Crosstalk-Solutions/project-nomad the oficiálny návod pre projectnomad.us. Dáta k decembru 2026, angloda sar instalines, dikh e aktuálno verzia."
+},
+"data": {
+"h1": "Záloha the súkromie",
+"lead": "Savoro, so pisines, ačhel ča andre kada prehliadačis. Ňikaj pes na bičhavel, nane amen účty aňi analytika. Záloha šaj stiahnes abo keres kopija the thoves pre aver zariadenie.",
+"dl": "Stiahnin záloha (JSON)",
+"cp": "Ker kopija zálohy",
+"reset": "Khos savoro",
+"reset_q": "Čačes te khosel savore dáta andre kada prehliadačis? Pale oda na džal.",
+"reset_ok": "Savoro hin khoslo.",
+"restore": "Obnovin andal záloha",
+"paste": "Akaj thov o obsah la zálohakero",
+"imp": "Obnovin",
+"file": "Phundrav súbor",
+"big": "O súbor hin igen baro vaš záloha.",
+"ok": "Záloha hin pale.",
+"bad": "Kada nane lačhi záloha Buď v chille."
+}
+}

@@ -54,7 +54,10 @@
 "next": "Další krok",
 "row": "Karty, posouvej do strany",
 "fs": "Větší písmo",
-"print_hint": "V okně tisku vyber Uložit jako PDF."
+"print_hint": "V okně tisku vyber Uložit jako PDF.",
+"read": "Čitelnost",
+"sp": "Větší rozestupy",
+"calm": "Klidné pozadí"
 },
 "home": {
 "pill": "Celé zdarma · bez registrace · data zůstávají u tebe",
@@ -120,7 +123,13 @@
 "j3_s": "Vystačí na {f} z {d} dní",
 "done": "Hotovo",
 "more_t": "Další nástroje",
-"src_open": "Otevřít zdroj"
+"src_open": "Otevřít zdroj",
+"now_t": "Děje se to právě teď?",
+"now1": "Ohrožení života, požár nebo úraz: volej 112. Hovor je zdarma, na Slovensku lze poslat i SMS.",
+"now2": "Zazněla siréna: jdi dovnitř, zavři okna a dveře, zapni rádio nebo TV a čekej na pokyny.",
+"now3": "Dýchej pomalu. Nejdřív bezpečí a teplo, pak voda, až potom jídlo.",
+"now_sir": "Co znamenají sirény",
+"now_calm": "Uklidni se"
 },
 "hh": {
 "h1": "Tvoje domácnost",
@@ -1185,10 +1194,12 @@ null,
 "nums": "Důležitá čísla",
 "sirens": "Když zazní siréna",
 "print": "Karty k tisku",
-"lead": "Vyber karty, které chceš. Karty s tvými údaji se vyplní z plánu a domácnosti, prázdná pole zůstanou k ručnímu doplnění.",
+"lead": "Každou kartu stáhneš jedním klepnutím. Tvoje údaje se doplní z plánu, prázdná pole vyplníš perem.",
 "all": "Vybrat všechny",
 "dl": "Stáhnout vybrané k tisku",
-"pdf": "Stáhnout vybrané jako PDF"
+"pdf": "Stáhnout vybrané jako PDF",
+"more": "Další čísla a linky pomoci",
+"all_pdf": "Stáhnout všechny karty (PDF)"
 },
 "ci": {
 "kon": [
@@ -1569,7 +1580,8 @@ null,
 "date": "Datum:",
 "sign": "Podpis:",
 "know": "umím bez papíru",
-"escape": "Nakresli náš byt nebo dům a dvě cesty ven:"
+"escape": "Nakresli náš byt nebo dům a dvě cesty ven:",
+"mnemo": "Zapamatuj si: 0 je jezero, odkud hasiči berou vodu. 5 je vozíčkář, kterému pomůže záchranka. 8 jsou pouta policisty."
 },
 "adult": {
 "foot": "Příručka pro domácnost",

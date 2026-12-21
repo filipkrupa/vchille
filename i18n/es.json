@@ -54,7 +54,10 @@
 "next": "Siguiente paso",
 "row": "Tarjetas, desliza de lado",
 "fs": "Letra más grande",
-"print_hint": "En la ventana de impresión elige Guardar como PDF."
+"print_hint": "En la ventana de impresión elige Guardar como PDF.",
+"read": "Legibilidad",
+"sp": "Más espaciado",
+"calm": "Fondo suave"
 },
 "home": {
 "pill": "Todo gratis · sin registro · tus datos se quedan contigo",
@@ -120,7 +123,13 @@
 "j3_s": "Alcanzan para {f} de {d} días",
 "done": "Hecho",
 "more_t": "Más herramientas",
-"src_open": "Abrir la fuente"
+"src_open": "Abrir la fuente",
+"now_t": "¿Está pasando ahora mismo?",
+"now1": "Peligro de muerte, incendio o lesión: llama al 112. La llamada es gratuita y también se puede enviar un SMS.",
+"now2": "Ha sonado la sirena: entra, cierra ventanas y puertas, enciende la radio o la TV y espera instrucciones.",
+"now3": "Respira despacio. Primero seguridad y calor, luego agua y después comida.",
+"now_sir": "Qué significan las sirenas",
+"now_calm": "Calmarse"
 },
 "hh": {
 "h1": "Tu hogar",
@@ -1185,10 +1194,12 @@ null,
 "nums": "Números importantes",
 "sirens": "Cuando suena la sirena",
 "print": "Tarjetas para imprimir",
-"lead": "Elige las tarjetas que quieras. Las que llevan tus datos se rellenan con el plan y el hogar; los campos vacíos quedan para escribir a mano.",
+"lead": "Descarga cada tarjeta con un toque. Tus datos se completan desde el plan; los campos vacíos los rellenas a mano.",
 "all": "Elegir todas",
 "dl": "Descargar seleccionadas para imprimir",
-"pdf": "Descargar seleccionadas en PDF"
+"pdf": "Descargar seleccionadas en PDF",
+"more": "Más números y líneas de ayuda",
+"all_pdf": "Descargar todas las tarjetas (PDF)"
 },
 "ci": {
 "kon": [
@@ -1569,7 +1580,8 @@ null,
 "date": "Fecha:",
 "sign": "Firma:",
 "know": "me lo sé sin papel",
-"escape": "Dibuja tu casa y dos salidas:"
+"escape": "Dibuja tu casa y dos salidas:",
+"mnemo": "Recuerda: el 0 es un lago de donde los bomberos sacan agua. El 5 es una persona en silla de ruedas a la que ayuda la ambulancia. El 8 son las esposas de la policía."
 },
 "adult": {
 "foot": "Guía para el hogar",
