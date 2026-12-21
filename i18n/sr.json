@@ -1,0 +1,2146 @@
+{
+"meta": {
+"name": "Srpski",
+"code": "sr",
+"review": true
+},
+"views": {
+"domov": "Pregled",
+"domacnost": "Domaćinstvo",
+"audit": "Provera",
+"zasoby": "Zalihe",
+"vybava": "Oprema",
+"batoh": "Ranac",
+"rozhodovac": "Ostati / otići",
+"plan": "Plan",
+"karty": "Kartice i brojevi",
+"dusa": "Mentalno zdravlje",
+"tlac": "Štampa",
+"archiv": "Vesti",
+"nomad": "Oflajn biblioteka",
+"data": "Podaci i rezerva"
+},
+"ui": {
+"skip": "Preskoči na sadržaj",
+"home_aria": "Buď v chille, početna",
+"nav_aria": "Glavna navigacija",
+"lang": "Jezik",
+"less": "Manje",
+"more": "Više",
+"yes": "Da",
+"cancel": "Otkaži",
+"copy": "Kopiraj",
+"copied": "Kopirano",
+"copy_na": "Kopiranje nije dostupno",
+"file_ready": "Fajl je spreman",
+"dl_cancel": "Preuzimanje je otkazano",
+"dl_na": "Preuzimanje ovde ne radi. Koristi Prikaži i sačuvaj kao PDF preko štampe (Ctrl+P), ili Kopiraj.",
+"one_person": "Mora ostati bar jedna osoba",
+"pick_card": "Izaberi bar jednu karticu",
+"answer_first": "Prvo odgovori na bar jedno pitanje",
+"review_note": "Prevod čeka proveru izvornog govornika.",
+"feed_lang": "Sažeci vesti su na slovačkom.",
+"footer_t": "Nezavisan besplatan projekat. Ovo nije zvanična stranica države. Uputstva vlasti imaju prednost.",
+"footer_mv": "Brošura MV SR",
+"footer_shmu": "SHMÚ upozorenja",
+"persons": "Osobe: {n}",
+"animals": "Životinje: {n}",
+"days_goal": "cilj {d} dana",
+"days": "{d} dana",
+"save_fail": "Podaci nisu sačuvani u ovom pregledaču. Preuzmi rezervnu kopiju.",
+"menu": "Sve sekcije",
+"close": "Zatvori",
+"sos_l": "Hitni brojevi",
+"next": "Sledeći korak",
+"row": "Kartice, pomeraj u stranu",
+"fs": "Veća slova",
+"print_hint": "U prozoru štampe izaberi Sačuvaj kao PDF.",
+"read": "Čitljivost",
+"sp": "Veći razmaci",
+"calm": "Mirna pozadina",
+"lang_search": "Traži jezik"
+},
+"home": {
+"pill": "Potpuno besplatno · bez registracije · podaci ostaju kod tebe",
+"h1": "Kad zagusti, budi u chillu.",
+"lead": "Krizna pripremljenost za celo domaćinstvo na jednom mestu: provera, kalkulator zaliha, oprema, ranac za evakuaciju, pomoć u odluci, lični plan, kartice za štampu i brošure. Mirno, korak po korak.",
+"cta1": "Počni: podesi domaćinstvo",
+"cta2": "Brza provera (4 min)",
+"note": "Zasniva se na preporukama MV SR (slovačko Ministarstvo unutrašnjih poslova) i civilne zaštite. Uputstva vlasti i hitnih službi uvek imaju prednost.",
+"art": "Bauhaus kompozicija: crvena paprika, žuti krug mira i plavi kvadrat, ispod njih SOS u Morzeovoj azbuci",
+"state": "Tvoja pripremljenost",
+"news": "Najnovije od institucija",
+"news_all": "Sve vesti i arhiva",
+"news_upd": "Ažurirano {d}",
+"rule": "Pravilo trojke",
+"r1": [
+"3 min",
+"bez vazduha"
+],
+"r2": [
+"3 sata",
+"bez toplote na mrazu"
+],
+"r3": [
+"3 dana",
+"bez vode"
+],
+"r4": [
+"3 ned.",
+"bez hrane"
+],
+"rule_p": "Zato prvo bezbednost i toplota, zatim voda, a tek onda hrana.",
+"sirens": "Kad se oglasi sirena",
+"t_hh": "Domaćinstvo",
+"t_audit": "Provera",
+"t_audit_s": "Pripremljenost {p} %, {a}/{t} odgovora",
+"t_audit_0": "Još nije popunjeno",
+"t_food": "Zalihe",
+"t_food_s": "Dovoljno za {f} od {d} dana",
+"t_gear": "Oprema",
+"t_gear_s": "{p} % kompletno",
+"t_bag": "Ranac",
+"t_bag_s": "{p} % spakovano",
+"t_plan": "Plan",
+"t_plan_s": "{p} % gotovo",
+"t_dec": "Ostati / otići",
+"t_dec_s": "Pomoć u odluci za slučaj krize",
+"t_mind": "Mentalno zdravlje",
+"t_mind_s": "Disanje, uzemljenje, linije pomoći",
+"t_print": "Štampa",
+"t_print_s": "Brošure, A4 sažeci, porodični list, sveska",
+"lead2": "Za par minuta saznaćeš kako stoji tvoje domaćinstvo i dobićeš konkretan spisak šta da kupiš i šta da spakuješ.",
+"cta_go": "Počni za 3 minuta",
+"cta_cont": "Nastavi: {s}",
+"cta_done": "Odštampaj svoje materijale",
+"trust": "Besplatno, bez registracije. Podaci ostaju samo u tvom pregledaču.",
+"j_title": "Tvoj put u 3 koraka",
+"j1": "Domaćinstvo",
+"j2": "Provera",
+"j3": "Zalihe",
+"j1_s0": "Počni ovde, traje minut",
+"j2_s": "{a} od {t} pitanja",
+"j2_s0": "20 pitanja, oko 4 minuta",
+"j3_s": "Dovoljno za {f} od {d} dana",
+"done": "Gotovo",
+"more_t": "Ostali alati",
+"src_open": "Otvori izvor",
+"now_t": "Da li se to dešava baš sada?",
+"now1": "Opasnost po život, požar ili povreda: zovi 112. Poziv je besplatan, može se poslati i SMS.",
+"now2": "Oglasila se sirena: uđi unutra, zatvori prozore i vrata, uključi radio ili TV i čekaj uputstva.",
+"now3": "Diši polako. Prvo bezbednost i toplota, zatim voda, a tek onda hrana.",
+"now_sir": "Šta znače sirene",
+"now_calm": "Smiri se"
+},
+"hh": {
+"h1": "Tvoje domaćinstvo",
+"lead": "Reci ko živi kod vas. Podatke koriste zalihe, oprema, ranac, plan i materijali za štampu.",
+"who": "Ko živi kod vas",
+"home": "Stanovanje i uslovi",
+"living": "Stanovanje",
+"flat": "Stan",
+"house": "Kuća",
+"heat": "Grejanje",
+"days": "Za koliko dana se pripremaš",
+"days_s": "MV SR kod nestanka struje preporučuje bar 14 dana",
+"days_own": "Svoj broj dana",
+"med": "Neko koristi medicinski aparat na struju",
+"note": "Kuvanje, ishranu i opterećenje podešavaš u kalkulatoru zaliha.",
+"done_btn": "Nastavi na proveru"
+},
+"people": [
+[
+"Odrasli",
+"18 – 64 godine"
+],
+[
+"Stariji",
+"65 i više"
+],
+[
+"Tinejdžeri",
+"11 – 17 godina"
+],
+[
+"Deca",
+"4 – 10 godina"
+],
+[
+"Mala deca",
+"1 – 3 godine"
+],
+[
+"Bebe",
+"do 1 godine, mleko i hrana posebno"
+],
+[
+"Psi",
+"hrana i voda"
+],
+[
+"Mačke",
+"hrana i voda"
+]
+],
+"heat": {
+"plyn": "Gasni kotao",
+"elektrina": "Električno",
+"tuhe": "Čvrsto gorivo, kamin, peć",
+"cent": "Centralno (daljinsko)",
+"tc": "Toplotna pumpa"
+},
+"audit": {
+"h1": "Lična provera pripremljenosti",
+"lead": "Brza provera ima 20 pitanja i traje oko 4 minuta, puna 39 pitanja. Odgovori se čuvaju samo kod tebe i svako pitanje možeš preskočiti.",
+"quick": "Brza (20)",
+"full": "Puna (39)",
+"reset": "Počni ispočetka",
+"reset_q": "Obrisati sve odgovore u proveri?",
+"result": "Rezultat",
+"back": "Nazad",
+"next": "Dalje",
+"eval": "Proceni",
+"ready": "Pripremljenost",
+"vuln": "Ranjivost",
+"vuln_n": "Što niže, to bolje. Računa zdravlje, stanovanje, pokretljivost i ljude oko tebe.",
+"answers": "{a} od {t} odgovora",
+"areas": "Oblasti",
+"risks": "Kombinacije rizika",
+"first": "Šta uraditi prvo",
+"noweak": "U odgovorenim oblastima nemaš slabu tačku. Održavaj zalihe i redovno ih proveravaj.",
+"sl": "Ostati ili otići",
+"open_dec": "Otvori pomoć u odluci",
+"open_plan": "Pogledaj lični plan",
+"lv": [
+"Ranjiv",
+"Početnik",
+"Na putu",
+"Dobro pripremljen"
+],
+"hint_stay": "U ozbiljnoj krizi imaš dobre uslove da ostaneš kod kuće dok vlasti ne proglase evakuaciju.",
+"hint_leave": "U dužoj krizi verovatno ćeš morati da odeš ranije. Pripremi ranac i mesto gde ćeš otići.",
+"hint_mid": "Kod kuće možeš izdržati nekoliko dana. Ojačaj zalihe vode i toplote i drži ranac spremnim."
+},
+"areas": {
+"zd": "Zdravlje",
+"fy": "Kondicija",
+"ps": "Psiha",
+"zr": "Veštine",
+"by": "Stanovanje",
+"sl": "Usluge",
+"za": "Zalihe",
+"pl": "Plan",
+"fi": "Finansije",
+"do": "Prevoz",
+"lu": "Ljudi oko tebe"
+},
+"yn": [
+"Da",
+"Delimično",
+"Ne"
+],
+"aq": {
+"zd1": [
+"Uzimaš redovno lekove? Ako da, imaš li zalihu?",
+[
+"Ne uzimam",
+"Da, za 2+ nedelje",
+"Da, samo za par dana"
+],
+"Dogovori sa lekarom zalihu lekova za bar 14 dana i imaj recepte na papiru."
+],
+"zd2": [
+"Da li nekom u domaćinstvu treba aparat na struju (kiseonik, dijaliza, aspirator)?",
+[
+"Ne",
+"Da, sa rezervnim izvorom",
+"Da, bez rezerve"
+],
+"Obezbedi rezervni izvor (UPS, punjena baterija, agregat) i prijavi se snabdevaču struje kao osetljiv potrošač."
+],
+"zd3": [
+"Da li si prošao kurs prve pomoći u poslednjih 5 godina?",
+[
+"Da",
+"Davno nekad",
+"Ne"
+],
+"Prijavi se na kurs prve pomoći (Crveni krst, auto-škole, poslodavac)."
+],
+"zd4": [
+"Imaš li dopunjenu kutiju prve pomoći sa važećim lekovima?",
+null,
+"Proveri kutiju prve pomoći i rokove, dopuni zavoje, dezinfekciju, lekove protiv temperature i bola."
+],
+"zd5": [
+"Da li neko u domaćinstvu ima ograničeno kretanje?",
+[
+"Ne",
+"Da, imamo plan",
+"Da, bez plana"
+],
+"Isplaniraj ko i kako pomaže pri odlasku i dogovori pomoć sa komšijama."
+],
+"fy1": [
+"Možeš li preći 10 km sa rancem od 10 kg?",
+[
+"Da",
+"Uz napor",
+"Ne"
+],
+"Računaj na auto ili prevoz i olakšaj ranac. Redovno hodanje pomaže."
+],
+"fy2": [
+"Možeš li izneti 20 litara vode do svog stana?",
+null,
+"Imaj manje posude (5 l) koje možeš nositi, ili dogovorenu pomoć."
+],
+"ps1": [
+"Kako reaguješ pod stresom?",
+[
+"Ostanem miran",
+"Kratko paničim, pa delujem",
+"Ukočim se"
+],
+"Probaj disanje 4-4-4-4 u sekciji Mentalno zdravlje i imaj zapisan plan, da ne moraš da razmišljaš."
+],
+"ps2": [
+"Znaš li da se smiriš disanjem ili drugom tehnikom?",
+null,
+"Nauči jednu tehniku smirivanja pre nego što ti zatreba."
+],
+"ps3": [
+"Imaš li s kim da razgovaraš kad je teško?",
+null,
+"Sačuvaj linije pomoći (IPčko 0800 500 333, Nezábudka 0800 800 566)."
+],
+"zr1": [
+"Znaš li da zatvoriš vodu, gas i struju u stanu ili kući?",
+null,
+"Pronađi glavne ventile i osigurače, označi ih nalepnicama i pokaži celom domaćinstvu."
+],
+"zr2": [
+"Znaš li da napraviš vodu za piće (kuvanje, tablete, filter)?",
+null,
+"Prokuvaj vodu bar 1 minut, ili imaj tablete ili filter za prečišćavanje vode."
+],
+"zr3": [
+"Znaš li bezbedno da kuvaš i svetliš bez struje?",
+null,
+"Imaj gasni rešo sa kartušama, svetiljke na baterije i uvek provetravaj."
+],
+"zr4": [
+"Poznaješ li signale sirena?",
+null,
+"Pogledaj sirene u sekciji Kartice i brojevi i odštampaj karticu za frižider."
+],
+"by1": [
+"Koliki je rizik od poplave u tvom mestu?",
+[
+"Nizak",
+"Ne znam",
+"Visok"
+],
+"Proveri mape opasnosti od poplava i imaj plan odlaska na više mesto."
+],
+"by2": [
+"Možeš li zagrejati dom bez struje?",
+[
+"Da (kamin, peć)",
+"Delimično",
+"Ne"
+],
+"Pripremi jednu toplu prostoriju: ćebad, vreće za spavanje, zaptivanje prozora, bezbedan rezervni izvor toplote."
+],
+"by3": [
+"Gde živiš?",
+[
+"Kuća ili prizemlje",
+"Do 4. sprata",
+"Više, zavisim od lifta"
+],
+"Na visokom spratu drži zalihe vode gore i imaj dogovorenu pomoć pri nošenju."
+],
+"by4": [
+"Imaš li detektor dima (i CO, ako se grejete na gas ili čvrsto gorivo)?",
+null,
+"Kupi detektor dima i CO. Košta par evra i spasava živote."
+],
+"by5": [
+"Živiš li blizu hemijske fabrike, nuklearne elektrane ili puta sa opasnim teretom?",
+[
+"Ne",
+"Ne znam",
+"Da"
+],
+"Saznaj u opštini koji rizici postoje i kako će vas upozoriti."
+],
+"sl1": [
+"Da li su apoteka i lekar dostupni peške?",
+null,
+"Saznaj najbližu apoteku i hitnu pomoć dostupnu peške."
+],
+"sl2": [
+"Znaš li gde je u opštini mesto za evakuaciju ili sklonište?",
+null,
+"Pitaj u opštini za mesta za evakuaciju i skloništa."
+],
+"za1": [
+"Za koliko dana imaš hranu koja ne mora u frižider?",
+[
+"14 i više",
+"7 – 13",
+"3 – 6",
+"Manje"
+],
+"Sastavi zalihu hrane za bar 14 dana u kalkulatoru zaliha."
+],
+"za2": [
+"Koliko imaš vode za piće?",
+[
+"4 l/os./dan za 7+ dana",
+"Za 3 dana",
+"Skoro ništa"
+],
+"Čuvaj vodu 4 l po osobi dnevno. Počni sa 3 dana, pa 14."
+],
+"za3": [
+"Znaš li da kuvaš bez struje?",
+null,
+"Kupi gasni rešo i kartuše, ili špiritus, ili roštilj napolju."
+],
+"za4": [
+"Imaš li svetlo i rezervne baterije?",
+null,
+"Čeona lampa za svakoga i set baterija."
+],
+"za5": [
+"Imaš li radio na baterije ili ručicu?",
+null,
+"Radio na baterije je najpouzdaniji izvor informacija pri nestanku struje."
+],
+"za6": [
+"Imaš li spakovan ranac za evakuaciju?",
+null,
+"Spakuj ranac po spisku u sekciji Ranac."
+],
+"pl1": [
+"Imate li dogovoreno mesto sastanka kad telefon ne radi?",
+null,
+"Dogovorite dva mesta: blizu kuće i van kraja. Upiši ih u plan."
+],
+"pl2": [
+"Imaš li važne kontakte na papiru?",
+null,
+"Popuni porodični list u sekciji Štampa i drži ga na frižideru i u rancu."
+],
+"pl3": [
+"Imaš li kopije dokumenata (lična karta, pasoš, osiguranje) i slike u telefonu?",
+null,
+"Slikaj dokumenta i čuvaj kopije u vodootpornoj kesi."
+],
+"pl4": [
+"Znaš li kuda ćete otići, ako treba?",
+null,
+"Dogovori se sa porodicom ili prijateljima van grada da možete doći kod njih."
+],
+"fi1": [
+"Imaš li gotovinu u sitnijim novčanicama?",
+[
+"Da, za bar 2 nedelje",
+"Malo",
+"Ne"
+],
+"Imaj gotovine oko duplo više od uobičajenih nedeljnih troškova, u sitnijim novčanicama."
+],
+"fi2": [
+"Imaš li finansijsku rezervu za 3 meseca?",
+null,
+"Postepeno pravi rezervu. I mali iznos redovno pomaže."
+],
+"do1": [
+"Imaš li auto ili siguran prevoz?",
+[
+"Da, svoj",
+"Mogu da sredim",
+"Ne"
+],
+"Dogovori prevoz sa komšijama ili porodicom i saznaj evakuacione linije opštine."
+],
+"do2": [
+"Sipaš li gorivo kad je rezervoar na pola?",
+[
+"Uvek",
+"Ponekad",
+"Ne pratim"
+],
+"Ne ostavljaj rezervoar ispod pola. U krizi se na pumpama čeka u redu."
+],
+"lu1": [
+"Živiš li sam ili sama?",
+[
+"Ne",
+"Da, ali imam bliske ljude",
+"Da, bez bliskih"
+],
+"Dogovori sa komšijom ili poznanikom da se međusobno proveravate u krizi."
+],
+"lu2": [
+"Brineš li o nekome (deca, stariji, životinja)?",
+[
+"Ne",
+"Da, sa planom",
+"Da, bez plana"
+],
+"Uključi potrebe dece, starijih i životinja u plan i ranac."
+],
+"lu3": [
+"Poznaješ li komšije kojima se možeš obratiti?",
+null,
+"Razmeni broj telefona sa bar dvoje komšija."
+],
+"lu4": [
+"Imate li porodičnu lozinku protiv prevara sa kloniranim glasom?",
+null,
+"Dogovorite tajnu porodičnu reč. Kad neko zove u nevolji i traži novac, pitajte ga za nju."
+]
+},
+"risks": {
+"med": "Medicinski aparat na struju bez rezervnog izvora. Pri nestanku struje to je najveći rizik domaćinstva.",
+"alone": "Živiš sam i imaš ograničenu pokretljivost. Dogovori redovnu proveru sa komšijom.",
+"flood": "Visok rizik od poplave i nikakav prevoz. Saznaj evakuacione linije i unapred dogovori prevoz.",
+"heat": "Grejanje zavisi od struje i nemaš rezervnu toplotu. Zimi dom može postati neuslovan za par dana.",
+"water": "Skoro nikakva zaliha vode. Voda je važnija od hrane.",
+"cash": "Malo gotovine i kratka zaliha hrane. Pri nestanku struje ne rade kartice ni bankomati.",
+"floor": "Visok sprat bez lifta pri nestanku struje i teško nosiš vodu. Drži zalihu vode gore.",
+"care": "Brineš o nekome bez plana. Njihove potrebe (lekovi, pelene, hrana za životinje) uključi u zalihe i ranac."
+},
+"food": {
+"h1": "Kalkulator zaliha",
+"lead": "Proračun energije, proteina i vode prema tome ko živi kod vas i za koliko dana se pripremaš. Voda se računa 4 litra po odraslom dnevno (deca manje) (2 l za piće, 2 l za kuvanje i higijenu), kako preporučuje MV SR za nestanak struje. Primer zalihe i ceo katalog su besplatni.",
+"cook": "Kuvanje",
+"c_var": "Mogu da kuvam",
+"c_voda": "Samo vrela voda",
+"c_nie": "Bez kuvanja",
+"diet": "Ishrana",
+"d_all": "Sve",
+"d_veg": "Vegetarijanska",
+"d_vegan": "Veganska",
+"cold": "Hladnoća ili fizički rad (+15 % energije)",
+"hh": "Domaćinstvo: {n} os., {d} dana.",
+"change": "Promeni domaćinstvo",
+"have": "1. Šta imam kod kuće",
+"buy": "2. Šta dokupiti",
+"auto": "Dodaj primer kupovine",
+"clear": "Obriši spisak za kupovinu",
+"auto_ok": "Kupovina izračunata prema domaćinstvu",
+"hint_have": "Upiši pakovanja koja već imaš kod kuće. Računaju se u bilans i ne ulaze u kupovinu.",
+"hint_buy": "Dodaj šta želiš da kupiš, ili pusti da primer zalihe dopuni količinu koja nedostaje. Desno je spisak za kupovinu.",
+"kcal": "kcal",
+"prot": "g proteina",
+"l": "l",
+"mismatch": "ne odgovara podešavanju",
+"remind": "Ne zaboravi: so, začine, otvarač za konzerve{b}{p}. Nutritivne vrednosti su okvirne, tačne su na pakovanju.",
+"remind_b": ", mleko i hranu za bebe",
+"remind_p": ", hranu za životinje",
+"lasts": "Zaliha je dovoljna za",
+"goal": "cilj {d} dana · {k} kcal i {w} l dnevno",
+"energy": "Energija",
+"protein": "Proteini",
+"water": "Voda",
+"of": "{v} od {n} {u}",
+"miss": "nedostaje {m} {u}",
+"shop": "Spisak za kupovinu",
+"empty": "Za sada prazno.",
+"athome": "Od toga kod kuće: {k} kcal, {w} l vode",
+"shop_t": "Spisak za kupovinu (Buď v chille)",
+"auto_partial": "Domaćinstvo je jako veliko, primer zalihe pokrio je samo deo. Ostatak dodaj ručno.",
+"lead_s": "Saznaj za koliko dana imaš dovoljno hrane i vode i šta treba dokupiti.",
+"how": "Kako računamo"
+},
+"foodg": {
+"w": "Voda",
+"b": "Proteini: meso, riba, mahunarke",
+"m": "Mlečni i biljni napici",
+"s": "Prilozi i žitarice",
+"t": "Masti, orašasti plodovi, namazi",
+"o": "Povrće i voće",
+"k": "Energija i slatko"
+},
+"fi": {
+"voda6": [
+"Flaširana voda 6 × 1,5 l",
+"paket 9 l"
+],
+"voda5": [
+"Voda u kanisteru 5 l",
+"kanister 5 l"
+],
+"tuna": [
+"Tunjevina u sopstvenom soku",
+"konzerva 160 g"
+],
+"sard": [
+"Sardine u ulju",
+"konzerva 125 g"
+],
+"mak": [
+"Skuša u paradajz sosu",
+"konzerva 170 g"
+],
+"lanc": [
+"Mesni doručak (lanč mit)",
+"konzerva 300 g"
+],
+"past": [
+"Pašteta",
+"100 g"
+],
+"gul": [
+"Gotovo jelo sa mesom",
+"konzerva 400 g"
+],
+"cicer": [
+"Leblebije u konzervi",
+"konzerva 400 g"
+],
+"faz": [
+"Crveni pasulj u konzervi",
+"konzerva 400 g"
+],
+"fazp": [
+"Pasulj u paradajz sosu",
+"konzerva 420 g"
+],
+"sos": [
+"Suvo sočivo",
+"500 g"
+],
+"syr": [
+"Topljeni ili trajni sir",
+"200 g"
+],
+"mlt": [
+"Trajno mleko 1,5 %",
+"1 l"
+],
+"mls": [
+"Mleko u prahu",
+"400 g"
+],
+"soj": [
+"Trajni sojin napitak",
+"1 l"
+],
+"ryza": [
+"Pirinač",
+"1 kg"
+],
+"cest": [
+"Testenina",
+"500 g"
+],
+"kus": [
+"Kus-kus",
+"500 g"
+],
+"zem": [
+"Instant pire krompir",
+"4 porcije 160 g"
+],
+"vloc": [
+"Ovsene pahuljice",
+"500 g"
+],
+"knac": [
+"Hrskavi hleb, dvopek",
+"250 g"
+],
+"susb": [
+"Keks, krekeri",
+"250 g"
+],
+"torti": [
+"Tortilje",
+"6 kom 370 g"
+],
+"inst": [
+"Instant rezanci",
+"70 g"
+],
+"pol": [
+"Supa iz kesice",
+"kesica za 4 tanjira"
+],
+"arm": [
+"Puter od kikirikija",
+"350 g"
+],
+"orech": [
+"Orasi, semenke",
+"200 g"
+],
+"olej": [
+"Ulje",
+"1 l"
+],
+"pesto": [
+"Pesto, sušeni paradajz u ulju",
+"190 g"
+],
+"kuk": [
+"Kukuruz, grašak u konzervi",
+"konzerva 340 g"
+],
+"parad": [
+"Paradajz u konzervi",
+"konzerva 400 g"
+],
+"komp": [
+"Voćni kompot",
+"tegla 410 g"
+],
+"suso": [
+"Suvo voće",
+"200 g"
+],
+"zelz": [
+"Krompir, šargarepa, kupus",
+"2 kg"
+],
+"dzem": [
+"Džem",
+"340 g"
+],
+"med": [
+"Med",
+"500 g"
+],
+"cok": [
+"Čokolada",
+"100 g"
+],
+"tyc": [
+"Proteinske ili musli pločice",
+"5 × 40 g"
+],
+"cukor": [
+"Šećer",
+"1 kg"
+],
+"kakao": [
+"Instant kakao, čaj, kafa",
+"pakovanje"
+]
+},
+"gear": {
+"h1": "Oprema domaćinstva",
+"lead": "Spisak se prilagođava stanovanju, grejanju i ljudima u domaćinstvu. Kod svake stvari upiši koliko imaš. Hranu i vodu rešava kalkulator zaliha.",
+"A": "Osnova",
+"B": "Preporučena",
+"C": "Proširena",
+"tA": "osnova",
+"tB": "preporučeno",
+"tC": "prošireno",
+"need": "Treba {q}",
+"enough": "imaš dovoljno",
+"missing": "nedostaje {m}",
+"of": "{a} od {b}",
+"tasks": "Zadaci koji se ne kupuju",
+"t": [
+"Pronađi i označi glavne ventile za vodu i gas i osigurače za struju.",
+"Zapiši kontakte na papir i dogovori mesto sastanka.",
+"Jednom u pola godine proveri rokove trajanja i baterije.",
+"Dogovori se sa komšijama o međusobnoj pomoći."
+],
+"ready": "Pripremljenost opreme",
+"buy": "Šta još kupiti ({n})",
+"all": "Imaš sve.",
+"copy_t": "Oprema za kupovinu"
+},
+"gcat": {
+"en": "Svetlo i energija",
+"ht": "Kuvanje i toplota",
+"wa": "Voda i higijena",
+"fi": "Požar i bezbednost",
+"to": "Alat",
+"do": "Dokumenta i novac",
+"ch": "Deca",
+"pe": "Životinje"
+},
+"gi": {
+"g-cel": "Čeona lampa ili baterijska lampa",
+"g-bat": "Rezervne baterije (setovi)",
+"g-rad": "Radio na baterije ili ručicu",
+"g-pb": "Pauerbank (bar 10 000 mAh)",
+"g-svi": "Sveće i šibice ili upaljač",
+"g-ups": "Rezervni izvor za medicinski aparat (UPS, baterija, agregat)",
+"g-cen": "Agregat ili solarna stanica",
+"g-var": "Gasni rešo",
+"g-kar": "Gasne kartuše",
+"g-dek": "Ćebe ili vreća za spavanje",
+"g-ter": "Topla odeća, kapa, rukavice",
+"g-tes": "Izolaciona folija ili traka za zaptivanje prozora",
+"g-dre": "Zaliha drva ili goriva za 2 nedelje",
+"g-nah": "Rezervni izvor toplote za unutrašnji prostor",
+"g-kan": "Prazan kanister 10 – 20 l za donošenje vode",
+"g-tab": "Tablete ili filter za prečišćavanje vode",
+"g-wc": "Kese za WC i upijajući posip",
+"g-tp": "Toalet papir (rolne)",
+"g-obr": "Vlažne maramice i dezinfekcija za ruke",
+"g-vre": "Kese za smeće",
+"g-myd": "Sapun, četkica i pasta za zube, higijenski pribor",
+"g-has": "Aparat za gašenje požara",
+"g-hd": "Protivpožarno ćebe",
+"g-dym": "Detektor dima",
+"g-co": "Detektor CO",
+"g-lek": "Kutija prve pomoći",
+"g-lie": "Lekovi protiv temperature i bola, lični lekovi za 14 dana",
+"g-mul": "Višenamenski nož ili klešta",
+"g-pas": "Lepljiva traka i kanap",
+"g-ruk": "Radne rukavice",
+"g-lop": "Lopata i sekira ili testera",
+"g-vre2": "Džakovi za pesak",
+"g-hot": "Gotovina u sitnijim novčanicama",
+"g-kop": "Kopije dokumenata u vodootpornoj kesi",
+"g-kon": "Kontakti na papiru (porodični list)",
+"g-map": "Papirna mapa okoline",
+"g-ple": "Pelene (komada)",
+"g-dov": "Hrana za bebe i flašica",
+"g-hra": "Igre, knjige, bojice bez struje",
+"g-kr": "Hrana za životinje za ceo period",
+"g-pr": "Transporter, povodac, brnjica, činija, knjižica vakcinacije"
+},
+"bag": {
+"h1": "Ranac za evakuaciju",
+"lead": "Štikliraj šta si već spakovao. Količine se preračunavaju prema domaćinstvu. Prtljag označi imenom, adresom i telefonom.",
+"packed": "Spakovano",
+"of": "{a} od {b}",
+"limit": "Limit pri organizovanoj evakuaciji",
+"limit_s": "{a} × 25 kg + {k} × 15 kg, plus 5 kg ručnog prtljaga po osobi",
+"copy_t": "Ranac za evakuaciju",
+"shelter": "U sklonište spakuj manje: do 15 kg odrasli, do 10 kg dete, hrana za 3 dana."
+},
+"bgrp": {
+"do": "Dokumenta i novac",
+"fo": "Hrana i voda",
+"he": "Zdravlje",
+"li": "Svetlo i komunikacija",
+"cl": "Odeća i spavanje",
+"to": "Alat",
+"ch": "Deca",
+"pe": "Životinje"
+},
+"bi": {
+"b-dok": [
+"Dokumenta",
+"lična karta, pasoš, kartica osiguranja, izvodi iz matične knjige rođenih za decu"
+],
+"b-kop": [
+"Kopije dokumenata",
+"u vodootpornoj kesi, i slike u telefonu"
+],
+"b-hot": [
+"Gotovina",
+"sitnije novčanice i kovanice"
+],
+"b-kar": [
+"Platna kartica i rezervna kartica",
+""
+],
+"b-kon": [
+"Porodični list sa kontaktima",
+""
+],
+"b-voda": [
+"Voda za piće",
+"{w} l za 3 dana (2 l po osobi dnevno)"
+],
+"b-jed": [
+"Hrana za 72 sata",
+"za {n} os.: pločice, konzerve, suva hrana"
+],
+"b-otv": [
+"Otvarač, pribor za jelo, šolja",
+""
+],
+"b-fil": [
+"Filter ili tablete za vodu",
+""
+],
+"b-lie": [
+"Lični lekovi za 7 dana i recepti",
+""
+],
+"b-lek": [
+"Mala kutija prve pomoći",
+"flasteri, zavoj, dezinfekcija, lekovi protiv bola"
+],
+"b-hyg": [
+"Higijena",
+"četkica za zube, sapun, toalet papir, higijenski ulošci"
+],
+"b-ruk": [
+"Maske i vlažne maramice",
+""
+],
+"b-cel": [
+"Čeona lampa i baterije",
+"{n} kom, po jedna za svakoga"
+],
+"b-pb": [
+"Napunjen pauerbank i kablovi",
+""
+],
+"b-rad": [
+"Mali radio na baterije",
+""
+],
+"b-pis": [
+"Pištaljka",
+""
+],
+"b-obl": [
+"Rezervna odeća i veš",
+"za {n} os."
+],
+"b-tep": [
+"Topli sloj, kapa, rukavice",
+""
+],
+"b-pla": [
+"Kabanica",
+""
+],
+"b-obu": [
+"Čvrsta obuća",
+""
+],
+"b-spa": [
+"Ćebe ili vreća za spavanje",
+"{n} kom"
+],
+"b-fol": [
+"Termo folija",
+""
+],
+"b-noz": [
+"Nož ili multitul",
+""
+],
+"b-pas": [
+"Lepljiva traka, kanap",
+""
+],
+"b-zap": [
+"Šibice ili upaljač",
+""
+],
+"b-vre": [
+"Kese za smeće",
+""
+],
+"b-pap": [
+"Papir i olovka",
+""
+],
+"b-stit": [
+"Etiketa sa imenom, adresom i telefonom na prtljagu",
+""
+],
+"b-ple": [
+"Pelene, hrana za bebe, flašica",
+"za 3 dana"
+],
+"b-hrc": [
+"Omiljena igračka i kartica sa kontaktom roditelja",
+""
+],
+"b-kr": [
+"Hrana, činija, povodac, transporter, knjižica",
+""
+]
+},
+"dec": {
+"h1": "Ostati ili otići?",
+"lead": "Dodirni sve što trenutno važi i odmah ćeš videti da li je bezbednije ostati ili otići. Detaljan režim ocenjuje situaciju na skali od 1 do 5.",
+"quick": "Brza odluka",
+"det": "Detaljna procena",
+"reset": "Obriši",
+"red": "Šta se dešava baš sada",
+"org": "Šta nestaje ili ne radi",
+"grn": "Šta imaš na raspolaganju",
+"scale": "1 = jako loše, 5 = odlično.",
+"result": "Rezultat",
+"start": "Počni da označavaš",
+"start_s": "Rezultat se prikazuje ovde i menja se sa svakim odgovorom.",
+"foot": "Hitni poziv 112 · vatrogasci 150 · hitna pomoć 155 · policija 158. Uputstva vlasti uvek imaju prednost.",
+"v": {
+"fire": [
+"Odmah izađi iz zgrade",
+"Požar ili oštećena zgrada imaju prednost. Napusti zgradu, napolju se drži dalje od opasnosti i zovi 112."
+],
+"mixed": [
+"Prati uputstva vlasti",
+"Situacija je mešovita. Ako su vlasti proglasile evakuaciju, idi određenom rutom. Inače ostani u skloništu i prati radio."
+],
+"leave": [
+"Idi sada",
+"Ovo je direktna opasnost. Uzmi ranac, dokumenta i lekove, isključi gas, vodu i struju, zaključaj i idi određenom rutom ili na više mesto."
+],
+"shelter": [
+"Ostani i skloni se",
+"Ostani unutra, zatvori i zaptij prozore i vrata, isključi ventilaciju i prati radio. Kod hemijskog curenja ne u podrum."
+],
+"go": [
+"Pripremi se da odeš",
+"Kod kuće je situacija neodrživa i imaš kuda da odeš. Idi na vreme, dok su putevi prohodni, i javi bliskima."
+],
+"help": [
+"Traži pomoć",
+"Kod kuće nećeš dugo izdržati, ali nemaš kuda. Javi se opštini, komšijama i porodici i saznaj gde su evakuacioni centri."
+],
+"ready": [
+"Ostani, ali budi spreman",
+"Za sada ostani. Spakuj ranac, sipaj gorivo i prati razvoj. Odredi granicu kada odlaziš."
+],
+"stay": [
+"Ostani kod kuće",
+"Imaš dobre uslove da ostaneš. Štedi zalihe, prati proverene informacije i pomozi komšijama."
+]
+},
+"det_stay": "Uslove kod kuće ocenjuješ sa {s} od 5. Ostati je bezbednije nego putovati, dok se ne promene.",
+"det_go": "Kod kuće {s} od 5, odlazak {g} od 5. Odlazak izgleda kao bolji izbor dok su putevi prohodni.",
+"det_help": "Kod kuće {s} od 5, ali odlazak je težak ({g}). Javi se opštini i komšijama, reši najslabiju tačku.",
+"det_mid": "Uslovi su granični. Spakuj ranac i prati razvoj.",
+"na": "nije ocenjeno"
+},
+"dq": {
+"r1": "Proglašena evakuacija",
+"r2": "Požar ili dim u zgradi",
+"r3": "Oštećena zgrada, preti rušenje",
+"r4": "Voda raste, preti poplava",
+"r5": "Vlasti pozivaju da se skloniš",
+"r6": "Curenje hemikalija ili radijaciona opasnost bez naloga za evakuaciju",
+"r7": "Napolju je opasno (nasilje, olujni vetar)",
+"o1": "Nestanak struje duži od 2 dana",
+"o2": "Nestaje vode",
+"o3": "Nestaje hrane",
+"o4": "Dom ne može da se zagreje",
+"o5": "Nedostaju životno važni lekovi ili nega",
+"o6": "Situacija se pogoršava, putevi se zatvaraju",
+"o7": "Nestaje goriva",
+"g1": "Zalihe za 14 dana",
+"g2": "Izvor ili zaliha vode",
+"g3": "Rezervna toplota",
+"g4": "Komšije pomažu jedni drugima",
+"g5": "Imam proverene informacije",
+"g6": "Imam bezbedno mesto gde da odem",
+"g7": "Imam prevoz",
+"g8": "Imam spakovan ranac"
+},
+"dd": {
+"d1": "Da li je dom bezbedan (zgrada, okolina)?",
+"d2": "Koliko dugo će trajati zalihe hrane?",
+"d3": "Imaš li dovoljno vode?",
+"d4": "Možeš li da održiš toplotu?",
+"d5": "Da li su dostupni zdravstvena zaštita i lekovi?",
+"d6": "Imaš li pouzdane informacije?",
+"d7": "Da li je put napolje bezbedan?",
+"d8": "Imaš li kuda da odeš?",
+"d9": "Imaš li prevoz i gorivo?",
+"d10": "Mogu li najranjiviji članovi domaćinstva da izdrže put?"
+},
+"plan": {
+"h1": "Lični krizni plan",
+"lead": "Plan se sastavlja iz tvojih odgovora u proveri, zalihama, opremi i rancu. Dopuni podatke koje samo ti znaš. Zatim ga preuzmi ili odštampaj.",
+"hh": "Moje domaćinstvo",
+"sup": "Zalihe",
+"w": "Voda: {w} l dnevno, {t} l za {d} dana",
+"k": "Energija: {k} kcal dnevno",
+"f": "Sadašnja zaliha je dovoljna za {f} dana",
+"b": "Ranac za evakuaciju: {b} % spakovano",
+"steps": "Prvi koraci",
+"noaudit": "Popuni proveru i ovde će se pojaviti koraci.",
+"noweak": "Bez slabih tačaka u proveri.",
+"watch": "Pazi na",
+"buy": "Dokupiti od opreme",
+"sir": "Kod sirena",
+"sir_t": "Promenljiv ton 2 min: skloni se i uključi radio. Stalan ton 6 min: voda, idi više. Stalan ton 2 min: kraj opasnosti.",
+"only": "Podaci koje samo ti znaš",
+"local": "Čuva se samo u ovom pregledaču.",
+"dl": "Preuzmi plan za štampu",
+"cp": "Kopiraj plan kao tekst",
+"title": "LIČNI KRIZNI PLAN",
+"house": "kuća",
+"flat": "stan"
+},
+"pf": {
+"meet1": [
+"Mesto sastanka kod kuće",
+"npr. ćošak ulice kod apoteke"
+],
+"meet2": [
+"Mesto sastanka van kraja",
+"npr. kod babe i dede"
+],
+"away": [
+"Kontakt van grada (ime i telefon)",
+""
+],
+"c1": [
+"Kontakt 1 (ime i telefon)",
+""
+],
+"c2": [
+"Kontakt 2 (ime i telefon)",
+""
+],
+"doc": [
+"Lekar i apoteka (telefon)",
+""
+],
+"dest": [
+"Kuda idemo pri evakuaciji",
+""
+],
+"water": [
+"Gde je glavni ventil za vodu",
+""
+],
+"gas": [
+"Gde je glavni ventil za gas",
+""
+],
+"elec": [
+"Gde je glavni osigurač za struju",
+""
+],
+"meds": [
+"Lekovi i doziranje",
+""
+],
+"health": [
+"Zdravstveni podaci (alergije, krvna grupa)",
+""
+],
+"pets": [
+"Životinje (ime, čip, veterinar)",
+""
+],
+"roles": [
+"Ko šta radi (zadaci članova)",
+""
+]
+},
+"nums": {
+"112": "Hitna linija (i SMS)",
+"150": "Vatrogasci",
+"155": "Hitna pomoć",
+"158": "Policija",
+"159": "Gradska policija",
+"153": "Gorska služba spasavanja (i 18 300)"
+},
+"help": [
+[
+"Krizna linija pomoći IPčko",
+"non-stop, anonimno, besplatno; i čet, video i e-mejl na ipcko.sk"
+],
+[
+"IPčko na ukrajinskom jeziku",
+"non-stop, besplatno"
+],
+[
+"Linka dôvery Nezábudka (linija poverenja)",
+"non-stop, anonimno, besplatno"
+],
+[
+"Linka detskej istoty (linija za decu)",
+"za decu i mlade, non-stop"
+],
+[
+"Nacionalna linija za žene koje doživljavaju nasilje",
+"non-stop, anonimno, besplatno"
+],
+[
+"Opasnost po život",
+"hitna linija, i SMS"
+]
+],
+"sirens": [
+[
+"Opšta opasnost",
+"2 minuta promenljiv ton",
+"Skloni se u zgradu, zatvori prozore, uključi radio ili TV i prati uputstva. Isti signal najavljuje i vazdušnu opasnost."
+],
+[
+"Opasnost od vode",
+"6 minuta stalan ton",
+"Idi na više mesto, isključi gas, vodu i struju. Ne skrivaj se u podrumu."
+],
+[
+"Kraj opasnosti",
+"2 minuta stalan ton bez ponavljanja",
+"Slušaj govorna uputstva pre nego što se vratiš normalnom životu."
+],
+[
+"Proba sirena",
+"2 minuta stalan ton",
+"Obično drugog petka u mesecu u 12:00, unapred najavljena."
+]
+],
+"sir_note": "Posle signala sledi govorna informacija na radiju, TV i preko opštinskog razglasa. Kod hemijskog curenja ne skrivaj se u podrumu ni u niskom terenu.",
+"cards": {
+"h1": "Hitne kartice i brojevi",
+"nums": "Važni brojevi",
+"sirens": "Kad se oglasi sirena",
+"print": "Kartice za štampu",
+"lead": "Svaku karticu preuzimaš jednim dodirom. Tvoji podaci se dopunjuju iz plana, prazna polja popuniš olovkom.",
+"all": "Izaberi sve",
+"dl": "Preuzmi izabrane za štampu",
+"pdf": "Preuzmi izabrane kao PDF",
+"more": "Ostali brojevi i linije pomoći",
+"all_pdf": "Preuzmi sve kartice (PDF)"
+},
+"ci": {
+"kon": [
+"Hitni kontakti",
+"Kontakti i brojevi za frižider"
+],
+"pen": [
+"Kartica za novčanik",
+"Kontakti, zdravlje, lekovi"
+],
+"die": [
+"Kartica za dete",
+"Ime, roditelj, telefon, mesto sastanka"
+],
+"sir": [
+"Sirene",
+"Šta znače signali"
+],
+"cis": [
+"Važni brojevi",
+"112, 150, 155, 158 i linije pomoći"
+],
+"vyp": [
+"Nestanak struje",
+"Prvih 60 minuta korak po korak"
+],
+"sig": [
+"Signalne kartice za prozor",
+"OK, POMOĆ, POVREĐEN, VODA"
+],
+"sti": [
+"Nalepnice za ventile",
+"Voda, gas, struja, zaliha"
+],
+"kal": [
+"Kalendar provera",
+"Šta i kada proveriti"
+],
+"pla": [
+"Lični krizni plan",
+"Ceo plan na jednoj strani"
+]
+},
+"ct": {
+"kon_ppl": "Naši ljudi",
+"meet": "Mesta sastanka",
+"help": "Linije pomoći",
+"fridge": "Kartica za frižider",
+"pen_cut": "Iseci, presavij na pola i plastificiraj ili oblepi trakom.",
+"pen_call": "U hitnom slučaju kontaktirajte",
+"health": "Zdravlje",
+"meds": "Lekovi",
+"kid_name": "Zovem se:",
+"kid_parent": "Moja mama / moj tata:",
+"kid_phone": "Telefon:",
+"kid_meet": "Naći ćemo se:",
+"kid_lost": "Kad se izgubim: stanem i čekam, kažem policajcu ili teti u prodavnici i pokažem ovu karticu. Zovem 112.",
+"kid_t": "Moja kartica",
+"sir_t": "Kad se oglasi sirena",
+"nums_t": "Važni brojevi",
+"mind": "Kad je teško na duši",
+"out_t": "Nestanak struje: prvih 60 minuta",
+"out": [
+"Ostani miran. Proveri da li je mrak samo kod tebe (komšije, ulica).",
+"Uključi čeonu lampu, ne sveće blizu dece i zavesa.",
+"Uključi radio na baterije, prati uputstva.",
+"Isključi osetljive aparate, ostavi jednu sijalicu uključenu da primetiš kad struja dođe.",
+"Ne otvaraj frižider i zamrzivač bez potrebe. Prvo pojedi hranu iz frižidera.",
+"Proveri ljude na aparatima, decu, starije i komšije.",
+"Natoči vodu u posude dok još teče.",
+"Štedi bateriju telefona: štedni režim, zovi samo kad treba, bolje SMS.",
+"Ako je hladno: svi u jednu prostoriju, slojevi odeće, zaptij prozore.",
+"Kod dugog nestanka: sipaj gorivo, podigni gotovinu, prati opštinski razglas."
+],
+"out_k": "Za nestanak struje MV SR preporučuje zalihu hrane i pića za bar 14 dana i vodu 4 litra po osobi dnevno.",
+"sig": [
+"OK",
+"POMOĆ",
+"POVREĐEN",
+"VODA"
+],
+"sig_s": [
+"Dobro smo",
+"Treba nam pomoć",
+"Imamo povređenog",
+"Treba nam voda"
+],
+"sig_t": "Signalna kartica za prozor",
+"lab_t": "Nalepnice za ventile i zalihe",
+"lab": [
+[
+"VODA",
+"glavni ventil"
+],
+[
+"GAS",
+"glavni ventil"
+],
+[
+"STRUJA",
+"glavni osigurač"
+],
+[
+"ZALIHA",
+"upotrebiti do: ________"
+],
+[
+"VODA",
+"napunjeno dana: ________"
+],
+[
+"PRVA POMOĆ",
+"provereno: ________"
+]
+],
+"cal_t": "Kalendar provera",
+"cal_h": [
+"Šta",
+"Koliko često",
+"Provereno"
+],
+"cal": [
+[
+"Voda u zalihi: zameniti",
+"6 meseci"
+],
+[
+"Hrana: rokovi, pojesti i dopuniti",
+"6 meseci"
+],
+[
+"Baterije, čeone lampe, radio",
+"6 meseci"
+],
+[
+"Prva pomoć i lični lekovi",
+"6 meseci"
+],
+[
+"Napuniti pauerbankove",
+"3 meseca"
+],
+[
+"Gasne kartuše i rešo",
+"godišnje"
+],
+[
+"Testirati detektore dima i CO",
+"mesečno"
+],
+[
+"Aparat za gašenje požara",
+"godišnje (servis po nalepnici)"
+],
+[
+"Ranac za evakuaciju: odeća po sezoni",
+"pri promeni sezone"
+],
+[
+"Ažurirati kontakte, plan i porodični list",
+"godišnje"
+],
+[
+"Dokumenta i kopije",
+"godišnje"
+]
+],
+"plan_t": "Lični krizni plan",
+"sup": "Zalihe",
+"sup_t": "voda {w} l dnevno ({t} l za {d} dana), energija {k} kcal dnevno, sadašnja zaliha za {f} dana.",
+"hh": "Domaćinstvo"
+},
+"mind": {
+"h1": "Mentalno zdravlje",
+"lead": "Kriza je i u glavi. Miran um bolje odlučuje, zato je ovaj deo jednako važan kao zalihe.",
+"breath": "Diši sa mnom",
+"press": "Pritisni Start",
+"start": "Start",
+"stop": "Stop",
+"ph": [
+"Udah",
+"Zadrži",
+"Izdah",
+"Zadrži"
+],
+"bnote": "Udah 4 s, zadrži 4 s, izdah 4 s, zadrži 4 s. Ponovi 4 do 6 puta.",
+"g_t": "Brzo uzemljenje 5-4-3-2-1",
+"g": [
+"Nabroj 5 stvari koje vidiš.",
+"4 stvari koje dodiruješ.",
+"3 zvuka koja čuješ.",
+"2 mirisa.",
+"1 ukus."
+],
+"h_t": "Šta pomaže u krizi",
+"h": [
+"Informacije samo iz proverenih izvora, vesti 2 do 3 puta dnevno, ne non-stop.",
+"Rutina: hrana, san, malo kretanja, čak i kad je sve drugačije.",
+"Zadatak za svakog člana domaćinstva, i za decu. Posao smiruje.",
+"Pozovi komšiju ili nekog bliskog. Pomoć drugima pomaže i tebi.",
+"Reci naglas šta osećaš. Strah je normalna reakcija, ne neuspeh."
+],
+"k_t": "Sa decom",
+"k": "Govori jednostavno i mirno, prema uzrastu. Uveri dete da neće biti samo i pusti ga da kaže čega se boji. Daj mu mali zadatak (baterijska lampa, njegov rančić) i drži uobičajene rituale. Za predškolce i školarce u sekciji Štampa ima zabavnih materijala.",
+"s_t": "Porodična lozinka protiv kloniranja glasa",
+"s": [
+"Prevaranti mogu iz kratkog snimka da oponašaju glas bliske osobe i da zovu kao da je u nevolji.",
+"Dogovorite tajnu reč ili pitanje koje nigde nećete objaviti ni napisati u porukama.",
+"Kad neko zove u pomoć i traži novac, pitajte za lozinku. Bez nje ništa ne šaljite.",
+"Spustite slušalicu i pozovite nazad broj koji znate.",
+"Naučite lozinku i decu i babe i dede. Ako je neko oda, promenite je."
+],
+"l_t": "Linije pomoći kad je teško",
+"l_note": "Kod opasnosti po život zovi 112. Linije pomoći su anonimne i besplatne."
+},
+"print": {
+"h1": "Štampa",
+"lead": "Sve materijale možeš preuzeti kao PDF ili odštampati. Zasnivaju se na brošuri MV SR „Čo robiť v prípade krízy alebo ozbrojeného konfliktu“ (Šta raditi u slučaju krize ili oružanog sukoba). Oni sa tvojim podacima dopunjuju se iz kalkulatora i plana.",
+"mv": "Brošura MV SR (PDF)",
+"pdf": "Preuzmi PDF",
+"view": "Prikaži",
+"html": "Preuzmi za štampu (HTML)",
+"close": "Zatvori pregled",
+"prep": "Pripremam PDF…",
+"page": "Pripremam PDF… strana {i} od {n}",
+"done": "PDF je spreman.",
+"fail": "PDF nije napravljen. Probaj Prikaži i štampaj preko pregledača.",
+"na": "Preuzimanje ovde ne radi. Klikni na Prikaži i sačuvaj kao PDF preko štampe (Ctrl+P).",
+"pages": "{n} str. A4",
+"hint": "Štampaj preko Ctrl+P ili Cmd+P (A4, bez margina).",
+"items": {
+"kids": [
+"Misija: Buď v chille",
+"Zabavni priručnik za osnovce: brojevi, sirene, moj rančić, plan, kad je strah, kviz i diploma."
+],
+"adult": [
+"Priručnik za domaćinstvo",
+"Naša verzija preporuka MV SR: 6 koraka, zalihe, sirene, sklonište i evakuacija, vanredni događaji, nestanak struje, kontakti i tvoji brojevi."
+],
+"onekg": [
+"A4 za vrtić",
+"Jedna strana za oglasnu tablu: pravila u slikama za decu od 3 do 6 godina."
+],
+"onezs": [
+"A4 za školu",
+"Jedna strana za učionicu: brojevi, sirene, rančić i šta raditi, za decu od 6 do 12 godina."
+],
+"onead": [
+"A4 sažetak za odrasle",
+"Sve bitno na jednoj strani."
+],
+"fam": [
+"Porodični list za popunjavanje",
+"Osiguranja, energija, komšije, lekar, škola, sastanci i tajna porodična lozinka."
+],
+"wb": [
+"Moja radna sveska",
+"Po meri iz tvojih kalkulatora: spiskovi za kupovinu, oprema, ranac i zadaci za štikliranje i dopisivanje."
+]
+},
+"list_pdf": "Preuzmi spisak (PDF)",
+"lang": "Jezik PDF-a"
+},
+"kids": {
+"foot": "Misija: Buď v chille",
+"cover1": "Misija:",
+"cover2": "Buď v chille!",
+"cover_s": "Priručnik malog spasioca",
+"agent": "Agent / agentica:",
+"p2_t": "Zdravo, ja sam Čili!",
+"p2_b": "Ja sam paprika, ali ne ljutim. Ja sam u chillu, čak i kad se nešto dešava. Naučiću te šta da radiš kad nema svetla, kad zavija sirena ili kad treba brzo da se spakuješ. Zajedno ćemo uspeti!",
+"rules_t": "Moja tri zlatna pravila",
+"rules": [
+[
+"Stani",
+"Udahni i ne trči glavom bez obzira."
+],
+[
+"Slušaj",
+"Odrasle, radio i uputstva vatrogasaca."
+],
+[
+"Pomozi",
+"Mlađem bratu ili sestri, ljubimcu, baki."
+]
+],
+"p2_n": "Kriza nije uvek rat. Najčešće je to nestanak struje, voda, oluja ili poplava. Dobra vest: kad znaš šta da radiš, strah je manji.",
+"p3_t": "Brojevi koje ću zapamtiti",
+"p3_112": "Kad je u pitanju život. Radi i bez kredita.",
+"n150": "Vatrogasci",
+"n155": "Hitna pomoć",
+"n158": "Policija",
+"say_t": "Kad zovem 112, kažem:",
+"say": [
+"Ko sam i odakle zovem (adresa).",
+"Šta se desilo.",
+"Koliko ljudi treba pomoć.",
+"Ne prekidam dok mi ne kažu."
+],
+"train": "Trening: Znaš li svoju adresu napamet? Napiši je ovde:",
+"p4_t": "Kad zavija sirena",
+"p4_l": "Sirena je kao velika budilica za ceo grad. Po zvuku znaš šta se dešava.",
+"s": [
+[
+"Uuuu-iiii-uuuu (raste i pada, 2 minuta)",
+"Nešto se dešava. Idemo unutra, zatvaramo prozore i palimo radio."
+],
+[
+"Uuuuuuuu dugo ravno (6 minuta)",
+"Preti velika voda. Idemo više, ne u podrum."
+],
+[
+"Uuuu ravno (2 minuta)",
+"Kraj, sad je dobro. Ili proba, svakog drugog petka u 12:00."
+]
+],
+"p4_g": "Igra: Zavijaj kao sirena za „nešto se dešava“. Sad kao „kraj“. Koja je bila duža?",
+"p5_t": "Moj rančić",
+"p5_l": "Kad treba brzo otići, svako ima svoj ranac. I ti! Označi šta već imaš.",
+"b1": [
+"Flaša sa vodom",
+"Nešto za jelo (pločica, dvopek)",
+"Baterijska ili čeona lampa",
+"Topli duks i kapa",
+"Kabanica",
+"Rezervne čarape i majica",
+"Moja kartica sa telefonom roditelja"
+],
+"b2": [
+"Omiljena igračka ili pliš",
+"Knjiga ili bojice",
+"Pištaljka",
+"Vlažne maramice",
+"Četkica za zube",
+"Malo ćebe",
+"Nešto što me smiruje"
+],
+"p5_w": "Pazi: ranac moraš sam da nosiš. Prošetaj sa njim po stanu. Je l' težak? Izbaci šta ne treba.",
+"draw_bag": "Nacrtaj ovde svoj ranac",
+"p6_t": "Naš porodični plan",
+"p6_l": "Popuni zajedno sa roditeljima.",
+"f": [
+"Moje ime:",
+"Moja adresa:",
+"Mamin telefon:",
+"Tatin telefon:",
+"Još neko koga mogu da zovem:"
+],
+"meet": "Kad telefoni ne rade, nalazimo se ovde:",
+"task": "Moj zadatak kod kuće u krizi (npr. dodam baterije, brinem o mački):",
+"secret": "Našu tajnu porodičnu lozinku znam napamet (ne pišem je ovde):",
+"p6_n": "Okači plan na frižider. S vremena na vreme ga zajedno pročitajte.",
+"p7_t": "Kad me je strah",
+"p7_b": "Strah je normalan. Imaju ga i odrasli i vatrogasci. Pomaže da se o njemu priča.",
+"bal_t": "Naduvaj papriku",
+"bal": "Udahni na nos, broj do 4. Stomak se naduva kao paprika. Zadrži, 4. Polako izduvaj na usta, 4. Još 4 puta.",
+"g_t": "Igra 5-4-3-2-1",
+"g": "Nađi 5 stvari koje vidiš. 4 koje možeš da dodirneš. 3 zvuka. 2 mirisa. 1 ukus.",
+"who_t": "Kome mogu da kažem šta osećam?",
+"who": [
+"Mami, tati, baki, učiteljici.",
+"Linka detskej istoty 116 111, besplatno, bilo kada.",
+"IPčko: čet na ipcko.sk ili 0800 500 333."
+],
+"calm": "Nacrtaj ili napiši šta te smiruje:",
+"p8_t": "Kviz i diploma",
+"quiz": [
+"Kad nema svetla, upalim sveću kod zavese. Da / Ne",
+"Broj 112 radi i bez kredita. Da / Ne",
+"Kod velike vode sakrijem se u podrum. Da / Ne",
+"Svoj ranac moram sam da nosim. Da / Ne",
+"Kad me je strah, dobro je to nekome reći. Da / Ne"
+],
+"ans": "Tačno: Ne, Da, Ne, Da, Da.",
+"dip": "DIPLOMA",
+"dip_s": "malog spasioca",
+"dip_g": "dobija",
+"dip_f": "za završenu misiju Buď v chille",
+"date": "Datum:",
+"sign": "Potpis:",
+"know": "znam bez papira",
+"escape": "Nacrtaj naš stan ili kuću i dva puta napolje:",
+"mnemo": "Zapamti: 0 je jezero iz kog vatrogasci uzimaju vodu. 5 je osoba u kolicima kojoj pomaže hitna pomoć. 8 su policijske lisice."
+},
+"adult": {
+"foot": "Priručnik za domaćinstvo",
+"src": "Prema brošuri MV SR „Čo robiť v prípade krízy alebo ozbrojeného konfliktu“ (Šta raditi u slučaju krize ili oružanog sukoba, minv.sk).",
+"cover_s": "Priručnik krizne pripremljenosti za domaćinstvo",
+"cover_n": "Prema preporukama Ministarstva unutrašnjih poslova SR · dopunjeno brojevima tvog domaćinstva",
+"s6_t": "6 koraka u krizi",
+"s6": [
+[
+"Ostani miran",
+"Prati uputstva vlasti i zvanična upozorenja."
+],
+[
+"Obezbedi osnovno",
+"Voda, hrana, lekovi, prva pomoć."
+],
+[
+"Ostani na toplom i bezbedno",
+"Slojevi odeće, porodica u jednoj bezbednoj prostoriji, rezervna toplota, zaključana vrata i prozori."
+],
+[
+"Komuniciraj",
+"TV, radio, internet, opštinski razglas. Budi u kontaktu sa bliskima i komšijama, proveravaj informacije."
+],
+[
+"Planiraj evakuaciju",
+"Znaj rute i zborna mesta, imaj spakovan ranac."
+],
+[
+"Pomozi drugima",
+"Proveri porodicu i komšije."
+]
+],
+"yours": "Tvoje domaćinstvo: {p}. Cilj zaliha {d} dana, voda {w} l dnevno, ukupno {t} l. Energija {k} kcal dnevno. Sadašnja zaliha je dovoljna za {f} dana.",
+"sup_t": "Zalihe kod kuće",
+"water_t": "Voda",
+"water": [
+"3 do 5 litara po osobi dnevno, pri nestanku struje bar 4 l (2 l za piće, 2 l za kuvanje i higijenu).",
+"Misli i na životinje.",
+"Čuvaj u čistim zatvorenim posudama, na hladnom i u mraku. Ako sumnjaš, prokuvaj.",
+"Vodu možeš zamrznuti u PET flašama (ostavi prostora).",
+"Isplaniraj WC i higijenu ako voda ne teče danima."
+],
+"food_t": "Hrana",
+"food": [
+"Kalorična hrana bez kuvanja i hlađenja.",
+"Prvo pojedi hranu iz frižidera, zamrzivač ne otvaraj bez potrebe.",
+"Pri nestanku struje bar 14 dana za celo domaćinstvo."
+],
+"buy_t": "Šta kupiti",
+"buy": [
+"Pirinač, testenina, kus-kus, pahuljice, dvopek, so",
+"Krompir, šargarepa, kupus",
+"Konzerve: paradajz, povrće, voće, gotova jela",
+"Meso i riba u konzervi, leblebije, pasulj, sočivo",
+"Ulje, puter od kikirikija, orašasti plodovi",
+"Džem, med, čokolada, pločice, suvo voće",
+"Čaj, kafa, trajno ili sojino mleko",
+"Za decu: kašice, mleko za bebe",
+"Hrana za životinje"
+],
+"med_t": "Lekovi i dokumenta",
+"med": [
+"Prva pomoć, redovni lekovi, lekovi protiv temperature i bola. Proveravaj rokove, čuvaj van domašaja dece.",
+"Dokumenta i kartica osiguranja, i slikana u telefonu.",
+"Gotovina u sitnijim novčanicama, oko duplo više od uobičajenih nedeljnih troškova.",
+"Važni brojevi na papiru."
+],
+"sh_t": "Sirene i sklonište",
+"how_t": "Kako se skloniti",
+"how": [
+"Opšta opasnost: bezbedno mesto, podrum ili zatvorena prostorija.",
+"Opasnost od vode: više mesto.",
+"Opasna materija: zatvori i zaptij prozore, vrata, ventilaciju."
+],
+"room_t": "Prostorija za sklanjanje",
+"room": [
+"Unutrašnja prostorija u prizemlju ili suterenu.",
+"Zaptij prozore i vrata, isključi ventilaciju.",
+"Kod hemijskog curenja nikad u podrum ni u niski teren."
+],
+"ev_t": "Evakuacija",
+"before": "Pre",
+"before_l": [
+"Znaj evakuacione rute, imaj spakovan ranac.",
+"Prati zvanične stranice, TV i radio.",
+"Dogovorite mesto sastanka i rezervni način kontakta."
+],
+"during": "Tokom",
+"during_l": [
+"Pomozi deci, starijima i osobama sa invaliditetom.",
+"Isključi gas, vodu i struju. Zaključaj.",
+"Kod poplave odnesi dragocenosti što više.",
+"Prati uputstva policije i vatrogasaca, izbegavaj poplavljena i srušena mesta."
+],
+"after": "Posle",
+"after_l": [
+"Prijavi se vlastima.",
+"Vrati se kući tek na poziv.",
+"Slikaj štetu i javi se osiguranju."
+],
+"bag_t": "Prtljag za evakuaciju",
+"bag_lim": "Limit: 25 kg odrasli, 15 kg dete, plus 5 kg ručnog.",
+"bag": [
+"Dokumenta, novac, kartice",
+"Lekovi i medicinska pomagala",
+"Hrana i voda za 2 do 3 dana",
+"Higijena",
+"Baterijska lampa",
+"Ćebe ili vreća za spavanje",
+"Rezervni veš, odeća, obuća, kabanica",
+"Etiketa sa imenom, adresom i telefonom"
+],
+"bag_y": "Za tvoje domaćinstvo: {b} % ranca spakovano. Mesto sastanka:",
+"em_t": "Vanredni događaji",
+"em": [
+[
+"Poplava",
+"Zatvori prozore, isključi struju, vodu i gas. Ne vozi poplavljenim putem. Idi više i zovi 112 sa bezbednog mesta."
+],
+[
+"Klizište",
+"Kod jakih pljuskova pazi na pucanje drveća i pomeranje tla. Skloni se van putanje klizišta i više."
+],
+[
+"Zemljotres",
+"Ostani gde jesi. Uz noseći zid ili ispod stola, dalje od prozora. Ne koristi lift ni vatru."
+],
+[
+"Olujni vetar i sneg",
+"Ostani unutra, osiguraj prozore i slobodne stvari. Ne parkiraj ispod drveća. Ograniči vožnju."
+],
+[
+"Mraz i vrućina",
+"Slojevi odeće, ograniči boravak napolju. Na vrućini hlad, pij vodu, nikad ne ostavljaj decu ni životinje u autu."
+],
+[
+"Požar",
+"Prijavi na 150 ili 112 sa bezbednog mesta. Ako je bezbedno, gasi. Isključi gas i struju, upozori druge."
+],
+[
+"Curenje hemikalija",
+"Brzo napusti mesto, skloni se u zaptivenu prostoriju, isključi ventilaciju i gas, zaštiti disanje. Ne u podrum."
+],
+[
+"Radijaciona nesreća",
+"Unutrašnja prostorija, zatvoreni prozori. Odeću sa polja u kesu, istuširaj se. Evakuacija samo na poziv."
+],
+[
+"Oružani napad",
+"Beži ako možeš, utišaj telefon. Ako ne, sakrij se, zaključaj, drži se dalje od prozora. Zovi 158 ili 112."
+],
+[
+"Sumnjiv predmet",
+"Ne diraj, ne otvaraj. Napusti mesto, operi ruke, zovi 158 ili 112."
+]
+],
+"bo_t": "Nestanak struje",
+"have_t": "Imaj kod kuće",
+"have": [
+"Hrana i piće za bar 14 dana, voda 4 l po osobi dnevno",
+"LED svetiljke, čeona lampa, rezervne baterije",
+"Sveće i upaljač, oprezno",
+"Gasni ili špiritusni rešo, roštilj napolju",
+"Radio na baterije (i auto-radio)",
+"Prva pomoć i lekovi",
+"Gotovina",
+"Higijena: sapun, toalet papir, dezinfekcija, kese",
+"Topla odeća, ćebad, vreće za spavanje",
+"Aparat za gašenje požara"
+],
+"warm_t": "Kako održati toplotu",
+"warm": [
+"Odeća u slojevima.",
+"Svi u jednoj prostoriji, zaptij prozore i vrata, pokrij pod.",
+"Rezervnu toplotu koristi bezbedno i provetravaj.",
+"Pre spavanja ugasi sveće."
+],
+"bo_y": "Za tvoje domaćinstvo: {w} l vode za 14 dana, {k} kcal hrane. Grejanje: {h}.",
+"ct_t": "Kontakti i mentalno zdravlje",
+"ours": "Naši kontakti",
+"c1": "Kontakt 1:",
+"away": "Van grada:",
+"meet": "Sastanak:",
+"hard": "Kad je teško",
+"info_t": "Informacije",
+"info": [
+"Oslanjaj se samo na zvanične izvore, proveri pre deljenja.",
+"minv.sk, shmu.sk, Civilná ochrana & 112 na Fejsbuku.",
+"Sa decom govori jednostavno i mirno, uveri ih da neće biti sama.",
+"Dogovorite porodičnu lozinku protiv prevara sa kloniranim glasom."
+],
+"breath": "Disanje 4-4-4-4: udah 4 s, zadrži 4 s, izdah 4 s, zadrži 4 s. Mirna glava bolje odlučuje.",
+"iodine": "Tablete joda: u okolini nuklearnih elektrana (oko 20 km od Bohunica i Mochovaca) opštine ih dele domaćinstvima. Uzeti samo na poziv vlasti."
+},
+"one": {
+"kg_t": "Čili ti savetuje",
+"kg_s": "Za vrtićance: šta raditi kad se nešto dešava",
+"kg": [
+[
+"Kad nešto zavija ili se ugasi svetlo, idem do odraslog.",
+"circle"
+],
+[
+"Broj za pomoć je 112. Jedan, jedan, dva.",
+"square"
+],
+[
+"Znam svoje ime, adresu i ime mame ili tate.",
+"triangle"
+],
+[
+"Ne idem nikuda sa strancem.",
+"circle"
+],
+[
+"Kad ima dima, idem nisko kod poda i napolje.",
+"square"
+],
+[
+"Kod velike vode ne idem u podrum, nego gore.",
+"triangle"
+],
+[
+"Kad me je strah, naduvam papriku: udah, izdah.",
+"circle"
+],
+[
+"Moja igračka i kartica idu sa mnom.",
+"square"
+]
+],
+"kg_n": "Za vaspitačice i roditelje: prolazite kroz slike sa decom, vežbajte njihova imena, adrese i izlazak iz sobe.",
+"zs_t": "Buď v chille u školi",
+"zs_s": "Za učenike od 6 do 12 godina",
+"zs_nums": "Brojevi za pomoć",
+"zs_sir": "Sirene",
+"zs_sir_l": [
+"Promenljiv ton 2 min: idemo unutra, zatvaramo prozore, slušamo.",
+"Ravan ton 6 min: voda, idemo više.",
+"Ravan ton 2 min: kraj ili proba."
+],
+"zs_do": "U školi radim ovo",
+"zs_do_l": [
+"Slušam učitelja i idem sa razredom.",
+"Ne vraćam se po stvari.",
+"Kod požara izlazim po znakovima, ne liftom.",
+"Na zbornom mestu se javim."
+],
+"zs_bag": "Moj rančić",
+"zs_bag_l": [
+"voda",
+"hrana",
+"lampa",
+"duks",
+"kartica sa telefonom roditelja",
+"igračka"
+],
+"zs_calm": "Kad me je strah",
+"zs_calm_l": [
+"Udahnem do 4, izdahnem do 4.",
+"Kažem to odraslom.",
+"Linka detskej istoty 116 111."
+],
+"zs_card": "Iseci: moja kartica",
+"zs_card_f": [
+"Ime:",
+"Telefon roditelja:",
+"Nalazimo se:"
+],
+"ad_t": "Buď v chille · sažetak na jednoj strani",
+"ad_s": "Krizna pripremljenost domaćinstva prema MV SR",
+"ad_blocks": [
+[
+"Voda",
+"4 l po osobi dnevno (2 l za piće, 2 l za kuvanje i higijenu). Cilj 14 dana. Čuvaj na hladnom i u mraku."
+],
+[
+"Hrana",
+"Trajna hrana bez hlađenja za 14 dana. Rešo i kartuše, otvarač."
+],
+[
+"Lekovi",
+"Prva pomoć, lični lekovi za 14 dana, recepti na papiru."
+],
+[
+"Svetlo i info",
+"Čeona lampa za svakoga, baterije, radio na baterije, pauerbank."
+],
+[
+"Toplota",
+"Jedna topla prostorija, ćebad, vreće za spavanje, zaptivanje prozora. Detektor CO."
+],
+[
+"Novac i dokumenta",
+"Gotovina u sitnijim novčanicama, kopije dokumenata, kontakti na papiru."
+],
+[
+"Ranac",
+"Dokumenta, voda i hrana za 3 dana, lekovi, svetlo, odeća, ćebe. 25 kg odrasli, 15 kg dete."
+],
+[
+"Plan",
+"2 mesta sastanka, kontakt van grada, ventili za vodu i gas, osigurač za struju, porodična lozinka."
+]
+],
+"ad_sir": "Sirene: promenljiv 2 min = skloni se i slušaj · stalan 6 min = voda, idi više · stalan 2 min = kraj.",
+"ad_y": "Tvoje domaćinstvo: voda {w} l dnevno, za {d} dana {t} l, hrana {k} kcal dnevno."
+},
+"fam": {
+"t": "Porodični list",
+"s": "Popunite olovkom, okačite na frižider i kopiju stavite u ranac. Ažurirajte jednom godišnje.",
+"warn": "Nikad ovde ne pišite lozinke, PIN kodove ni cele brojeve platnih kartica.",
+"members": "Članovi domaćinstva",
+"mh": [
+"Ime",
+"Datum rođ.",
+"Krvna gr.",
+"Alergije, lekovi",
+"Mobilni"
+],
+"ins": "Osiguranje",
+"ins_h": [
+"Vrsta",
+"Osiguranje",
+"Broj ugovora / osiguranika",
+"Telefon (štete)"
+],
+"ins_r": [
+"Zdravstveno",
+"Domaćinstvo / nekretnina",
+"Auto (obavezno / kasko)",
+"Životno / od nezgode"
+],
+"util": "Energija i usluge",
+"util_h": [
+"Usluga",
+"Snabdevač",
+"Br. brojila / mernog mesta",
+"Linija za kvarove"
+],
+"util_r": [
+"Struja",
+"Gas",
+"Voda",
+"Internet / mobilni"
+],
+"near": "Komšije i okolina",
+"near_h": [
+"Ime",
+"Stan / kuća",
+"Telefon"
+],
+"imp": "Važni kontakti",
+"imp_r": [
+"Lekar opšte prakse",
+"Pedijatar",
+"Apoteka",
+"Veterinar",
+"Škola / vrtić",
+"Ko uzima decu kad mi ne možemo",
+"Posao (odrasli 1)",
+"Posao (odrasli 2)",
+"Kontakt van regiona",
+"Opština i najbliže sklonište",
+"Upravnik zgrade",
+"Banka (blokiranje kartica)",
+"Mobilni operater"
+],
+"meet": "Mesta sastanka",
+"meet_r": [
+"Kod kuće",
+"Van kraja",
+"Van grada"
+],
+"secret": "Tajna porodična lozinka",
+"secret_s": "Ne pišite lozinku ovde ako list visi na vidljivom mestu. Napišite samo nagoveštaj koji samo vi razumete.",
+"secret_f": "Nagoveštaj za lozinku:",
+"secret_c": "Kontrolno pitanje (rezervno):",
+"misc": "Ostalo",
+"misc_r": [
+"Registracija auta, pomoć na putu",
+"Gde su ventili (voda, gas, osigurač)",
+"Gde su ranac i zalihe",
+"Gde su kopije dokumenata"
+],
+"secret_y": "Imamo dogovorenu porodičnu lozinku:  ☐ da   ☐ ne",
+"upd": "Ažurirano dana:",
+"sign": "Potpis:"
+},
+"wb": {
+"t": "Moja radna sveska",
+"s": "Napravljeno po meri {d}. Štikliraj, dopisuj, nosi sa sobom u kupovinu.",
+"p1": "Moje domaćinstvo",
+"goal": "Cilj: zalihe za {d} dana, voda {w} l dnevno ({t} l ukupno), energija {k} kcal dnevno.",
+"now": "Danas je zaliha dovoljna za {f} dana. Provera: {a}.",
+"noa": "nije popunjena",
+"shop": "Spisak namirnica za kupovinu",
+"nobuy": "U kalkulatoru zaliha nemaš ništa za kupovinu. Dopiši ovde šta želiš da kupiš:",
+"price": "Cena",
+"gear": "Oprema koja nedostaje",
+"nogear": "Oprema je kompletna. Dopiši šta još želiš da dodaš:",
+"bag": "Ranac za evakuaciju",
+"steps": "Moji zadaci iz provere",
+"done": "Gotovo dana",
+"plan": "Dopuni u plan",
+"notes": "Beleške",
+"check": "Provere za celu godinu",
+"months": [
+"Jan",
+"Feb",
+"Mar",
+"Apr",
+"Maj",
+"Jun",
+"Jul",
+"Avg",
+"Sep",
+"Okt",
+"Nov",
+"Dec"
+]
+},
+"news": {
+"h1": "Vesti i arhiva",
+"lead": "Izbor korisnih vesti slovačkih, evropskih i svetskih institucija: upozorenja, nestanci struje, zdravlje, prevare, katastrofe. Izvor uvek otvaraš klikom.",
+"search": "Traži u vestima",
+"all": "Sve",
+"sk": "Slovačka",
+"eu": "Evropa",
+"world": "Svet",
+"src": "Izvori",
+"why": "Zašto",
+"none": "Ništa nije pronađeno.",
+"upd": "Snimak od {d}. Stranica ne može sama da preuzima tuđe sajtove, zato se vesti osvežavaju pri ažuriranju.",
+"fail": "Vesti nisu učitane.",
+"rss": "RSS",
+"web": "Veb",
+"topic": {
+"počasie": "Vreme",
+"zdravie": "Zdravlje",
+"kyber": "Sajber i prevare",
+"civilná ochrana": "Civilna zaštita",
+"katastrofy": "Katastrofe",
+"energia": "Energija"
+},
+"topic_l": "Tema"
+},
+"nomad": {
+"h1": "Oflajn biblioteka: Project NOMAD",
+"lead": "Project NOMAD (Node for Offline Media, Archives, and Data) je besplatan open-source server koji instaliraš na svoj računar. Kad preuzmeš sadržaj, radi bez interneta: oflajn Vikipedija i medicinski priručnici, kursevi, mape i po želji lokalna AI. Upravljaš njime preko pregledača sa bilo kog uređaja u kućnoj mreži. Licenca Apache 2.0, autor Crosstalk Solutions.",
+"repo": "Repozitorijum na GitHubu",
+"guide": "Zvanično uputstvo (EN)",
+"what": "Šta sadrži",
+"w": [
+"Biblioteka informacija (Kiwix): oflajn Vikipedija, medicinski priručnici, e-knjige",
+"AI asistent (Ollama + Qdrant): čet, otpremanje dokumenata, semantička pretraga",
+"Obrazovanje (Kolibri): kursevi Khan Academy sa praćenjem napretka",
+"Oflajn mape (ProtoMaps)",
+"Alati za podatke (CyberChef) i beleške (FlatNotes)",
+"Katalog drugih aplikacija, benčmark, vodič za podešavanje"
+],
+"need": "Šta je potrebno",
+"th": [
+"",
+"Minimum",
+"Za AI"
+],
+"tr": [
+[
+"Procesor",
+"2 GHz, 2 jezgra",
+"Ryzen 7 / Core i7"
+],
+[
+"RAM",
+"4 GB",
+"32 GB"
+],
+[
+"Disk",
+"5 GB (računaj 10 GB)",
+"250 GB SSD"
+],
+[
+"Grafika",
+"nije potrebna",
+"NVIDIA RTX 3060 i bolja"
+]
+],
+"os": "Sistem",
+"os_v": "Ubuntu 26.04 LTS (i 24.04 LTS, Debian 12)",
+"hw": "Zvanično samo x86 PC (stari, gejmerski ili mini PC). Raspberry Pi, ARM, macOS i virtuelne mašine nisu zvanično podržani. Windows: uputstvo zajednice preko WSL2. Internet treba samo za instalaciju i preuzimanje sadržaja. Cela Vikipedija sa slikama i Khan Academy staju na disk od 1 TB.",
+"steps_t": "Instalacija korak po korak",
+"st": [
+[
+"Preuzmi Ubuntu Desktop",
+"Sa ubuntu.com, preporučeno 26.04 LTS (oko 6 GB)."
+],
+[
+"Napravi butabilni USB",
+"Rufus (Windows) ili balenaEtcher. Sadržaj USB-a se briše."
+],
+[
+"Pokreni sa USB-a",
+"Pri startu Delete ili F2, u Boot stavi USB na prvo mesto. Pazi: disk ciljnog PC-a se briše."
+],
+[
+"Instaliraj Ubuntu",
+"Interactive installation, Default apps, označi drajvere za grafiku i Wi-Fi trećih strana, Erase disk and install Ubuntu."
+],
+[
+"Ažuriraj sistem",
+"Otvori Terminal (Ctrl+Alt+T):"
+],
+[
+"Po želji uključi SSH",
+"Za upravljanje sa drugog računara:"
+],
+[
+"Instaliraj NOMAD",
+"Jedna komanda iz README repozitorijuma:"
+],
+[
+"Otvori Command Center",
+"U pregledaču na tom računaru http://localhost:8080, sa drugog uređaja u mreži http://IP-ADRESA:8080."
+],
+[
+"Easy Setup",
+"Izaberi aplikacije (biblioteka, obrazovanje, AI), regione mapa (i par GB), AI modele i obim Vikipedije. Prati pokazatelj prostora na disku i klikni Complete Setup. Preuzimanje može dugo trajati."
+]
+],
+"done": "Gotovo. Sve traje oko sat vremena, sa preuzimanjem. Ako se kod NVIDIA kartice zaglavi logo, izaberi „safe graphics“.",
+"sec": "Bezbednost: NOMAD nema prijavu. Nikad ga ne izlaži internetu. Ako mu mogu pristupiti i drugi ljudi u mreži, autori preporučuju da ispred njega staviš Caddy sa imenom i lozinkom (projectnomad.us/install/caddy).",
+"adm": "Upravljanje serverom",
+"a": [
+"Pokreni",
+"Zaustavi",
+"Ažuriraj Command Center (aplikacije se ažuriraju u interfejsu)",
+"Deinstaliraj (nepovratno)"
+],
+"src": "Izvor: README repozitorijuma Crosstalk-Solutions/project-nomad i zvanično uputstvo na projectnomad.us. Podaci za decembar 2026, pre instalacije proveri aktuelnu verziju."
+},
+"data": {
+"h1": "Rezerva i privatnost",
+"lead": "Sve što popuniš čuva se samo u ovom pregledaču. Nigde se ne šalje, nemamo naloge ni analitiku. Rezervnu kopiju možeš preuzeti ili kopirati i ubaciti na drugom uređaju.",
+"dl": "Preuzmi rezervu (JSON)",
+"cp": "Kopiraj rezervu",
+"reset": "Obriši sve",
+"reset_q": "Zaista obrisati sve podatke u ovom pregledaču? Ne može se vratiti.",
+"reset_ok": "Sve je obrisano.",
+"restore": "Vrati iz rezerve",
+"paste": "Ovde ubaci sadržaj rezerve",
+"imp": "Vrati",
+"file": "Učitaj fajl",
+"big": "Fajl je prevelik za rezervu.",
+"ok": "Rezerva je vraćena.",
+"bad": "Ovo nije važeća rezerva Buď v chille."
+}
+}
