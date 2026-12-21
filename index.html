@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script>var BUILD='20261221c';if(/^(www\.)?vchille\.sk$|^localhost$|^127\.0\.0\.1$|\.github\.io$/.test(location.hostname)){const m=document.createElement('meta');m.httpEquiv='Content-Security-Policy';m.content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";document.head.prepend(m)}</script>
+<script>var BUILD='20261221d';if(/^(www\.)?vchille\.sk$|^localhost$|^127\.0\.0\.1$|\.github\.io$/.test(location.hostname)){const m=document.createElement('meta');m.httpEquiv='Content-Security-Policy';m.content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";document.head.prepend(m)}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='58' fill='%23c8102e'/%3E%3Cpath d='M62 24c17 0 28 12 28 28 0 14-7 22-14 29-6 6-8 12-10 19-2 8-12 12-20 7-4-3-4-8 1-11 6-4 8-9 7-16-1-6-6-10-11-16-5-6-7-12-6-19 2-13 12-21 25-21z' fill='white'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#101418">
@@ -25,7 +25,7 @@
 @font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-400.woff2) format("woff2");font-weight:400 500;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}@font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-700.woff2) format("woff2");font-weight:600 700;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}@font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-800.woff2) format("woff2");font-weight:800 900;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}
 :root{color-scheme:light dark;
 /* Buď v chille – dizajnový systém (jeden zdroj pravdy) */
---red:#c8102e;--yel:#f2b705;--blu:light-dark(#0b4f8a,#3b7fd0);--grn:#2e7d32;--on:#101418;
+--red:#c8102e;--yel:#f2b705;--blu:light-dark(#0b4f8a,#3b7fd0);--blubg:light-dark(#0b4f8a,#2a65a8);--grn:#2e7d32;--on:#101418;
 --bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#f4f2ee);--mut:light-dark(#555,#b5b0a8);--line:light-dark(#101418,#f4f2ee);--soft:light-dark(#f1efea,#1e1e1e);--card:light-dark(#ffffff,#191919);
 --ff:"Atkinson Hyperlegible Next","Golos Text","Noto Sans Devanagari","Noto Sans Georgian","Noto Sans Devanagari","Noto Sans Georgian",system-ui,sans-serif;
 --t1:14px;--t2:16px;--t3:18px;--t4:21px;--t5:28px;--t6:clamp(30px,5.4vw,40px);--t7:clamp(31px,8.4vw,60px);
@@ -38,7 +38,7 @@ h1,h2,h3{line-height:1.15;margin:0 0 .4em;font-weight:800;letter-spacing:0;text-
 a{color:inherit}p{margin:0 0 .8em;max-width:70ch}pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font-family:ui-monospace,Menlo,monospace;font-size:.92em}html{scroll-padding-top:calc(var(--bar) + 16px)}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border:var(--bw) solid var(--line);transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease);background:var(--card);font-weight:700;border-radius:0;text-decoration:none;margin:0 6px 6px 0}.btn.r{background:var(--red);color:#fff;border-color:var(--red)}.btn.y{background:var(--yel);color:var(--on);border-color:var(--yel)}.btn.b{background:var(--blu);color:#fff;border-color:var(--blu)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border:var(--bw) solid var(--line);transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease);background:var(--card);font-weight:700;border-radius:0;text-decoration:none;margin:0 6px 6px 0}.btn.r{background:var(--red);color:#fff;border-color:var(--red)}.btn.y{background:var(--yel);color:var(--on);border-color:var(--yel)}.btn.b{background:var(--blubg);color:#fff;border-color:var(--blubg)}
 @media (hover:hover){.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--line)}}.btn:active{transform:translate(2px,2px);box-shadow:none}.btn.big{font-size:var(--t3);min-height:56px;padding:12px 26px}
 :focus-visible{outline:3px solid var(--blu);outline-offset:2px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -113,7 +113,7 @@ body:has(dialog[open]){overflow:hidden}dialog.sheet::backdrop{background:rgba(0,
 .three{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.three div{border:3px solid #101418;padding:14px;background:#fff;color:#101418}.three b{display:block;font-size:40px;line-height:1}
 .newsl{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:12px}
 .ni{border:3px solid var(--line);padding:14px;background:var(--card);display:flex;flex-direction:column;gap:4px}.ni a{font-weight:700;text-decoration:none}.ni a:hover{text-decoration:underline}.ni small{color:var(--mut)}
-.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border:2px solid var(--line);margin-right:4px}.tag.sk{background:var(--red);color:#fff;border-color:var(--red)}.tag.eu{background:var(--blu);color:#fff;border-color:var(--blu)}.tag.world{background:var(--yel);color:#101418;border-color:var(--yel)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border:2px solid var(--line);margin-right:4px}.tag.sk{background:var(--red);color:#fff;border-color:var(--red)}.tag.eu{background:var(--blubg);color:#fff;border-color:var(--blubg)}.tag.world{background:var(--yel);color:#101418;border-color:var(--yel)}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.art{max-height:280px}.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .note{font-size:14px;color:var(--mut)}
 .pill{display:inline-block;background:var(--ink);color:var(--bg);padding:2px 10px;font-weight:700;font-size:13px}
@@ -189,7 +189,7 @@ footer{border-top:3px solid var(--line);padding:28px 0 40px;margin-top:20px}foot
 <dialog id="dlg"><p id="dlg-t"></p><p><button class="btn r" id="dlg-y" type="button">OK</button> <button class="btn" id="dlg-n" type="button">×</button></p></dialog>
 
 <style>
-/*P{*/.a4{--pi:#1b1f24;--pm:#4a525a;--pr:#6b737b;--pt:#eef1f4;--pa:#c8102e;width:794px;min-height:1123px;background:#fff;color:var(--pi);position:relative;font-family:"Atkinson Hyperlegible Next","Golos Text","Noto Sans Devanagari","Noto Sans Georgian",Arial,sans-serif;font-size:16px;line-height:1.5;letter-spacing:.012em;word-spacing:.06em;text-align:left;hyphens:manual;padding:60px 60px 92px;margin:0 auto 24px;box-shadow:0 0 0 1px #cfd4d9;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+/*P{*/.a4{--soft:#f1efea;color-scheme:light;--pi:#1b1f24;--pm:#4a525a;--pr:#6b737b;--pt:#eef1f4;--pa:#c8102e;width:794px;min-height:1123px;background:#fff;color:var(--pi);position:relative;font-family:"Atkinson Hyperlegible Next","Golos Text","Noto Sans Devanagari","Noto Sans Georgian",Arial,sans-serif;font-size:16px;line-height:1.5;letter-spacing:.012em;word-spacing:.06em;text-align:left;hyphens:manual;padding:60px 60px 92px;margin:0 auto 24px;box-shadow:0 0 0 1px #cfd4d9;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .a4 *{font-style:normal}.a4 .in{overflow-wrap:break-word}
 .a4 h1{font-size:46px;line-height:1.1;font-weight:800;margin:0 0 16px;letter-spacing:0}
 .a4 h2{font-size:30px;line-height:1.2;font-weight:800;margin:0 0 14px;letter-spacing:0}
@@ -847,7 +847,7 @@ new MutationObserver(()=>{groupify(document.querySelector('#g-list'),'g');const 
 let LPICK=null;function openLangs(target){LPICK=target;const d=$('#langd');$('#langd-t').textContent=target==='pdf'?t('print.lang'):t('ui.lang');$('#langq').placeholder=t('ui.lang_search');$('#langq-l').textContent=t('ui.lang_search');$('#langd-x').setAttribute('aria-label',t('ui.close'));$('#langq').value='';fillLangs();d.showModal();$('#langq').focus()}
 function fillLangs(){const q=$('#langq').value.trim().toLowerCase(),cur=LPICK==='pdf'?(PDFLANG||LANG):LANG;$('#langl').innerHTML=LANGS.filter(([c,n,,e])=>!q||(c+' '+n+' '+(e||'')).toLowerCase().includes(q)).map(([c,n])=>`<li><button type="button" data-lang="${c}" lang="${c}" aria-current="${c===cur}"><b>${esc(n)}</b><span>${c.toUpperCase()}</span></button></li>`).join('')||`<li class="note">—</li>`}
 document.addEventListener('input',e=>{if(e.target.id==='langq')fillLangs()});
-document.addEventListener('click',async e=>{if(e.target.closest('#langb')){openLangs('web');return}if(e.target.closest('#langd-x')){$('#langd').close();return}if(e.target.closest('#pdflangb')){openLangs('pdf');return}const b=e.target.closest('[data-lang]');if(!b)return;const c=b.dataset.lang;$('#langd').close();if(LPICK==='pdf'){if(await getPack(c))PDFLANG=c;renderPrint();const x=$('#pdflangb');x&&x.focus()}else{await setLang(c);const x=$('#langb');x&&x.focus()}});
+document.addEventListener('click',async e=>{if(e.target.closest('#langb')){openLangs('web');return}if(e.target.closest('#langd-x')){$('#langd').close();return}if(e.target.closest('#pdflangb')){openLangs('pdf');return}const b=e.target.closest('#langd [data-lang]');if(!b)return;const c=b.dataset.lang;$('#langd').close();if(LPICK==='pdf'){if(await getPack(c))PDFLANG=c;renderPrint();const x=$('#pdflangb');x&&x.focus()}else{await setLang(c);const x=$('#langb');x&&x.focus()}});
 const PACKS={};let PDFLANG=null;async function getPack(c){if(c==='sk')return SK;if(!PACKS[c]){try{PACKS[c]=merge(SK,await fetchJson(`i18n/${c}.json?v=${BUILD}`))}catch(e){return null}}needFont(c);return PACKS[c]}
 function withPdfLang(fn){const c=PDFLANG;if(!c||c===LANG)return fn();const p=c==='sk'?SK:PACKS[c];if(!p)return fn();const o=[L,LANG,LOC];L=p;LANG=c;LOC=(LANGS.find(l=>l[0]===c)||[])[2]||'sk-SK';try{return fn()}finally{[L,LANG,LOC]=o}}
 function zoomBook(){const z=$('#book .bkz');if(!z)return;const w=$('#book').clientWidth,k=Math.min(1,Math.max(.3,w/794));z.style.transform=`scale(${k})`;z.style.transformOrigin='0 0';z.parentElement.style.height=(z.offsetHeight*k)+'px';z.parentElement.style.overflow='hidden'}
@@ -914,7 +914,7 @@ document.addEventListener('click',async e=>{
   case 'f-clear':S.food.buy={};save();renderFood();return;
   case 'aud-reset':if(await ask(t('audit.reset_q'))){S.audit={};save();renderAudit()}return;
   case 'd-reset':S.dec={q:{},d:{}};save();renderDec();return;
-  case 'n-more':NF.n=(NF.n||20)+20;renderNews();return;
+  case 'n-more':{const k=NF.n||20;NF.n=k+20;renderNews();const a=$$('#nlist .ni a')[k];if(a)a.focus();else $('#n-more')?.focus();return}
   case 'c-all':{const all=CARDS.every(c=>S.cards[c]);S.cards={};if(!all)CARDS.forEach(c=>S.cards[c]=true);save();renderCards();return}
   case 'b-start':breath(true);return;case 'b-stop':breath(false);return;
   case 'x-dl':saveFile('bud-v-chille-zaloha.json',JSON.stringify(S,null,1),'application/json');return;
