@@ -1,0 +1,2132 @@
+{
+"meta": {
+"name": "Čeština",
+"code": "cs",
+"review": false
+},
+"views": {
+"domov": "Přehled",
+"domacnost": "Domácnost",
+"audit": "Audit",
+"zasoby": "Zásoby",
+"vybava": "Výbava",
+"batoh": "Batoh",
+"rozhodovac": "Zůstat / odejít",
+"plan": "Plán",
+"karty": "Karty a čísla",
+"dusa": "Duševní pohoda",
+"tlac": "Tisk",
+"archiv": "Zprávy",
+"nomad": "Offline knihovna",
+"data": "Záloha"
+},
+"ui": {
+"skip": "Přeskočit na obsah",
+"home_aria": "Buď v chille, domů",
+"nav_aria": "Hlavní navigace",
+"lang": "Jazyk",
+"less": "Méně",
+"more": "Více",
+"yes": "Ano",
+"cancel": "Zrušit",
+"copy": "Kopírovat",
+"copied": "Zkopírováno",
+"copy_na": "Kopírování není dostupné",
+"file_ready": "Soubor připraven",
+"dl_cancel": "Stahování bylo zrušeno",
+"dl_na": "Stahování tu není dostupné. Použij Kopírovat nebo Zobrazit.",
+"one_person": "Aspoň jedna osoba musí zůstat",
+"pick_card": "Vyber aspoň jednu kartu",
+"answer_first": "Nejdřív odpověz aspoň na jednu otázku",
+"review_note": "Překlad čeká na kontrolu rodilým mluvčím.",
+"feed_lang": "Shrnutí zpráv jsou ve slovenštině.",
+"footer_t": "Nezávislý bezplatný projekt. Nejde o oficiální stránku státu. Pokyny úřadů mají přednost.",
+"footer_mv": "Brožura MV SR",
+"footer_shmu": "Výstrahy SHMÚ",
+"persons": "Osoby: {n}",
+"animals": "Zvířata: {n}",
+"days_goal": "cíl {d} dní",
+"days": "{d} dní",
+"save_fail": "Údaje se v tomto prohlížeči nepodařilo uložit. Stáhni si zálohu.",
+"menu": "Všechny sekce",
+"close": "Zavřít",
+"sos_l": "Tísňová čísla",
+"next": "Další krok",
+"row": "Karty, posouvej do strany",
+"fs": "Větší písmo",
+"print_hint": "V okně tisku vyber Uložit jako PDF."
+},
+"home": {
+"pill": "Celé zdarma · bez registrace · data zůstávají u tebe",
+"h1": "Když na to přijde, buď v chillu.",
+"lead": "Krizová připravenost pro celou domácnost v jednom: audit, kalkulačka zásob, výbava, evakuační batoh, rozhodovač, osobní plán, tiskové karty a brožury. Klidně, krok za krokem.",
+"cta1": "Začít: nastav domácnost",
+"cta2": "Rychlý audit (4 min)",
+"note": "Vychází z doporučení MV SR a civilní ochrany. Pokyny úřadů a záchranných složek mají vždy přednost.",
+"art": "Bauhaus kompozice: červená paprička, žlutý kruh klidu a modrý čtverec, pod nimi SOS v morseovce",
+"state": "Tvůj stav připravenosti",
+"news": "Aktuálně od institucí",
+"news_all": "Všechny zprávy a archiv",
+"news_upd": "Aktualizováno {d}",
+"rule": "Pravidlo tří",
+"r1": [
+"3 min",
+"bez vzduchu"
+],
+"r2": [
+"3 hod",
+"bez tepla v mrazu"
+],
+"r3": [
+"3 dny",
+"bez vody"
+],
+"r4": [
+"3 týd.",
+"bez jídla"
+],
+"rule_p": "Proto jde nejdřív bezpečí a teplo, pak voda a až potom jídlo.",
+"sirens": "Když zazní siréna",
+"t_hh": "Domácnost",
+"t_audit": "Audit",
+"t_audit_s": "Připravenost {p} %, {a}/{t} odpovědí",
+"t_audit_0": "Zatím nevyplněný",
+"t_food": "Zásoby",
+"t_food_s": "Vystačí na {f} z {d} dní",
+"t_gear": "Výbava",
+"t_gear_s": "{p} % kompletní",
+"t_bag": "Batoh",
+"t_bag_s": "{p} % sbaleno",
+"t_plan": "Plán",
+"t_plan_s": "{p} % vyplněno",
+"t_dec": "Zůstat / odejít",
+"t_dec_s": "Rozhodovač pro případ krize",
+"t_mind": "Duševní pohoda",
+"t_mind_s": "Dýchání, uzemnění, linky pomoci",
+"t_print": "Tisk",
+"t_print_s": "Brožury, A4 shrnutí, rodinný list, sešit",
+"lead2": "Za pár minut zjistíš, jak je na tom tvoje domácnost, a odneseš si konkrétní seznam, co koupit a co sbalit.",
+"cta_go": "Začni za 3 minuty",
+"cta_cont": "Pokračuj: {s}",
+"cta_done": "Vytiskni si své materiály",
+"trust": "Zdarma, bez registrace. Údaje zůstávají jen v tvém prohlížeči.",
+"j_title": "Tvoje cesta ve 3 krocích",
+"j1": "Domácnost",
+"j2": "Audit",
+"j3": "Zásoby",
+"j1_s0": "Začni tady, zabere to minutu",
+"j2_s": "{a} z {t} otázek",
+"j2_s0": "20 otázek, asi 4 minuty",
+"j3_s": "Vystačí na {f} z {d} dní",
+"done": "Hotovo",
+"more_t": "Další nástroje",
+"src_open": "Otevřít zdroj"
+},
+"hh": {
+"h1": "Tvoje domácnost",
+"lead": "Nastavíš jednou a používají to všechny nástroje: zásoby, výbava, batoh, plán i tiskoviny.",
+"who": "Kdo u vás žije",
+"home": "Bydlení a podmínky",
+"living": "Bydlení",
+"flat": "Byt",
+"house": "Dům",
+"heat": "Topení",
+"days": "Na kolik dní se chystáš",
+"days_s": "MV SR při výpadku proudu doporučuje aspoň 14 dní",
+"days_own": "Vlastní počet dní",
+"med": "Někdo používá zdravotní přístroj na elektřinu",
+"note": "Vaření, stravu a zátěž nastavíš v kalkulačce zásob.",
+"done_btn": "Hotovo, pokračuj na audit"
+},
+"people": [
+[
+"Dospělí",
+"18 – 64 let"
+],
+[
+"Senioři",
+"65 a více"
+],
+[
+"Teenageři",
+"11 – 17 let"
+],
+[
+"Děti",
+"4 – 10 let"
+],
+[
+"Malé děti",
+"1 – 3 roky"
+],
+[
+"Miminka",
+"do 1 roku, mléko a výživa zvlášť"
+],
+[
+"Psi",
+"krmivo a voda"
+],
+[
+"Kočky",
+"krmivo a voda"
+]
+],
+"heat": {
+"plyn": "Plynový kotel",
+"elektrina": "Elektrické",
+"tuhe": "Tuhé palivo, krb, kamna",
+"cent": "Centrální (CZT)",
+"tc": "Tepelné čerpadlo"
+},
+"audit": {
+"h1": "Osobní audit připravenosti",
+"lead": "Rychlý audit má 20 klíčových otázek, plný 39. Oba jsou zdarma a odpovědi se přenášejí. Každou otázku můžeš přeskočit.",
+"quick": "Rychlý (20)",
+"full": "Plný (39)",
+"reset": "Smazat odpovědi",
+"reset_q": "Smazat všechny odpovědi v auditu?",
+"result": "Vyhodnocení",
+"back": "Zpět",
+"next": "Dál",
+"eval": "Vyhodnotit",
+"ready": "Připravenost",
+"vuln": "Zranitelnost",
+"vuln_n": "Čím nižší, tím lepší. Počítá zdraví, bydlení, mobilitu a lidi kolem.",
+"answers": "{a} z {t} odpovědí",
+"areas": "Oblasti",
+"risks": "Kombinace rizik",
+"first": "Co udělat nejdřív",
+"noweak": "V zodpovězených oblastech nemáš slabé místo. Udržuj zásoby a pravidelně je kontroluj.",
+"sl": "Zůstat, nebo odejít",
+"open_dec": "Otevřít rozhodovač",
+"open_plan": "Podívat se na osobní plán",
+"lv": [
+"Zranitelný",
+"Začátečník",
+"Na cestě",
+"Dobře připravený"
+],
+"hint_stay": "Při vážné krizi máš dobré předpoklady zůstat doma, dokud úřady nevyhlásí evakuaci.",
+"hint_leave": "Při delší krizi budeš pravděpodobně muset odejít dřív. Připrav si batoh a místo, kam půjdeš.",
+"hint_mid": "Zůstat doma zvládneš několik dní. Posil zásoby vody a tepla a měj batoh připravený."
+},
+"areas": {
+"zd": "Zdraví",
+"fy": "Kondice",
+"ps": "Psychika",
+"zr": "Dovednosti",
+"by": "Bydlení",
+"sl": "Služby",
+"za": "Zásoby",
+"pl": "Plán",
+"fi": "Finance",
+"do": "Doprava",
+"lu": "Lidé kolem"
+},
+"yn": [
+"Ano",
+"Částečně",
+"Ne"
+],
+"aq": {
+"zd1": [
+"Užíváš pravidelně léky? Pokud ano, máš zásobu?",
+[
+"Neužívám",
+"Ano, na 2+ týdny",
+"Ano, jen na pár dní"
+],
+"Domluv se s lékařem na zásobě léků aspoň na 14 dní a měj recepty na papíře."
+],
+"zd2": [
+"Potřebuje někdo v domácnosti přístroj na elektřinu (kyslík, dialýza, odsávačka)?",
+[
+"Ne",
+"Ano, se záložním zdrojem",
+"Ano, bez zálohy"
+],
+"Zajisti záložní zdroj (UPS, nabitá baterie, elektrocentrála) a nahlas se dodavateli elektřiny jako citlivý odběratel."
+],
+"zd3": [
+"Absolvoval jsi kurz první pomoci za posledních 5 let?",
+[
+"Ano",
+"Kdysi dávno",
+"Ne"
+],
+"Přihlas se na kurz první pomoci (Červený kříž, autoškoly, zaměstnavatel)."
+],
+"zd4": [
+"Máš doplněnou lékárničku s platnými léky?",
+null,
+"Zkontroluj lékárničku a data spotřeby, doplň obvazy, dezinfekci, léky na horečku a bolest."
+],
+"zd5": [
+"Má někdo v domácnosti omezený pohyb?",
+[
+"Ne",
+"Ano, máme plán",
+"Ano, bez plánu"
+],
+"Naplánuj, kdo a jak pomůže při odchodu, a domluv pomoc se sousedy."
+],
+"fy1": [
+"Zvládneš ujít 10 km s 10kg batohem?",
+[
+"Ano",
+"S námahou",
+"Ne"
+],
+"Počítej s autem nebo odvozem a odlehči batoh. Pravidelná chůze pomáhá."
+],
+"fy2": [
+"Doneseš 20 litrů vody k sobě domů?",
+null,
+"Měj menší nádoby (5 l), které uneseš, nebo domluvenou pomoc."
+],
+"ps1": [
+"Jak reaguješ ve stresu?",
+[
+"Zachovám klid",
+"Chvíli panikařím, pak jednám",
+"Zamrznu"
+],
+"Vyzkoušej dýchání 4-4-4-4 v sekci Duševní pohoda a měj sepsaný plán, abys nemusel přemýšlet."
+],
+"ps2": [
+"Umíš se uklidnit dechem nebo jinou technikou?",
+null,
+"Nauč se jednu techniku uklidnění dřív, než ji budeš potřebovat."
+],
+"ps3": [
+"Máš s kým mluvit, když je těžko?",
+null,
+"Ulož si slovenské linky pomoci (IPčko 0800 500 333, Nezábudka 0800 800 566)."
+],
+"zr1": [
+"Umíš uzavřít vodu, plyn a elektřinu v bytě či domě?",
+null,
+"Najdi hlavní uzávěry, označ je štítky a ukaž je celé domácnosti."
+],
+"zr2": [
+"Umíš upravit vodu na pitnou (převaření, tablety, filtr)?",
+null,
+"Převař vodu aspoň 1 minutu, nebo měj tablety či filtr na úpravu vody."
+],
+"zr3": [
+"Umíš bezpečně vařit a svítit bez elektřiny?",
+null,
+"Měj plynový vařič s kartušemi, svítidla na baterie a vždy větrej."
+],
+"zr4": [
+"Znáš varovné signály sirén?",
+null,
+"Podívej se na sirény v sekci Karty a čísla a vytiskni kartu na lednici."
+],
+"by1": [
+"Jaké je riziko povodně ve tvé lokalitě?",
+[
+"Nízké",
+"Nevím",
+"Vysoké"
+],
+"Ověř si mapy povodňového ohrožení a měj plán odchodu na vyšší místo."
+],
+"by2": [
+"Vytopíš domov bez elektřiny?",
+[
+"Ano (krb, kamna)",
+"Částečně",
+"Ne"
+],
+"Připrav jednu teplou místnost: deky, spacáky, utěsnění oken, bezpečný náhradní zdroj tepla."
+],
+"by3": [
+"Kde bydlíš?",
+[
+"Dům nebo přízemí",
+"Do 4. patra",
+"Výš, závislý na výtahu"
+],
+"Ve vysokém patře měj zásoby vody nahoře a domluvenou pomoc s nošením."
+],
+"by4": [
+"Máš detektor kouře (a CO, pokud topíš plynem či tuhým palivem)?",
+null,
+"Kup detektor kouře a CO. Stojí pár eur a zachraňuje životy."
+],
+"by5": [
+"Bydlíš blízko chemického podniku, jaderné elektrárny nebo silnice s nebezpečným nákladem?",
+[
+"Ne",
+"Nevím",
+"Ano"
+],
+"Zjisti na obecním úřadě, jaká rizika hrozí a jak vás budou varovat."
+],
+"sl1": [
+"Je lékárna a lékař dostupný pěšky?",
+null,
+"Zjisti nejbližší lékárnu a pohotovost dostupnou pěšky."
+],
+"sl2": [
+"Víš, kde je v obci evakuační místo nebo úkryt?",
+null,
+"Zeptej se na obecním úřadě na evakuační místa a úkryty."
+],
+"za1": [
+"Na kolik dní máš jídlo, které se nemusí chladit?",
+[
+"14 a více",
+"7 – 13",
+"3 – 6",
+"Méně"
+],
+"Sestav zásobu jídla aspoň na 14 dní v kalkulačce zásob."
+],
+"za2": [
+"Kolik máš pitné vody?",
+[
+"4 l/os./den na 7+ dní",
+"Na 3 dny",
+"Skoro nic"
+],
+"Ulož vodu 4 l na osobu a den. Začni na 3 dny, pak 14."
+],
+"za3": [
+"Umíš vařit bez elektřiny?",
+null,
+"Kup plynový vařič a kartuše, nebo líh či grilování venku."
+],
+"za4": [
+"Máš světlo a náhradní baterie?",
+null,
+"Čelovka pro každého a sada baterií."
+],
+"za5": [
+"Máš rádio na baterie nebo kličku?",
+null,
+"Rádio na baterie je nejspolehlivější zdroj informací při výpadku."
+],
+"za6": [
+"Máš sbalený evakuační batoh?",
+null,
+"Sbal batoh podle seznamu v sekci Batoh."
+],
+"pl1": [
+"Máte domluvené místo setkání, když nefunguje telefon?",
+null,
+"Domluvte dvě místa: blízko domu a mimo čtvrť. Zapiš je do plánu."
+],
+"pl2": [
+"Máš důležité kontakty na papíře?",
+null,
+"Vyplň rodinný list v sekci Tisk a měj ho na lednici i v batohu."
+],
+"pl3": [
+"Máš kopie dokladů (OP, pas, pojištění) a fotky v mobilu?",
+null,
+"Vyfoť doklady a ulož kopie do nepromokavého obalu."
+],
+"pl4": [
+"Víš, kam půjdete, když bude třeba odejít?",
+null,
+"Domluv se s rodinou nebo přáteli mimo město, že k nim můžete přijet."
+],
+"fi1": [
+"Máš hotovost v menších bankovkách?",
+[
+"Ano, aspoň na 2 týdny",
+"Trochu",
+"Ne"
+],
+"Měj hotovost asi na dvojnásobek běžných týdenních výdajů, v menších bankovkách."
+],
+"fi2": [
+"Máš finanční rezervu na 3 měsíce?",
+null,
+"Postupně si vytvářej rezervu. Pomůže i malá částka pravidelně."
+],
+"do1": [
+"Máš auto nebo jistý odvoz?",
+[
+"Ano, vlastní",
+"Umím si zařídit",
+"Ne"
+],
+"Domluv si odvoz se sousedy nebo rodinou a zjisti evakuační spoje obce."
+],
+"do2": [
+"Tankuješ, když je nádrž v polovině?",
+[
+"Vždy",
+"Někdy",
+"Nesleduji"
+],
+"Nenechávej nádrž pod polovinou. Při krizi se na pumpách stojí fronty."
+],
+"lu1": [
+"Žiješ sám nebo sama?",
+[
+"Ne",
+"Ano, ale mám blízko lidi",
+"Ano, bez blízkých"
+],
+"Domluv se se sousedem nebo známým na vzájemné kontrole při krizi."
+],
+"lu2": [
+"Staráš se o někoho (děti, seniory, zvíře)?",
+[
+"Ne",
+"Ano, s plánem",
+"Ano, bez plánu"
+],
+"Zahrň potřeby dětí, seniorů i zvířat do plánu a batohu."
+],
+"lu3": [
+"Znáš sousedy, na které se můžeš obrátit?",
+null,
+"Vyměň si telefon aspoň se dvěma sousedy."
+],
+"lu4": [
+"Máte rodinné heslo proti podvodům s klonovaným hlasem?",
+null,
+"Domluvte si tajné rodinné slovo. Když někdo volá v nouzi a chce peníze, zeptejte se na něj."
+]
+},
+"risks": {
+"med": "Zdravotní přístroj na elektřinu bez záložního zdroje. Při výpadku je to největší riziko domácnosti.",
+"alone": "Žiješ sám a máš omezenou mobilitu. Domluv si pravidelnou kontrolu se sousedem.",
+"flood": "Vysoké riziko povodně a žádná doprava. Zjisti evakuační spoje a domluv si odvoz předem.",
+"heat": "Topení závisí na elektřině a nemáš náhradní teplo. V zimě může být domov neobyvatelný během pár dní.",
+"water": "Skoro žádná zásoba vody. Voda je důležitější než jídlo.",
+"cash": "Málo hotovosti a krátká zásoba jídla. Při výpadku nefungují karty ani bankomaty.",
+"floor": "Vysoké patro bez výtahu při výpadku a vodu těžko uneseš. Měj zásobu vody nahoře.",
+"care": "Staráš se o někoho bez plánu. Jejich potřeby (léky, pleny, krmivo) zahrň do zásob a batohu."
+},
+"food": {
+"h1": "Kalkulačka zásob",
+"lead": "Přepočet energie, bílkovin a vody podle toho, kdo u vás žije a na kolik dní se chystáš. Voda se počítá 4 litry na osobu a den (2 l pití, 2 l vaření a hygiena), jak doporučuje MV SR pro výpadek elektřiny. Vzorová zásoba i celý katalog jsou zdarma.",
+"cook": "Vaření",
+"c_var": "Můžu vařit",
+"c_voda": "Jen horká voda",
+"c_nie": "Bez vaření",
+"diet": "Strava",
+"d_all": "Všechno",
+"d_veg": "Vegetariánská",
+"d_vegan": "Veganská",
+"cold": "Chlad nebo fyzická práce (+15 % energie)",
+"hh": "Domácnost: {n} os., {d} dní.",
+"change": "Změnit",
+"have": "1. Co mám doma",
+"buy": "2. Co dokoupit",
+"auto": "Doplnit vzorovou zásobou",
+"clear": "Vyprázdnit nákup",
+"auto_ok": "Nákup dopočítán podle domácnosti",
+"hint_have": "Zapiš balení, která už máš doma. Počítají se do bilance a do nákupu se nedostanou.",
+"hint_buy": "Přidej, co chceš koupit, nebo nech vzorovou zásobu dopočítat chybějící množství. Vpravo najdeš nákupní seznam.",
+"kcal": "kcal",
+"prot": "g bílkovin",
+"l": "l",
+"mismatch": "nesedí k nastavení",
+"remind": "Nezapomeň: sůl, koření, otvírák na konzervy{b}{p}. Nutriční hodnoty jsou orientační, přesné najdeš na obalu.",
+"remind_b": ", kojenecké mléko a výživa",
+"remind_p": ", krmivo pro zvířata",
+"lasts": "Zásoba vystačí na",
+"goal": "cíl {d} dní · {k} kcal a {w} l denně",
+"energy": "Energie",
+"protein": "Bílkoviny",
+"water": "Voda",
+"of": "{v} z {n} {u}",
+"miss": "chybí {m} {u}",
+"shop": "Nákupní seznam",
+"empty": "Zatím prázdný.",
+"athome": "Z toho doma: {k} kcal, {w} l vody",
+"shop_t": "Nákupní seznam (Buď v chille)",
+"auto_partial": "Domácnost je velmi velká, vzorová zásoba pokryla jen část. Doplň zbytek ručně.",
+"lead_s": "Zjisti, na kolik dní ti vystačí jídlo a voda a co je třeba dokoupit.",
+"how": "Jak počítáme"
+},
+"foodg": {
+"w": "Voda",
+"b": "Bílkoviny: maso, ryby, luštěniny",
+"m": "Mléčné a rostlinné nápoje",
+"s": "Přílohy a obiloviny",
+"t": "Tuky, ořechy, pomazánky",
+"o": "Zelenina a ovoce",
+"k": "Energie a sladké"
+},
+"fi": {
+"voda6": [
+"Balená voda 6 × 1,5 l",
+"balík 9 l"
+],
+"voda5": [
+"Voda v kanystru 5 l",
+"kanystr 5 l"
+],
+"tuna": [
+"Tuňák ve vlastní šťávě",
+"konzerva 160 g"
+],
+"sard": [
+"Sardinky v oleji",
+"konzerva 125 g"
+],
+"mak": [
+"Makrela v rajčatové omáčce",
+"konzerva 170 g"
+],
+"lanc": [
+"Masová konzerva (lančmít)",
+"konzerva 300 g"
+],
+"past": [
+"Paštika",
+"100 g"
+],
+"gul": [
+"Hotové jídlo s masem",
+"konzerva 400 g"
+],
+"cicer": [
+"Cizrna v konzervě",
+"konzerva 400 g"
+],
+"faz": [
+"Červené fazole v konzervě",
+"konzerva 400 g"
+],
+"fazp": [
+"Fazole v rajčatové omáčce",
+"konzerva 420 g"
+],
+"sos": [
+"Čočka sušená",
+"500 g"
+],
+"syr": [
+"Tavený nebo trvanlivý sýr",
+"200 g"
+],
+"mlt": [
+"Trvanlivé mléko 1,5 %",
+"1 l"
+],
+"mls": [
+"Sušené mléko",
+"400 g"
+],
+"soj": [
+"Trvanlivý sójový nápoj",
+"1 l"
+],
+"ryza": [
+"Rýže",
+"1 kg"
+],
+"cest": [
+"Těstoviny",
+"500 g"
+],
+"kus": [
+"Kuskus",
+"500 g"
+],
+"zem": [
+"Instantní bramborová kaše",
+"4 porce 160 g"
+],
+"vloc": [
+"Ovesné vločky",
+"500 g"
+],
+"knac": [
+"Knäckebrot, suchary",
+"250 g"
+],
+"susb": [
+"Sušenky, krekry",
+"250 g"
+],
+"torti": [
+"Tortilly",
+"6 ks 370 g"
+],
+"inst": [
+"Instantní nudle",
+"70 g"
+],
+"pol": [
+"Polévka v sáčku",
+"sáček na 4 talíře"
+],
+"arm": [
+"Arašídové máslo",
+"350 g"
+],
+"orech": [
+"Ořechy, semínka",
+"200 g"
+],
+"olej": [
+"Olej",
+"1 l"
+],
+"pesto": [
+"Pesto, sušená rajčata v oleji",
+"190 g"
+],
+"kuk": [
+"Kukuřice, hrášek v konzervě",
+"konzerva 340 g"
+],
+"parad": [
+"Rajčata v konzervě",
+"konzerva 400 g"
+],
+"komp": [
+"Ovocný kompot",
+"sklenice 410 g"
+],
+"suso": [
+"Sušené ovoce",
+"200 g"
+],
+"zelz": [
+"Brambory, mrkev, zelí",
+"2 kg"
+],
+"dzem": [
+"Džem",
+"340 g"
+],
+"med": [
+"Med",
+"500 g"
+],
+"cok": [
+"Čokoláda",
+"100 g"
+],
+"tyc": [
+"Proteinové nebo müsli tyčinky",
+"5 × 40 g"
+],
+"cukor": [
+"Cukr",
+"1 kg"
+],
+"kakao": [
+"Instantní kakao, čaj, káva",
+"balení"
+]
+},
+"gear": {
+"h1": "Výbava domácnosti",
+"lead": "Seznam se přizpůsobí bydlení, topení a lidem v domácnosti. U každé věci zapiš, kolik máš. Potraviny a vodu řeší kalkulačka zásob.",
+"A": "Základ",
+"B": "Doporučená",
+"C": "Rozšířená",
+"tA": "základ",
+"tB": "doporučené",
+"tC": "rozšířené",
+"need": "Potřeba {q}",
+"enough": "máš dost",
+"missing": "chybí {m}",
+"of": "{a} z {b}",
+"tasks": "Úkoly, které se nekupují",
+"t": [
+"Najdi a označ hlavní uzávěry vody, plynu a elektřiny.",
+"Zapiš kontakty na papír a domluv místo setkání.",
+"Jednou za půl roku zkontroluj data spotřeby a baterie.",
+"Domluv se se sousedy na vzájemné pomoci."
+],
+"ready": "Připravenost výbavy",
+"buy": "Co ještě koupit ({n})",
+"all": "Všechno máš.",
+"copy_t": "Výbava ke koupi"
+},
+"gcat": {
+"en": "Světlo a energie",
+"ht": "Vaření a teplo",
+"wa": "Voda a hygiena",
+"fi": "Požár a bezpečnost",
+"to": "Nářadí",
+"do": "Doklady a peníze",
+"ch": "Děti",
+"pe": "Zvířata"
+},
+"gi": {
+"g-cel": "Čelovka nebo baterka",
+"g-bat": "Náhradní baterie (sady)",
+"g-rad": "Rádio na baterie nebo kličku",
+"g-pb": "Powerbanka (aspoň 10 000 mAh)",
+"g-svi": "Svíčky a zápalky nebo zapalovač",
+"g-ups": "Záložní zdroj pro zdravotní přístroj (UPS, baterie, elektrocentrála)",
+"g-cen": "Elektrocentrála nebo solární stanice",
+"g-var": "Plynový vařič",
+"g-kar": "Plynové kartuše",
+"g-dek": "Deka nebo spací pytel",
+"g-ter": "Teplé oblečení, čepice, rukavice",
+"g-tes": "Izolační fólie nebo páska na utěsnění oken",
+"g-dre": "Zásoba dřeva nebo paliva na 2 týdny",
+"g-nah": "Náhradní zdroj tepla vhodný do interiéru",
+"g-kan": "Prázdný kanystr 10 – 20 l na donášku vody",
+"g-tab": "Tablety nebo filtr na úpravu vody",
+"g-wc": "Pytle do WC a absorpční posyp",
+"g-tp": "Toaletní papír (role)",
+"g-obr": "Vlhčené ubrousky a dezinfekce na ruce",
+"g-vre": "Pytle na odpad",
+"g-myd": "Mýdlo, zubní kartáček a pasta, hygienické potřeby",
+"g-has": "Hasicí přístroj",
+"g-hd": "Hasicí deka",
+"g-dym": "Detektor kouře",
+"g-co": "Detektor CO",
+"g-lek": "Lékárnička",
+"g-lie": "Léky na horečku a bolest, osobní léky na 14 dní",
+"g-mul": "Multifunkční nůž nebo kleště",
+"g-pas": "Lepicí páska a provázek",
+"g-ruk": "Pracovní rukavice",
+"g-lop": "Lopata a sekera nebo pila",
+"g-vre2": "Pytle na písek",
+"g-hot": "Hotovost v menších bankovkách",
+"g-kop": "Kopie dokladů v nepromokavém obalu",
+"g-kon": "Kontakty na papíře (rodinný list)",
+"g-map": "Papírová mapa okolí",
+"g-ple": "Pleny (kusy)",
+"g-dov": "Kojenecká výživa a láhev",
+"g-hra": "Hry, knihy, pastelky bez elektřiny",
+"g-kr": "Krmivo na celé období",
+"g-pr": "Přepravka, vodítko, náhubek, miska, očkovací průkaz"
+},
+"bag": {
+"h1": "Evakuační batoh",
+"lead": "Odškrtni, co už máš sbalené. Množství se přepočítají podle domácnosti. Při organizované evakuaci platí limit 25 kg na dospělého, 15 kg na dítě a 5 kg příručního zavazadla. Zavazadla označ jménem, adresou a telefonem.",
+"packed": "Sbaleno",
+"of": "{a} z {b}",
+"limit": "Limit při organizované evakuaci",
+"limit_s": "{a} × 25 kg + {k} × 15 kg, plus 5 kg příručního zavazadla na osobu",
+"copy_t": "Evakuační batoh",
+"shelter": "Úkrytové zavazadlo (když je třeba jít do krytu) je menší: do 15 kg dospělý, do 10 kg dítě, jídlo na 3 dny."
+},
+"bgrp": {
+"do": "Doklady a peníze",
+"fo": "Jídlo a voda",
+"he": "Zdraví",
+"li": "Světlo a komunikace",
+"cl": "Oblečení a spánek",
+"to": "Nástroje",
+"ch": "Děti",
+"pe": "Zvířata"
+},
+"bi": {
+"b-dok": [
+"Doklady",
+"OP, pas, kartička pojištěnce, rodné listy dětí"
+],
+"b-kop": [
+"Kopie dokladů",
+"v nepromokavém obalu, i fotky v mobilu"
+],
+"b-hot": [
+"Hotovost",
+"menší bankovky a mince"
+],
+"b-kar": [
+"Platební karta a náhradní karta",
+""
+],
+"b-kon": [
+"Rodinný list s kontakty",
+""
+],
+"b-voda": [
+"Pitná voda",
+"{w} l na 3 dny (2 l na osobu a den)"
+],
+"b-jed": [
+"Jídlo na 72 hodin",
+"pro {n} os.: tyčinky, konzervy, sušené jídlo"
+],
+"b-otv": [
+"Otvírák, příbor, hrnek",
+""
+],
+"b-fil": [
+"Filtr nebo tablety na vodu",
+""
+],
+"b-lie": [
+"Osobní léky na 7 dní a recepty",
+""
+],
+"b-lek": [
+"Malá lékárnička",
+"náplasti, obvaz, dezinfekce, léky na bolest"
+],
+"b-hyg": [
+"Hygiena",
+"zubní kartáček, mýdlo, toaletní papír, vložky"
+],
+"b-ruk": [
+"Roušky a vlhčené ubrousky",
+""
+],
+"b-cel": [
+"Čelovka a baterie",
+"{n} ks, pro každého jedna"
+],
+"b-pb": [
+"Nabitá powerbanka a kabely",
+""
+],
+"b-rad": [
+"Malé rádio na baterie",
+""
+],
+"b-pis": [
+"Píšťalka",
+""
+],
+"b-obl": [
+"Náhradní oblečení a spodní prádlo",
+"pro {n} os."
+],
+"b-tep": [
+"Teplá vrstva, čepice, rukavice",
+""
+],
+"b-pla": [
+"Pláštěnka",
+""
+],
+"b-obu": [
+"Pevná obuv",
+""
+],
+"b-spa": [
+"Deka nebo spací pytel",
+"{n} ks"
+],
+"b-fol": [
+"Izotermická fólie",
+""
+],
+"b-noz": [
+"Nůž nebo multitool",
+""
+],
+"b-pas": [
+"Lepicí páska, provázek",
+""
+],
+"b-zap": [
+"Zápalky nebo zapalovač",
+""
+],
+"b-vre": [
+"Pytle na odpad",
+""
+],
+"b-pap": [
+"Papír a tužka",
+""
+],
+"b-stit": [
+"Štítek se jménem, adresou a telefonem na zavazadle",
+""
+],
+"b-ple": [
+"Pleny, výživa, láhev",
+"na 3 dny"
+],
+"b-hrc": [
+"Oblíbená hračka a kartička s kontaktem rodiče",
+""
+],
+"b-kr": [
+"Krmivo, miska, vodítko, přepravka, průkaz",
+""
+]
+},
+"dec": {
+"h1": "Zůstat, nebo odejít?",
+"lead": "Rychlý režim: ťukni na všechno, co právě platí. Podrobný režim: ohodnoť situaci na škále 1 až 5. Oba jsou zdarma.",
+"quick": "Rychlé rozhodnutí",
+"det": "Podrobné hodnocení",
+"reset": "Smazat",
+"red": "Co se děje právě teď",
+"org": "Co dochází nebo nefunguje",
+"grn": "Co máš k dispozici",
+"scale": "1 = velmi špatně, 5 = výborně.",
+"result": "Výsledek",
+"start": "Začni označovat",
+"start_s": "Výsledek se zobrazí tady a mění se s každou odpovědí.",
+"foot": "Tísňové volání 112 · hasiči 150 · záchranka 155 · policie 158 (slovenská čísla). Pokyny úřadů mají vždy přednost.",
+"v": {
+"fire": [
+"Odejdi z budovy hned",
+"Požár nebo poškozená budova mají přednost. Opusť budovu, venku se drž mimo nebezpečí a volej 112."
+],
+"mixed": [
+"Řiď se pokyny úřadů",
+"Situace je smíšená. Pokud úřady vyhlásily evakuaci, odejdi určenou trasou. Jinak zůstaň v úkrytu a sleduj rádio."
+],
+"leave": [
+"Odejdi teď",
+"Jde o přímé ohrožení. Vezmi batoh, doklady a léky, vypni plyn, vodu a elektřinu, zamkni a jdi určenou trasou nebo na vyšší místo."
+],
+"shelter": [
+"Zůstaň a ukryj se",
+"Zůstaň uvnitř, zavři a utěsni okna a dveře, vypni větrání a sleduj rádio. Při chemickém úniku ne ve sklepě."
+],
+"go": [
+"Připrav se odejít",
+"Doma je situace neudržitelná a máš kam jít. Odejdi včas, dokud jsou cesty průjezdné, a dej vědět blízkým."
+],
+"help": [
+"Hledej pomoc",
+"Doma to dlouho nezvládneš, ale nemáš kam jít. Kontaktuj obec, sousedy a rodinu a zjisti evakuační střediska."
+],
+"ready": [
+"Zůstaň, ale buď připravený",
+"Zatím zůstaň. Sbal batoh, natankuj a sleduj vývoj. Stanov si hranici, kdy odejdeš."
+],
+"stay": [
+"Zůstaň doma",
+"Máš dobré podmínky zůstat. Šetři zásoby, sleduj ověřené informace a pomoz sousedům."
+]
+},
+"det_stay": "Podmínky doma hodnotíš na {s} z 5. Zůstat je bezpečnější než cestovat, dokud se nezmění.",
+"det_go": "Doma {s} z 5, odchod {g} z 5. Odchod vypadá jako lepší volba, dokud jsou cesty průjezdné.",
+"det_help": "Doma {s} z 5, ale odchod je těžký ({g}). Kontaktuj obec a sousedy, řeš nejslabší místo.",
+"det_mid": "Podmínky jsou hraniční. Sbal batoh a sleduj vývoj.",
+"na": "neohodnoceno"
+},
+"dq": {
+"r1": "Vyhlášená evakuace",
+"r2": "Požár nebo kouř v budově",
+"r3": "Poškozená budova, hrozí zřícení",
+"r4": "Stoupá voda, hrozí zaplavení",
+"r5": "Úřady vyzývají ukrýt se",
+"r6": "Únik chemikálie nebo radiační ohrožení bez pokynu k evakuaci",
+"r7": "Venku je nebezpečno (násilí, vichřice)",
+"o1": "Výpadek elektřiny delší než 2 dny",
+"o2": "Dochází voda",
+"o3": "Dochází jídlo",
+"o4": "Domov nejde vytopit",
+"o5": "Chybí životně důležité léky nebo péče",
+"o6": "Situace se zhoršuje, cesty se zavírají",
+"o7": "Dochází palivo",
+"g1": "Zásoby na 14 dní",
+"g2": "Zdroj nebo zásoba vody",
+"g3": "Náhradní teplo",
+"g4": "Sousedé si pomáhají",
+"g5": "Mám ověřené informace",
+"g6": "Mám bezpečné místo, kam jít",
+"g7": "Mám dopravu",
+"g8": "Mám sbalený batoh"
+},
+"dd": {
+"d1": "Je domov bezpečný (budova, okolí)?",
+"d2": "Jak dlouho vystačí zásoby jídla?",
+"d3": "Máš dost vody?",
+"d4": "Umíš udržet teplo?",
+"d5": "Je dostupná zdravotní péče a léky?",
+"d6": "Máš spolehlivé informace?",
+"d7": "Je cesta ven bezpečná?",
+"d8": "Máš kam jít?",
+"d9": "Máš dopravu a palivo?",
+"d10": "Zvládnou cestu nejzranitelnější členové domácnosti?"
+},
+"plan": {
+"h1": "Osobní krizový plán",
+"lead": "Plán se skládá z tvých odpovědí v auditu, zásobách, výbavě a batohu. Doplň údaje, které víš jen ty. Pak si ho stáhni nebo vytiskni.",
+"hh": "Moje domácnost",
+"sup": "Zásoby",
+"w": "Voda: {w} l denně, {t} l na {d} dní",
+"k": "Energie: {k} kcal denně",
+"f": "Současná zásoba vystačí na {f} dní",
+"b": "Evakuační batoh: {b} % sbaleno",
+"steps": "První kroky",
+"noaudit": "Vyplň audit a doplní se sem kroky.",
+"noweak": "Bez slabých míst v auditu.",
+"watch": "Pozor na",
+"buy": "Dokoupit z výbavy",
+"sir": "Při sirénách",
+"sir_t": "Kolísavý tón 2 min: ukryj se a zapni rádio. Stálý tón 6 min: voda, jdi výš. Stálý tón 2 min: konec ohrožení.",
+"only": "Údaje, které víš jen ty",
+"local": "Ukládá se jen v tomto prohlížeči.",
+"dl": "Stáhnout plán k tisku",
+"cp": "Kopírovat plán jako text",
+"title": "OSOBNÍ KRIZOVÝ PLÁN",
+"house": "dům",
+"flat": "byt"
+},
+"pf": {
+"meet1": [
+"Místo setkání u domu",
+"např. roh ulice u lékárny"
+],
+"meet2": [
+"Místo setkání mimo čtvrť",
+"např. u prarodičů"
+],
+"away": [
+"Kontakt mimo město (jméno a telefon)",
+""
+],
+"c1": [
+"Kontakt 1 (jméno a telefon)",
+""
+],
+"c2": [
+"Kontakt 2 (jméno a telefon)",
+""
+],
+"doc": [
+"Lékař a lékárna (telefon)",
+""
+],
+"dest": [
+"Kam půjdeme při evakuaci",
+""
+],
+"water": [
+"Kde je hlavní uzávěr vody",
+""
+],
+"gas": [
+"Kde je hlavní uzávěr plynu",
+""
+],
+"elec": [
+"Kde je hlavní jistič elektřiny",
+""
+],
+"meds": [
+"Léky a dávkování",
+""
+],
+"health": [
+"Zdravotní informace (alergie, krevní skupina)",
+""
+],
+"pets": [
+"Zvířata (jméno, čip, veterinář)",
+""
+],
+"roles": [
+"Kdo co dělá (úkoly členů)",
+""
+]
+},
+"nums": {
+"112": "Tísňová linka (i SMS)",
+"150": "Hasiči",
+"155": "Záchranná služba",
+"158": "Policie",
+"159": "Městská policie",
+"153": "Horská záchranná služba (i 18 300)"
+},
+"help": [
+[
+"Krizová linka pomoci IPčko",
+"nonstop, anonymně, zdarma; i chat, video a e-mail na ipcko.sk"
+],
+[
+"IPčko v ukrajinštině",
+"nonstop, zdarma"
+],
+[
+"Linka důvěry Nezábudka",
+"nonstop, anonymně, zdarma"
+],
+[
+"Linka dětské jistoty",
+"pro děti a mladé, nonstop"
+],
+[
+"Národní linka pro ženy zažívající násilí",
+"nonstop, anonymně, zdarma"
+],
+[
+"Ohrožení života",
+"tísňová linka, i SMS"
+]
+],
+"sirens": [
+[
+"Všeobecné ohrožení",
+"2 minuty kolísavý tón",
+"Ukryj se v budově, zavři okna, zapni rádio nebo TV a sleduj pokyny. Stejný signál ohlašuje i letecký poplach."
+],
+[
+"Ohrožení vodou",
+"6 minut stálý tón",
+"Jdi na vyšší místo, vypni plyn, vodu a elektřinu. Neukrývej se ve sklepě."
+],
+[
+"Konec ohrožení",
+"2 minuty stálý tón bez opakování",
+"Poslouchej mluvené pokyny, než se vrátíš k běžnému životu."
+],
+[
+"Zkouška sirén",
+"2 minuty stálý tón",
+"Obvykle druhý pátek v měsíci ve 12:00, předem ohlášená."
+]
+],
+"sir_note": "Po signálech následuje mluvená informace v rozhlase, TV a obecním rozhlase. Při chemickém úniku se neukrývej ve sklepě ani v nízkém terénu.",
+"cards": {
+"h1": "Nouzové karty a čísla",
+"nums": "Důležitá čísla",
+"sirens": "Když zazní siréna",
+"print": "Karty k tisku",
+"lead": "Vyber karty, které chceš. Karty s tvými údaji se vyplní z plánu a domácnosti, prázdná pole zůstanou k ručnímu doplnění.",
+"all": "Vybrat všechny",
+"dl": "Stáhnout vybrané k tisku",
+"pdf": "Stáhnout vybrané jako PDF"
+},
+"ci": {
+"kon": [
+"Nouzové kontakty",
+"Kontakty a čísla na lednici"
+],
+"pen": [
+"Karta do peněženky",
+"Kontakty, zdraví, léky"
+],
+"die": [
+"Karta pro dítě",
+"Jméno, rodič, telefon, místo setkání"
+],
+"sir": [
+"Sirény",
+"Co znamenají signály"
+],
+"cis": [
+"Důležitá čísla",
+"112, 150, 155, 158 a linky pomoci"
+],
+"vyp": [
+"Výpadek elektřiny",
+"Prvních 60 minut krok za krokem"
+],
+"sig": [
+"Signální karty do okna",
+"OK, POMOC, ZRANĚNÝ, VODA"
+],
+"sti": [
+"Štítky na uzávěry",
+"Voda, plyn, elektřina, zásoba"
+],
+"kal": [
+"Kalendář kontrol",
+"Co a kdy zkontrolovat"
+],
+"pla": [
+"Osobní krizový plán",
+"Celý plán na jednu stranu"
+]
+},
+"ct": {
+"kon_ppl": "Naši lidé",
+"meet": "Místa setkání",
+"help": "Linky pomoci",
+"fridge": "Karta na lednici",
+"pen_cut": "Vystřihni, přelož napůl a zalaminuj nebo přelep páskou.",
+"pen_call": "V nouzi kontaktujte",
+"health": "Zdraví",
+"meds": "Léky",
+"kid_name": "Jmenuji se:",
+"kid_parent": "Moje máma / můj táta:",
+"kid_phone": "Telefon:",
+"kid_meet": "Sejdeme se:",
+"kid_lost": "Když se ztratím: zůstanu stát, řeknu to policistovi nebo paní v obchodě a ukážu tuhle kartičku. Volám 112.",
+"kid_t": "Moje kartička",
+"sir_t": "Když zazní siréna",
+"nums_t": "Důležitá čísla",
+"mind": "Když je těžko na duši",
+"out_t": "Výpadek elektřiny: prvních 60 minut",
+"out": [
+"Zachovej klid. Zjisti, jestli nesvítí jen u tebe (sousedé, ulice).",
+"Zapni čelovku, ne svíčky u dětí a záclon.",
+"Zapni rádio na baterie, sleduj pokyny.",
+"Vypni citlivé spotřebiče, nech jednu žárovku zapnutou, abys poznal návrat proudu.",
+"Neotvírej lednici a mrazák zbytečně. Nejdřív sněz jídlo z lednice.",
+"Zkontroluj lidi na přístrojích, děti, seniory a sousedy.",
+"Napusť vodu do nádob, dokud ještě teče.",
+"Šetři baterii mobilu: úsporný režim, volej jen když je třeba, radši SMS.",
+"Když je zima: všichni do jedné místnosti, vrstvy oblečení, utěsni okna.",
+"Při dlouhém výpadku: natankuj, vyber hotovost, sleduj obecní rozhlas."
+],
+"out_k": "Při výpadku MV SR doporučuje zásobu jídla a pití aspoň na 14 dní a vodu 4 litry na osobu a den.",
+"sig": [
+"OK",
+"POMOC",
+"ZRANĚNÝ",
+"VODA"
+],
+"sig_s": [
+"Jsme v pořádku",
+"Potřebujeme pomoc",
+"Máme zraněného",
+"Potřebujeme vodu"
+],
+"sig_t": "Signální karta do okna",
+"lab_t": "Štítky na uzávěry a zásoby",
+"lab": [
+[
+"VODA",
+"hlavní uzávěr"
+],
+[
+"PLYN",
+"hlavní uzávěr"
+],
+[
+"ELEKTŘINA",
+"hlavní jistič"
+],
+[
+"ZÁSOBA",
+"spotřebovat do: ________"
+],
+[
+"VODA",
+"naplněno dne: ________"
+],
+[
+"LÉKÁRNIČKA",
+"zkontrolováno: ________"
+]
+],
+"cal_t": "Kalendář kontrol",
+"cal_h": [
+"Co",
+"Jak často",
+"Zkontrolováno"
+],
+"cal": [
+[
+"Voda v zásobě: vyměnit",
+"6 měsíců"
+],
+[
+"Jídlo: data spotřeby, sníst a doplnit",
+"6 měsíců"
+],
+[
+"Baterie, čelovky, rádio",
+"6 měsíců"
+],
+[
+"Lékárnička a osobní léky",
+"6 měsíců"
+],
+[
+"Powerbanky nabít",
+"3 měsíce"
+],
+[
+"Plynové kartuše a vařič",
+"ročně"
+],
+[
+"Detektory kouře a CO otestovat",
+"měsíčně"
+],
+[
+"Hasicí přístroj",
+"ročně (revize podle štítku)"
+],
+[
+"Evakuační batoh: oblečení podle sezóny",
+"při změně sezóny"
+],
+[
+"Kontakty, plán a rodinný list aktualizovat",
+"ročně"
+],
+[
+"Doklady a kopie",
+"ročně"
+]
+],
+"plan_t": "Osobní krizový plán",
+"sup": "Zásoby",
+"sup_t": "voda {w} l denně ({t} l na {d} dní), energie {k} kcal denně, současná zásoba na {f} dní.",
+"hh": "Domácnost"
+},
+"mind": {
+"h1": "Duševní pohoda",
+"lead": "Krize je i v hlavě. Klidná mysl rozhoduje lépe, proto je tahle část stejně důležitá jako zásoby.",
+"breath": "Dýchej se mnou",
+"press": "Stiskni Start",
+"start": "Start",
+"stop": "Stop",
+"ph": [
+"Nádech",
+"Zadrž",
+"Výdech",
+"Zadrž"
+],
+"bnote": "Nádech 4 s, zadrž 4 s, výdech 4 s, zadrž 4 s. Opakuj 4 až 6krát.",
+"g_t": "Rychlé uzemnění 5-4-3-2-1",
+"g": [
+"Pojmenuj 5 věcí, které vidíš.",
+"4 věci, kterých se dotýkáš.",
+"3 zvuky, které slyšíš.",
+"2 vůně.",
+"1 chuť."
+],
+"h_t": "Co pomáhá v krizi",
+"h": [
+"Informace jen z ověřených zdrojů, zprávy 2 až 3krát denně, ne nonstop.",
+"Rutina: jídlo, spánek, krátký pohyb, i když je všechno jinak.",
+"Úkol pro každého člena domácnosti, i pro děti. Práce uklidňuje.",
+"Zavolej sousedovi nebo blízkému. Pomoc druhým pomáhá i tobě.",
+"Řekni nahlas, co cítíš. Strach je normální reakce, ne selhání."
+],
+"k_t": "S dětmi",
+"k": "Mluv jednoduše a klidně, přiměřeně věku. Ujisti dítě, že nebude samo, a nech ho říct, čeho se bojí. Dej mu malý úkol (baterka, jeho batůžek) a drž běžné rituály. Pro školkáčky a školáky jsou v sekci Tisk hravé materiály.",
+"s_t": "Rodinné heslo proti klonování hlasu",
+"s": [
+"Podvodníci umějí z krátké nahrávky napodobit hlas blízkého a volat, že je v nouzi.",
+"Domluvte si tajné slovo nebo otázku, které nikde nezveřejníte ani nenapíšete do zpráv.",
+"Když někdo volá o pomoc a chce peníze, zeptejte se na heslo. Bez něj nic neposílejte.",
+"Zavěste a zavolejte zpět na číslo, které znáte.",
+"Heslo naučte i děti a prarodiče. Pokud ho někdo prozradí, změňte ho."
+],
+"l_t": "Linky pomoci, když je těžko",
+"l_note": "Při ohrožení života volej 112. Linky pomoci jsou anonymní a zdarma."
+},
+"print": {
+"h1": "Tisk",
+"lead": "Všechny materiály v jazyce, který zvolíš nahoře. Vycházejí z oficiální brožury MV SR „Čo robiť v prípade krízy alebo ozbrojeného konfliktu“. Materiály s tvými údaji se doplní z kalkulaček a plánu.",
+"mv": "Brožura MV SR (PDF)",
+"pdf": "Stáhnout PDF",
+"view": "Zobrazit",
+"html": "Stáhnout k tisku (HTML)",
+"close": "Zavřít náhled",
+"prep": "Připravuji PDF…",
+"page": "Připravuji PDF… strana {i} z {n}",
+"done": "PDF je připravené.",
+"fail": "PDF se nepodařilo vytvořit. Zkus Zobrazit a vytisknout přes prohlížeč.",
+"na": "Stahování souborů není v tomto zobrazení dostupné. Klikni na Zobrazit a vytiskni přes prohlížeč (Ctrl+P).",
+"pages": "{n} str. A4",
+"hint": "Vytiskni přes Ctrl+P nebo Cmd+P (A4, bez okrajů).",
+"items": {
+"kids": [
+"Mise: Buď v chille",
+"Hravá příručka pro žáky základní školy: čísla, sirény, můj batůžek, plán, když je strach, kvíz a diplom."
+],
+"adult": [
+"Příručka pro domácnost",
+"Verze doporučení MV SR v našem stylu: 6 kroků, zásoby, sirény, úkryt a evakuace, mimořádné události, výpadek proudu, kontakty a tvoje čísla."
+],
+"onekg": [
+"A4 pro školku",
+"Jedna strana na nástěnku: obrázková pravidla pro děti 3 až 6 let."
+],
+"onezs": [
+"A4 pro školu",
+"Jedna strana do třídy: čísla, sirény, batůžek a co dělat, pro děti 6 až 12 let."
+],
+"onead": [
+"A4 shrnutí pro dospělé",
+"Všechno podstatné na jedné straně."
+],
+"fam": [
+"Rodinný list k vyplnění",
+"Pojistky, energie, sousedé, lékař, škola, setkání a tajné rodinné heslo."
+],
+"wb": [
+"Můj pracovní sešit",
+"Na míru z tvých kalkulaček: nákupní seznamy, výbava, batoh a úkoly k odškrtávání a dopisování."
+]
+},
+"list_pdf": "Stáhnout seznam (PDF)"
+},
+"kids": {
+"foot": "Mise: Buď v chille",
+"cover1": "Mise:",
+"cover2": "Buď v chille!",
+"cover_s": "Příručka malého záchranáře",
+"agent": "Agent / agentka:",
+"p2_t": "Ahoj, já jsem Čili!",
+"p2_b": "Jsem paprička, ale nepálím. Jsem v klidu, i když se něco děje. Naučím tě, co dělat, když nesvítí světlo, když houká siréna nebo když se musíš rychle sbalit. Spolu to zvládneme!",
+"rules_t": "Moje tři zlatá pravidla",
+"rules": [
+[
+"Zastav se",
+"Nadechni se a neběhej hlava nehlava."
+],
+[
+"Poslouchej",
+"Dospělé, rádio a pokyny hasičů."
+],
+[
+"Pomoz",
+"Mladšímu sourozenci, zvířátku, babičce."
+]
+],
+"p2_n": "Krize není vždy válka. Nejčastěji je to výpadek proudu, voda, bouřka nebo povodeň. Dobrá zpráva: když víš, co dělat, strach je menší.",
+"p3_t": "Čísla, která si zapamatuji",
+"p3_112": "Když jde o život. Funguje i bez kreditu.",
+"n150": "Hasiči",
+"n155": "Záchranka",
+"n158": "Policie",
+"say_t": "Když volám 112, řeknu:",
+"say": [
+"Kdo jsem a odkud volám (adresa).",
+"Co se stalo.",
+"Kolik lidí potřebuje pomoc.",
+"Nezavěsím, dokud mi to neřeknou."
+],
+"train": "Trénink: Znáš svoji adresu nazpaměť? Napiš ji sem:",
+"p4_t": "Když houká siréna",
+"p4_l": "Siréna je jako velký budík pro celé město. Podle zvuku poznáš, co se děje.",
+"s": [
+[
+"Huúú-íííí-huúú (stoupá a klesá, 2 minuty)",
+"Něco se děje. Jdeme dovnitř, zavřeme okna a zapneme rádio."
+],
+[
+"Huúúúúúú dlouho rovně (6 minut)",
+"Hrozí velká voda. Jdeme výš, ne do sklepa."
+],
+[
+"Huúúú rovně (2 minuty)",
+"Konec, už je dobře. Nebo zkouška, každý druhý pátek ve 12:00."
+]
+],
+"p4_g": "Hra: Zahoukej jako siréna pro „něco se děje“. Teď jako „konec“. Která byla delší?",
+"p5_t": "Můj batůžek",
+"p5_l": "Když je třeba rychle odejít, každý má svůj batoh. Ty taky! Zaškrtni, co už máš.",
+"b1": [
+"Láhev s vodou",
+"Něco k jídlu (tyčinka, suchary)",
+"Baterka nebo čelovka",
+"Teplá mikina a čepice",
+"Pláštěnka",
+"Náhradní ponožky a tričko",
+"Moje kartička s telefonem rodičů"
+],
+"b2": [
+"Oblíbená hračka nebo plyšák",
+"Knížka nebo pastelky",
+"Píšťalka",
+"Vlhčené ubrousky",
+"Zubní kartáček",
+"Malá deka",
+"Něco, co mě uklidní"
+],
+"p5_w": "Pozor: batoh musíš unést sám. Zkus s ním obejít byt. Je těžký? Vyndej, co není potřeba.",
+"draw_bag": "Nakresli sem svůj batoh",
+"p6_t": "Náš rodinný plán",
+"p6_l": "Vyplň spolu s rodiči.",
+"f": [
+"Moje jméno:",
+"Moje adresa:",
+"Telefon mámy:",
+"Telefon táty:",
+"Ještě někdo, komu můžu volat:"
+],
+"meet": "Když nefungují telefony, sejdeme se tady:",
+"task": "Můj úkol doma v krizi (např. podám baterky, postarám se o kočku):",
+"secret": "Naše tajné rodinné heslo znám nazpaměť (nepíšu ho sem):",
+"p6_n": "Plán pověs na lednici. Jednou za čas si ho spolu přečtěte.",
+"p7_t": "Když mám strach",
+"p7_b": "Strach je normální. Mají ho i dospělí i hasiči. Pomáhá o něm mluvit.",
+"bal_t": "Nafoukni papričku",
+"bal": "Nadechni se nosem, počítej do 4. Bříško se nafoukne jako paprička. Podrž, 4. Pomalu vyfoukni pusou, 4. Ještě 4krát.",
+"g_t": "Hra 5-4-3-2-1",
+"g": "Najdi 5 věcí, které vidíš. 4, na které můžeš sáhnout. 3 zvuky. 2 vůně. 1 chuť.",
+"who_t": "Komu můžu říct, co cítím?",
+"who": [
+"Mámě, tátovi, babičce, paní učitelce.",
+"Linka dětské jistoty 116 111, zdarma, kdykoli.",
+"IPčko: chat na ipcko.sk nebo 0800 500 333."
+],
+"calm": "Nakresli nebo napiš, co tě uklidní:",
+"p8_t": "Kvíz a diplom",
+"quiz": [
+"Když nesvítí světlo, zapálím svíčku u záclony. Ano / Ne",
+"Číslo 112 funguje i bez kreditu. Ano / Ne",
+"Při velké vodě se schovám do sklepa. Ano / Ne",
+"Svůj batoh musím unést sám. Ano / Ne",
+"Když se bojím, je dobré to někomu říct. Ano / Ne"
+],
+"ans": "Správně: Ne, Ano, Ne, Ano, Ano.",
+"dip": "DIPLOM",
+"dip_s": "malého záchranáře",
+"dip_g": "získává",
+"dip_f": "za splnění mise Buď v chille",
+"date": "Datum:",
+"sign": "Podpis:",
+"know": "umím bez papíru",
+"escape": "Nakresli náš byt nebo dům a dvě cesty ven:"
+},
+"adult": {
+"foot": "Příručka pro domácnost",
+"src": "Zpracováno podle brožury MV SR „Čo robiť v prípade krízy alebo ozbrojeného konfliktu“ (minv.sk).",
+"cover_s": "Příručka krizové připravenosti pro domácnost",
+"cover_n": "Podle doporučení Ministerstva vnitra SR · doplněno o čísla tvé domácnosti",
+"s6_t": "6 kroků v krizi",
+"s6": [
+[
+"Zachovej klid",
+"Řiď se pokyny úřadů a sleduj oficiální varování."
+],
+[
+"Zajisti základ",
+"Voda, jídlo, léky, lékárnička."
+],
+[
+"Zůstaň v teple a bezpečí",
+"Vrstvy oblečení, rodina v jedné bezpečné místnosti, náhradní teplo, zamčené dveře a okna."
+],
+[
+"Komunikuj",
+"TV, rádio, internet, obecní rozhlas. Buď v kontaktu s blízkými a sousedy, informace si ověř."
+],
+[
+"Plánuj evakuaci",
+"Znej trasy a shromaždiště, měj sbalený batoh."
+],
+[
+"Pomoz jiným",
+"Zkontroluj rodinu a sousedy."
+]
+],
+"yours": "Tvoje domácnost: {p}. Cíl zásob {d} dní, voda {w} l denně, celkem {t} l. Energie {k} kcal denně. Současná zásoba vystačí na {f} dní.",
+"sup_t": "Zásoby doma",
+"water_t": "Voda",
+"water": [
+"3 až 5 litrů na osobu a den, při výpadku proudu aspoň 4 l (2 l pití, 2 l vaření a hygiena).",
+"Mysli i na zvířata.",
+"Skladuj v čistých uzavřených nádobách, v chladu a tmě. Při pochybnostech převař.",
+"Vodu můžeš zamrazit v PET lahvích (nech místo).",
+"Naplánuj WC a hygienu, pokud voda neteče několik dní."
+],
+"food_t": "Jídlo",
+"food": [
+"Kalorické jídlo bez vaření a chlazení.",
+"Nejdřív sněz jídlo z lednice, mrazák zbytečně neotvírej.",
+"Při výpadku proudu aspoň 14 dní pro celou domácnost."
+],
+"buy_t": "Co nakoupit",
+"buy": [
+"Rýže, těstoviny, kuskus, vločky, suchary, sůl",
+"Brambory, mrkev, zelí",
+"Konzervy: rajčata, zelenina, ovoce, hotová jídla",
+"Maso a ryby v konzervě, cizrna, fazole, čočka",
+"Olej, arašídové máslo, ořechy",
+"Džem, med, čokoláda, tyčinky, sušené ovoce",
+"Čaj, káva, trvanlivé nebo sójové mléko",
+"Pro děti: kaše, kojenecké mléko",
+"Krmivo pro zvířata"
+],
+"med_t": "Léky a doklady",
+"med": [
+"Lékárnička, pravidelné léky, léky na horečku a bolest. Kontroluj data, uchovávej mimo dosah dětí.",
+"Doklady a kartička pojištěnce, i vyfocené v mobilu.",
+"Hotovost v menších bankovkách, asi dvojnásobek běžných týdenních výdajů.",
+"Důležitá čísla na papíře."
+],
+"sh_t": "Sirény a úkryt",
+"how_t": "Jak se ukrýt",
+"how": [
+"Všeobecné ohrožení: bezpečné místo, sklep nebo uzavřená místnost.",
+"Ohrožení vodou: výše položené místo.",
+"Nebezpečná látka: zavři a utěsni okna, dveře, větrání."
+],
+"room_t": "Úkrytová místnost",
+"room": [
+"Vnitřní místnost v přízemí nebo v suterénu.",
+"Utěsni okna a dveře, vypni větrání.",
+"Při chemickém úniku nikdy ve sklepě ani v nízkém terénu."
+],
+"ev_t": "Evakuace",
+"before": "Před",
+"before_l": [
+"Znej evakuační trasy, měj sbalený batoh.",
+"Sleduj oficiální stránky, TV a rádio.",
+"Domluvte místo setkání a náhradní způsob kontaktu."
+],
+"during": "Během",
+"during_l": [
+"Pomoz dětem, seniorům a lidem se zdravotním postižením.",
+"Vypni plyn, vodu a elektřinu. Zamkni.",
+"Při povodni odnes cennosti co nejvýš.",
+"Řiď se pokyny policie a hasičů, vyhni se zatopeným a zříceným místům."
+],
+"after": "Po",
+"after_l": [
+"Zaregistruj se u úřadů.",
+"Vrať se domů až na pokyn.",
+"Vyfoť škody a kontaktuj pojišťovnu."
+],
+"bag_t": "Evakuační zavazadlo",
+"bag_lim": "Limit: 25 kg dospělý, 15 kg dítě, plus 5 kg příručního.",
+"bag": [
+"Doklady, peníze, karty",
+"Léky a zdravotní pomůcky",
+"Jídlo a voda na 2 až 3 dny",
+"Hygiena",
+"Baterka",
+"Deka nebo spací pytel",
+"Náhradní prádlo, oblečení, obuv, pláštěnka",
+"Štítek se jménem, adresou a telefonem"
+],
+"bag_y": "Pro tvou domácnost: {b} % batohu sbaleno. Místo setkání:",
+"em_t": "Mimořádné události",
+"em": [
+[
+"Povodeň",
+"Zavři okna, vypni proud, vodu a plyn. Nejezdi zaplavenou cestou. Jdi výš a volej 112 z bezpečí."
+],
+[
+"Sesuv půdy",
+"Při přívalových deštích sleduj praskání stromů a pohyb půdy. Jdi mimo dráhu sesuvu a výš."
+],
+[
+"Zemětřesení",
+"Zůstaň, kde jsi. U nosné zdi nebo pod stolem, daleko od oken. Nepoužívej výtah ani oheň."
+],
+[
+"Vichřice a sníh",
+"Zůstaň uvnitř, zajisti okna a volné věci. Neparkuj pod stromy. Omez jízdu autem."
+],
+[
+"Mráz a vedro",
+"Vrstvy oblečení, omez pobyt venku. Ve vedru stín, pití, nikdy nenechávej děti ani zvířata v autě."
+],
+[
+"Požár",
+"Ohlas na 150 nebo 112 z bezpečí. Pokud je to bezpečné, haš. Vypni plyn a proud, varuj ostatní."
+],
+[
+"Únik chemikálie",
+"Rychle opusť místo, ukryj se v utěsněné místnosti, vypni větrání a plyn, chraň dýchání. Ne ve sklepě."
+],
+[
+"Radiační nehoda",
+"Vnitřní místnost, zavřená okna. Oblečení zvenku do pytle, osprchuj se. Evakuace jen na pokyn."
+],
+[
+"Ozbrojený útok",
+"Uteč, pokud můžeš, mobil ztiš. Pokud ne, schovej se, zamkni, drž se dál od oken. Volej 158 nebo 112."
+],
+[
+"Podezřelý předmět",
+"Nedotýkej se, neotvírej. Opusť místo, umyj si ruce, volej 158 nebo 112."
+]
+],
+"bo_t": "Výpadek elektřiny",
+"have_t": "Měj doma",
+"have": [
+"Jídlo a pití aspoň na 14 dní, voda 4 l na osobu a den",
+"LED svítidla, čelovka, náhradní baterie",
+"Svíčky a zapalovač, opatrně",
+"Plynový nebo lihový vařič, gril venku",
+"Rádio na baterie (i autorádio)",
+"Lékárnička a léky",
+"Hotovost",
+"Hygiena: mýdlo, toaletní papír, dezinfekce, pytle",
+"Teplé oblečení, deky, spacáky",
+"Hasicí přístroj"
+],
+"warm_t": "Jak udržet teplo",
+"warm": [
+"Oblečení ve vrstvách.",
+"Všichni v jedné místnosti, utěsni okna a dveře, zakryj podlahu.",
+"Náhradní teplo používej bezpečně a větrej.",
+"Před spaním zhasni svíčky."
+],
+"bo_y": "Pro tvou domácnost: {w} l vody na 14 dní, {k} kcal jídla. Topení: {h}.",
+"ct_t": "Kontakty a duševní pohoda",
+"ours": "Naše kontakty",
+"c1": "Kontakt 1:",
+"away": "Mimo město:",
+"meet": "Setkání:",
+"hard": "Když je těžko",
+"info_t": "Informace",
+"info": [
+"Spoléhej jen na oficiální zdroje, ověř před sdílením.",
+"minv.sk, shmu.sk, Civilná ochrana & 112 na Facebooku.",
+"S dětmi mluv jednoduše a klidně, ujisti je, že nebudou samy.",
+"Domluvte si rodinné heslo proti podvodům s klonovaným hlasem."
+],
+"breath": "Dýchání 4-4-4-4: nádech 4 s, zadrž 4 s, výdech 4 s, zadrž 4 s. Klidná hlava rozhoduje lépe.",
+"iodine": "Jódové tablety: v okolí jaderných elektráren (asi 20 km od Bohunic a Mochovců) je obce rozdávají domácnostem. Užít jen na pokyn úřadů."
+},
+"one": {
+"kg_t": "Čili ti radí",
+"kg_s": "Pro školkáčky: co dělat, když se něco děje",
+"kg": [
+[
+"Když něco houká nebo zhasne světlo, jdu k dospělému.",
+"circle"
+],
+[
+"Číslo pomoci je 112. Jedna, jedna, dva.",
+"square"
+],
+[
+"Znám svoje jméno, adresu a jméno mámy nebo táty.",
+"triangle"
+],
+[
+"Nikam nejdu s cizím člověkem.",
+"circle"
+],
+[
+"Když je kouř, jdu dole u země a ven.",
+"square"
+],
+[
+"Při velké vodě nejdu do sklepa, ale nahoru.",
+"triangle"
+],
+[
+"Když se bojím, nafouknu papričku: nádech, výdech.",
+"circle"
+],
+[
+"Moje hračka a kartička jdou se mnou.",
+"square"
+]
+],
+"kg_n": "Pro učitelky a rodiče: procházejte obrázky s dětmi, cvičte jejich jména, adresy a nácvik odchodu ze třídy.",
+"zs_t": "Buď v chille ve škole",
+"zs_s": "Pro žáky 6 až 12 let",
+"zs_nums": "Čísla pomoci",
+"zs_sir": "Sirény",
+"zs_sir_l": [
+"Kolísavý tón 2 min: jdeme dovnitř, zavřít okna, poslouchat.",
+"Rovný tón 6 min: voda, jdeme výš.",
+"Rovný tón 2 min: konec nebo zkouška."
+],
+"zs_do": "Ve škole dělám tohle",
+"zs_do_l": [
+"Poslouchám učitele a jdu se třídou.",
+"Nevracím se pro věci.",
+"Při požáru jdu ven podle značek, ne výtahem.",
+"Na shromaždišti se hlásím."
+],
+"zs_bag": "Můj batůžek",
+"zs_bag_l": [
+"voda",
+"jídlo",
+"baterka",
+"mikina",
+"kartička s telefonem rodičů",
+"hračka"
+],
+"zs_calm": "Když mám strach",
+"zs_calm_l": [
+"Nadechnu se na 4, vydechnu na 4.",
+"Řeknu to dospělému.",
+"Linka dětské jistoty 116 111."
+],
+"zs_card": "Vystřihni: moje kartička",
+"zs_card_f": [
+"Jméno:",
+"Telefon rodiče:",
+"Sejdeme se:"
+],
+"ad_t": "Buď v chille · shrnutí na jednu stranu",
+"ad_s": "Krizová připravenost domácnosti podle MV SR",
+"ad_blocks": [
+[
+"Voda",
+"4 l na osobu a den (2 l pití, 2 l vaření a hygiena). Cíl 14 dní. Skladuj v chladu a tmě."
+],
+[
+"Jídlo",
+"Trvanlivé jídlo bez chlazení na 14 dní. Vařič a kartuše, otvírák."
+],
+[
+"Léky",
+"Lékárnička, osobní léky na 14 dní, recepty na papíře."
+],
+[
+"Světlo a info",
+"Čelovka pro každého, baterie, rádio na baterie, powerbanka."
+],
+[
+"Teplo",
+"Jedna teplá místnost, deky, spacáky, utěsnění oken. Detektor CO."
+],
+[
+"Peníze a doklady",
+"Hotovost v menších bankovkách, kopie dokladů, kontakty na papíře."
+],
+[
+"Batoh",
+"Doklady, voda a jídlo na 3 dny, léky, světlo, oblečení, deka. 25 kg dospělý, 15 kg dítě."
+],
+[
+"Plán",
+"2 místa setkání, kontakt mimo město, uzávěry vody, plynu a elektřiny, rodinné heslo."
+]
+],
+"ad_sir": "Sirény: kolísavý 2 min = ukryj se a poslouchej · stálý 6 min = voda, jdi výš · stálý 2 min = konec.",
+"ad_y": "Tvoje domácnost: voda {w} l denně, na {d} dní {t} l, jídlo {k} kcal denně."
+},
+"fam": {
+"t": "Rodinný list",
+"s": "Vyplňte perem, pověste na lednici a kopii dejte do batohu. Aktualizujte jednou ročně.",
+"warn": "Nikdy sem nepište hesla, PIN kódy ani celá čísla platebních karet.",
+"members": "Členové domácnosti",
+"mh": [
+"Jméno",
+"Datum nar.",
+"Krevní sk.",
+"Alergie, léky",
+"Mobil"
+],
+"ins": "Pojištění",
+"ins_h": [
+"Druh",
+"Pojišťovna",
+"Číslo smlouvy / pojištěnce",
+"Telefon (škody)"
+],
+"ins_r": [
+"Zdravotní",
+"Domácnost / nemovitost",
+"Auto (povinné / havarijní)",
+"Životní / úrazové"
+],
+"util": "Energie a služby",
+"util_h": [
+"Služba",
+"Dodavatel",
+"Č. měřidla / odběr. místa",
+"Poruchová linka"
+],
+"util_r": [
+"Elektřina",
+"Plyn",
+"Voda",
+"Internet / mobil"
+],
+"near": "Sousedé a okolí",
+"near_h": [
+"Jméno",
+"Byt / dům",
+"Telefon"
+],
+"imp": "Důležité kontakty",
+"imp_r": [
+"Praktický lékař",
+"Dětský lékař",
+"Lékárna",
+"Veterinář",
+"Škola / školka",
+"Kdo vyzvedne děti, když my nemůžeme",
+"Práce (dospělý 1)",
+"Práce (dospělý 2)",
+"Kontakt mimo region",
+"Obecní úřad a nejbližší úkryt",
+"Správce domu",
+"Banka (blokace karet)",
+"Mobilní operátor"
+],
+"meet": "Místa setkání",
+"meet_r": [
+"U domu",
+"Mimo čtvrť",
+"Mimo město"
+],
+"secret": "Tajné rodinné heslo",
+"secret_s": "Heslo sem nepište, pokud list visí na viditelném místě. Napište jen nápovědu, které rozumíte jen vy.",
+"secret_f": "Nápověda k heslu:",
+"secret_c": "Kontrolní otázka (náhradní):",
+"misc": "Další",
+"misc_r": [
+"SPZ auta, asistenční služba",
+"Kde jsou uzávěry (voda, plyn, jistič)",
+"Kde je batoh a zásoby",
+"Kde jsou kopie dokladů"
+],
+"secret_y": "Máme domluvené rodinné heslo:  ☐ ano   ☐ ne",
+"upd": "Aktualizováno dne:",
+"sign": "Podpis:"
+},
+"wb": {
+"t": "Můj pracovní sešit",
+"s": "Vytvořeno na míru {d}. Odškrtávej, dopisuj, nos s sebou na nákup.",
+"p1": "Moje domácnost",
+"goal": "Cíl: zásoby na {d} dní, voda {w} l denně ({t} l celkem), energie {k} kcal denně.",
+"now": "Dnes vystačí zásoba na {f} dní. Audit: {a}.",
+"noa": "nevyplněný",
+"shop": "Nákupní seznam potravin",
+"nobuy": "V kalkulačce zásob nemáš nic k nákupu. Dopiš sem, co chceš koupit:",
+"price": "Cena",
+"gear": "Výbava, která chybí",
+"nogear": "Výbava je kompletní. Dopiš, co chceš ještě doplnit:",
+"bag": "Evakuační batoh",
+"steps": "Moje úkoly z auditu",
+"done": "Hotovo dne",
+"plan": "Doplň do plánu",
+"notes": "Poznámky",
+"check": "Kontroly na celý rok",
+"months": [
+"Led",
+"Úno",
+"Bře",
+"Dub",
+"Kvě",
+"Čvn",
+"Čvc",
+"Srp",
+"Zář",
+"Říj",
+"Lis",
+"Pro"
+]
+},
+"news": {
+"h1": "Zprávy a archiv",
+"lead": "Výběr užitečných zpráv od slovenských, evropských a světových institucí: výstrahy, výpadky, zdraví, podvody, katastrofy. Zdroj vždy otevřeš kliknutím.",
+"search": "Hledat ve zprávách",
+"all": "Všechno",
+"sk": "Slovensko",
+"eu": "Evropa",
+"world": "Svět",
+"src": "Zdroje",
+"why": "Proč",
+"none": "Nic se nenašlo.",
+"upd": "Snímek z {d}. Stránka nemůže sama stahovat cizí weby, proto se zprávy obnovují při aktualizaci.",
+"fail": "Zprávy se nepodařilo načíst.",
+"rss": "RSS",
+"web": "Web",
+"topic": {
+"počasie": "Počasí",
+"zdravie": "Zdraví",
+"kyber": "Kyber a podvody",
+"civilná ochrana": "Civilní ochrana",
+"katastrofy": "Katastrofy",
+"energia": "Energie"
+},
+"topic_l": "Téma"
+},
+"nomad": {
+"h1": "Offline knihovna: Project NOMAD",
+"lead": "Project NOMAD (Node for Offline Media, Archives, and Data) je bezplatný open-source server, který si nainstaluješ na vlastní počítač. Po stažení obsahu funguje bez internetu: offline Wikipedie a zdravotnické příručky, kurzy, mapy a volitelně lokální AI. Ovládáš ho přes prohlížeč z libovolného zařízení v domácí síti. Licence Apache 2.0, autor Crosstalk Solutions.",
+"repo": "Repozitář na GitHubu",
+"guide": "Oficiální návod (EN)",
+"what": "Co obsahuje",
+"w": [
+"Informační knihovna (Kiwix): offline Wikipedie, zdravotnické příručky, e-knihy",
+"AI asistent (Ollama + Qdrant): chat, nahrávání dokumentů, sémantické vyhledávání",
+"Vzdělávání (Kolibri): kurzy Khan Academy se sledováním pokroku",
+"Offline mapy (ProtoMaps)",
+"Datové nástroje (CyberChef) a poznámky (FlatNotes)",
+"Katalog dalších aplikací, benchmark, průvodce nastavením"
+],
+"need": "Co k tomu potřebuješ",
+"th": [
+"",
+"Minimum",
+"Pro AI"
+],
+"tr": [
+[
+"Procesor",
+"2 GHz, 2 jádra",
+"Ryzen 7 / Core i7"
+],
+[
+"RAM",
+"4 GB",
+"32 GB"
+],
+[
+"Disk",
+"5 GB (počítej 10 GB)",
+"250 GB SSD"
+],
+[
+"Grafika",
+"není třeba",
+"NVIDIA RTX 3060 a lepší"
+]
+],
+"os": "Systém",
+"os_v": "Ubuntu 26.04 LTS (i 24.04 LTS, Debian 12)",
+"hw": "Oficiálně jen x86 PC (starý, herní nebo mini PC). Raspberry Pi, ARM, macOS a virtuálky nejsou oficiálně podporované. Windows: komunitní návod přes WSL2. Internet je potřeba jen při instalaci a stahování obsahu. Celá Wikipedie s obrázky a Khan Academy se vejdou na 1TB disk.",
+"steps_t": "Instalace krok za krokem",
+"st": [
+[
+"Stáhni Ubuntu Desktop",
+"Z ubuntu.com, doporučené 26.04 LTS (asi 6 GB)."
+],
+[
+"Vyrob bootovací USB klíč",
+"Rufus (Windows) nebo balenaEtcher. Obsah klíče se smaže."
+],
+[
+"Nabootuj z USB",
+"Při startu Delete nebo F2, v Boot dej USB na první místo. Pozor: disk cílového PC se smaže."
+],
+[
+"Nainstaluj Ubuntu",
+"Interactive installation, Default apps, zaškrtni ovladače grafiky a Wi-Fi třetích stran, Erase disk and install Ubuntu."
+],
+[
+"Aktualizuj systém",
+"Otevři Terminál (Ctrl+Alt+T):"
+],
+[
+"Volitelně zapni SSH",
+"Pro správu z jiného počítače:"
+],
+[
+"Nainstaluj NOMAD",
+"Jeden příkaz z README repozitáře:"
+],
+[
+"Otevři Command Center",
+"V prohlížeči na tom počítači http://localhost:8080, z jiného zařízení v síti http://IP-ADRESA:8080."
+],
+[
+"Easy Setup",
+"Vyber aplikace (knihovna, vzdělávání, AI), regiony map (i pár GB), modely AI a rozsah Wikipedie. Sleduj ukazatel místa na disku a klikni na Complete Setup. Stahování může trvat dlouho."
+]
+],
+"done": "Hotovo. Celé to trvá asi hodinu včetně stahování. Pokud se u karty NVIDIA zasekne logo, zvol „safe graphics“.",
+"sec": "Bezpečnost: NOMAD nemá přihlašování. Nikdy ho nevystavuj do internetu. Pokud se k němu dostanou i jiní lidé v síti, autoři doporučují dát před něj Caddy se jménem a heslem (projectnomad.us/install/caddy).",
+"adm": "Správa serveru",
+"a": [
+"Spustit",
+"Zastavit",
+"Aktualizovat Command Center (aplikace se aktualizují v rozhraní)",
+"Odinstalovat (nevratné)"
+],
+"src": "Zdroj: README repozitáře Crosstalk-Solutions/project-nomad a oficiální návod na projectnomad.us. Údaje k prosinci 2026, před instalací si ověř aktuální verzi."
+},
+"data": {
+"h1": "Záloha a soukromí",
+"lead": "Všechno, co vyplníš, se ukládá jen v tomto prohlížeči. Nikam se neposílá, nemáme účty ani analytiku. Zálohu si můžeš stáhnout nebo zkopírovat a vložit na jiném zařízení.",
+"dl": "Stáhnout zálohu (JSON)",
+"cp": "Kopírovat zálohu",
+"reset": "Smazat všechno",
+"reset_q": "Opravdu smazat všechny údaje v tomto prohlížeči? Nedá se to vrátit.",
+"reset_ok": "Všechno smazáno.",
+"restore": "Obnovit ze zálohy",
+"paste": "Sem vlož obsah zálohy",
+"imp": "Obnovit",
+"file": "Načíst soubor",
+"big": "Soubor je příliš velký na zálohu.",
+"ok": "Záloha obnovena.",
+"bad": "Toto není platná záloha Buď v chille."
+}
+}
