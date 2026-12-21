@@ -57,7 +57,8 @@
 "print_hint": "En la ventana de impresión elige Guardar como PDF.",
 "read": "Legibilidad",
 "sp": "Más espaciado",
-"calm": "Fondo suave"
+"calm": "Fondo suave",
+"lang_search": "Buscar idioma"
 },
 "home": {
 "pill": "Todo gratis · sin registro · tus datos se quedan contigo",
@@ -1460,7 +1461,8 @@ null,
 "A medida desde tus calculadoras: listas de compra, equipo, mochila y tareas para marcar y completar."
 ]
 },
-"list_pdf": "Descargar lista (PDF)"
+"list_pdf": "Descargar lista (PDF)",
+"lang": "Idioma del PDF"
 },
 "kids": {
 "foot": "Misión: Buď v chille",

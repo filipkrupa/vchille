@@ -57,7 +57,8 @@
 "print_hint": "V okne tlače vyber Uložiť ako PDF.",
 "read": "Čitateľnosť",
 "sp": "Väčšie rozostupy",
-"calm": "Pokojné pozadie"
+"calm": "Pokojné pozadie",
+"lang_search": "Hľadať jazyk"
 },
 "home": {
 "pill": "Celé zadarmo · bez registrácie · dáta ostávajú u teba",
@@ -1460,7 +1461,8 @@ null,
 "Na mieru z tvojich kalkulačiek: nákupné zoznamy, výbava, batoh a úlohy na odškrtávanie a dopisovanie."
 ]
 },
-"list_pdf": "Stiahnuť zoznam (PDF)"
+"list_pdf": "Stiahnuť zoznam (PDF)",
+"lang": "Jazyk PDF"
 },
 "kids": {
 "foot": "Misia: Buď v chille",

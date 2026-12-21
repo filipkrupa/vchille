@@ -57,7 +57,8 @@
 "print_hint": "Wähle im Druckfenster Als PDF speichern.",
 "read": "Lesbarkeit",
 "sp": "Mehr Abstand",
-"calm": "Ruhiger Hintergrund"
+"calm": "Ruhiger Hintergrund",
+"lang_search": "Sprache suchen"
 },
 "home": {
 "pill": "Ganz kostenlos · ohne Anmeldung · Daten bleiben bei dir",
@@ -1460,7 +1461,8 @@ null,
 "Passend zu deinen Rechnern: Einkaufslisten, Ausrüstung, Notgepäck und Aufgaben zum Abhaken und Ergänzen."
 ]
 },
-"list_pdf": "Liste laden (PDF)"
+"list_pdf": "Liste laden (PDF)",
+"lang": "Sprache der PDF"
 },
 "kids": {
 "foot": "Mission: Buď v chille",

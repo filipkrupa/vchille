@@ -19,12 +19,15 @@
 @font-face{font-family:"Noto Sans Devanagari";src:url(fonts/NotoSansDevanagari-400.woff2) format("woff2");font-weight:400 500;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20B9,U+25CC,U+A8E0-A8FF;font-display:swap}
 @font-face{font-family:"Noto Sans Devanagari";src:url(fonts/NotoSansDevanagari-700.woff2) format("woff2");font-weight:600 700;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20B9,U+25CC,U+A8E0-A8FF;font-display:swap}
 @font-face{font-family:"Noto Sans Devanagari";src:url(fonts/NotoSansDevanagari-800.woff2) format("woff2");font-weight:800 900;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20B9,U+25CC,U+A8E0-A8FF;font-display:swap}
+@font-face{font-family:"Noto Sans Georgian";src:url(fonts/NotoSansGeorgian-400.woff2) format("woff2");font-weight:400 500;unicode-range:U+10A0-10FF,U+1C90-1CBF,U+2D00-2D2F;font-display:swap}
+@font-face{font-family:"Noto Sans Georgian";src:url(fonts/NotoSansGeorgian-700.woff2) format("woff2");font-weight:600 700;unicode-range:U+10A0-10FF,U+1C90-1CBF,U+2D00-2D2F;font-display:swap}
+@font-face{font-family:"Noto Sans Georgian";src:url(fonts/NotoSansGeorgian-800.woff2) format("woff2");font-weight:800 900;unicode-range:U+10A0-10FF,U+1C90-1CBF,U+2D00-2D2F;font-display:swap}
 @font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-400.woff2) format("woff2");font-weight:400 500;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}@font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-700.woff2) format("woff2");font-weight:600 700;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}@font-face{font-family:"Golos Text";src:url(fonts/GolosText-cyr-800.woff2) format("woff2");font-weight:800 900;unicode-range:U+0400-045F,U+0490-0491,U+2116;font-display:swap}
 :root{color-scheme:light dark;
 /* Buď v chille – dizajnový systém (jeden zdroj pravdy) */
 --red:#c8102e;--yel:#f2b705;--blu:light-dark(#0b4f8a,#3b7fd0);--grn:#2e7d32;--on:#101418;
 --bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#f4f2ee);--mut:light-dark(#555,#b5b0a8);--line:light-dark(#101418,#f4f2ee);--soft:light-dark(#f1efea,#1e1e1e);--card:light-dark(#ffffff,#191919);
---ff:"Atkinson Hyperlegible Next","Golos Text","Noto Sans Devanagari","Noto Sans Devanagari","Noto Sans Georgian",system-ui,sans-serif;
+--ff:"Atkinson Hyperlegible Next","Golos Text","Noto Sans Devanagari","Noto Sans Georgian","Noto Sans Devanagari","Noto Sans Georgian",system-ui,sans-serif;
 --t1:14px;--t2:16px;--t3:18px;--t4:21px;--t5:28px;--t6:clamp(30px,5.4vw,40px);--t7:clamp(31px,8.4vw,60px);
 --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:72px;
 --bw:2px;--bar:60px;--tab:64px;--ease:cubic-bezier(.2,.8,.2,1);--dur:240ms}
@@ -75,7 +78,7 @@ body:has(dialog[open]){overflow:hidden}dialog.sheet::backdrop{background:rgba(0,
 <svg viewBox="0 0 120 120" width="40" height="40" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="#c8102e"/><path d="M60 20c0-4 2-7 6-8" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M62 24c17 0 28 12 28 28 0 14-7 22-14 29-6 6-8 12-10 19-2 8-12 12-20 7-4-3-4-8 1-11 6-4 8-9 7-16-1-6-6-10-11-16-5-6-7-12-6-19 2-13 12-21 25-21z" fill="#fff"/><path d="M57 48c2-7 9-11 16-8 7 3 7 12 2 17-3 3-6 5-6 9" stroke="#c8102e" stroke-width="6" fill="none" stroke-linecap="round"/></svg>
 <span>Buď v chille</span></a>
 <nav class="mainnav" id="nav"></nav>
-<span class="langw"><label class="sr" for="lang" id="lang-l">Jazyk</label><span class="langc" id="langc" aria-hidden="true">SK</span><select id="lang"></select></span>
+<span class="langw"><button type="button" class="langb" id="langb" aria-haspopup="dialog"><span id="langc">SK</span><span class="sr" id="lang-l">Jazyk</span></button></span>
 <a class="sos" href="#karty" id="sos">112</a>
 </div></header>
 
@@ -162,6 +165,7 @@ footer{border-top:3px solid var(--line);padding:28px 0 40px;margin-top:20px}foot
 .revbar{background:var(--yel);color:#101418;padding:6px 0;font-size:14px;font-weight:600}
 </style>
 <div class="revbar" id="revbar" hidden><div class="wrap" id="revtext"></div></div>
+<dialog id="langd" aria-labelledby="langd-t"><div class="langd"><div class="langd-h"><h2 id="langd-t">Jazyk</h2><button type="button" class="btn" id="langd-x" aria-label="Zavrieť">✕</button></div><label class="sr" for="langq" id="langq-l">Hľadať</label><input type="search" id="langq" autocomplete="off"><ul id="langl" class="langl"></ul></div></dialog>
 <main id="main"><div class="wrap view" id="loading" style="min-height:100dvh"><p>…</p></div>
 <section class="view" id="v-domov" hidden></section>
 <section class="view" id="v-domacnost" hidden></section>
@@ -265,6 +269,10 @@ details.more{margin:12px 0;border-top:1px solid var(--line);border-bottom:1px so
 .cardl{list-style:none;padding:0;margin:8px 0 0;border-top:1px solid var(--line)}.cardl li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.cardl span{flex:1;display:flex;flex-direction:column;min-width:0}.cardl small{color:var(--mut)}.cardl .btn{flex:none;min-width:72px}
 .plist{list-style:none;padding:0;margin:16px 0;border-top:1px solid var(--line)}.plist>li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}.plist .mini{width:96px;height:136px;overflow:hidden;border:1px solid var(--line);position:relative;background:#fff;aspect-ratio:auto}.plist .mini>.a4{transform-origin:0 0;position:absolute;top:0;left:0;margin:0}.plist h2{font-size:var(--t3);margin:0 0 4px}.plist p{margin:0 0 6px;font-size:var(--t2)}.plist .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.plist .acts .btn{min-width:72px}
 .gdet{border-bottom:1px solid var(--line)}.gdet>summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center}.gdet>summary::-webkit-details-marker{display:none}.gdet>summary .grp{flex:1;margin:0;border:0}.gdet>summary::after{content:"+";font-weight:800;font-size:22px;padding:0 6px}.gdet[open]>summary::after{content:"−"}
+.langb{height:44px;min-width:52px;border:var(--bw) solid var(--line);background:var(--card);color:var(--ink);font-weight:800;font-size:16px;padding:0 10px;border-radius:var(--r,6px);cursor:pointer}
+#langd{border:0;padding:0;width:min(440px,100vw);max-height:90vh;border-radius:12px;background:var(--bg);color:var(--ink)}#langd::backdrop{background:rgba(0,0,0,.55)}.langd{padding:16px}.langd-h{display:flex;align-items:center;justify-content:space-between;gap:8px}.langd-h h2{margin:0}#langq{width:100%;height:48px;margin:12px 0;font-size:18px;padding:0 12px;border:var(--bw) solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+.langl{list-style:none;margin:0;padding:0;max-height:60vh;overflow:auto}.langl button{display:flex;width:100%;align-items:center;justify-content:space-between;min-height:52px;padding:8px 12px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:18px;text-align:left;cursor:pointer}.langl button span{color:var(--mut);font-size:14px}.langl button[aria-current=true]{background:var(--soft);font-weight:800}.langl button[aria-current=true] b::after{content:" ✓"}
+.pdflang{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 #printroot{display:none}
 </style>
 <style>
@@ -340,7 +348,7 @@ let LOC='sk-SK';
 const fmt=(n,d=0)=>{n=Number(n);if(!Number.isFinite(n))n=0;return n.toLocaleString(LOC,{maximumFractionDigits:d})};
 const clampInt=(v,a,b,def)=>{if(v===''||v==null||typeof v==='boolean')return def;v=Math.round(Number(v));return Number.isFinite(v)?Math.min(b,Math.max(a,v)):def};
 const KEY='bvch-v1',LKEY='bvch-lang';
-const LANGS=[['sk','Slovenčina','sk-SK'],['cs','Čeština','cs-CZ'],['hu','Magyar','hu-HU'],['rom','Romani čhib','sk-SK'],['uk','Українська','uk-UA'],['ru','Русский','ru-RU'],['pl','Polski','pl-PL'],['de','Deutsch','de-DE'],['en','English','en-GB'],['es','Español','es-ES'],['hi','हिन्दी','hi-IN']];
+const LANGS=[['sk','Slovenčina','sk-SK','Slovak slovensky'],['cs','Čeština','cs-CZ','Czech česky'],['hu','Magyar','hu-HU','Hungarian maďarsky'],['rom','Romani čhib','sk-SK','Romani rómsky'],['rue','Русиньскый','sk-SK','Rusyn rusínsky'],['uk','Українська','uk-UA','Ukrainian ukrajinsky'],['ru','Русский','ru-RU','Russian rusky'],['pl','Polski','pl-PL','Polish poľsky'],['de','Deutsch','de-DE','German nemecky'],['en','English','en-GB','English anglicky'],['fr','Français','fr-FR','French francúzsky'],['es','Español','es-ES','Spanish španielsky'],['sr','Srpski','sr-Latn-RS','Serbian srbsky'],['ka','ქართული','ka-GE','Georgian gruzínsky'],['hi','हिन्दी','hi-IN','Hindi hindsky']];
 let L={},SK={},LANG='sk',FEED=null;
 const BIDI=/[\u202A-\u202E\u2066-\u2069\u200E\u200F\u0000-\u0008\u000B\u000C\u000E-\u001F]/g;const clean=v=>String(v).normalize('NFKC').replace(BIDI,'');const isObj=x=>x&&typeof x==='object'&&!Array.isArray(x);
 function merge(a,b){if(!isObj(a))return b===undefined?a:b;const o={...a};if(isObj(b))for(const k of Object.keys(b)){if(!Object.hasOwn(a,k)||k==='__proto__'||k==='constructor'||k==='prototype')continue;const av=a[k],bv=b[k];if(isObj(av))o[k]=merge(av,bv);else if(Array.isArray(av))o[k]=Array.isArray(bv)&&bv.length===av.length?av.map((x,i)=>isObj(x)?merge(x,bv[i]):Array.isArray(x)?(Array.isArray(bv[i])&&bv[i].length===x.length?bv[i].map((y,j)=>typeof y===typeof x[j]||y===null?y:x[j]):x):(typeof bv[i]===typeof x?bv[i]:x)):av;else if(typeof bv===typeof av||(av===null))o[k]=bv;}return o}
@@ -454,7 +462,7 @@ const H2=(k)=>`<h2>${T(k)}</h2>`;
 function renderChrome(){
   document.documentElement.lang=LANG==='rom'?'rom':LANG;
   $('#skip').textContent=t('ui.skip');$('#brand').setAttribute('aria-label',t('ui.home_aria'));$('#nav').setAttribute('aria-label',t('ui.nav_aria'));$('#lang-l').textContent=t('ui.lang');
-  $('#langc').textContent=LANG.toUpperCase();$('#lang').innerHTML=LANGS.map(([c,n])=>`<option value="${c}"${c===LANG?' selected':''}>${esc(n)}</option>`).join('');
+  $('#langc').textContent=LANG.toUpperCase();$('#langb').setAttribute('aria-label',t('ui.lang')+': '+((LANGS.find(l=>l[0]===LANG)||[])[1]||''));
   $('#foot').innerHTML=`<div><b>Buď v chille</b><br><span class="note">${T('ui.footer_t')}</span></div><div><a href="#data">${T('views.data')}</a> · <a href="#nomad">${T('views.nomad')}</a> · <a href="https://www.minv.sk/swift_data/source/images/co-robit-v-pripade-krizy-alebo-ozbrojeneho-konfliktu.pdf">${T('ui.footer_mv')}</a> · <a href="https://www.shmu.sk">${T('ui.footer_shmu')}</a></div>`;
   const rv=L.meta?.review;$('#revbar').hidden=!rv;$('#revtext').textContent=rv?t('ui.review_note'):'';
 }
@@ -665,9 +673,9 @@ function renderMind(){
 /* ---------- tlač ---------- */
 function renderPrint(){
   $('#v-tlac').innerHTML=`<div class="wrap"><h1>${T('print.h1')}</h1><p>${T('print.lead')} <a href="https://www.minv.sk/swift_data/source/images/co-robit-v-pripade-krizy-alebo-ozbrojeneho-konfliktu.pdf">${T('print.mv')}</a></p>
-  <ul class="plist">${PRINTS.map(k=>{const it=L.print?.items?.[k]||SK.print.items[k];return `<li><div class="mini" data-mini="${k}" aria-hidden="true" inert></div><div><h2>${esc(it[0])}</h2><p>${esc(it[1])}</p><p class="note">${T('print.pages',{n:pageCount(k)})}</p><p class="acts"><button class="btn r" type="button" data-pdf="${k}" aria-label="${T('print.pdf')}: ${esc(it[0])}">PDF</button><button class="btn" type="button" data-view="${k}">${T('print.view')}</button></p></div></li>`}).join('')}</ul>
+  <p class="pdflang"><span>${T('print.lang')}:</span> <button type="button" class="btn" id="pdflangb" aria-haspopup="dialog">${esc((LANGS.find(l=>l[0]===(PDFLANG||LANG))||[])[1]||'')}</button></p><ul class="plist">${PRINTS.map(k=>{const it=L.print?.items?.[k]||SK.print.items[k];return `<li><div class="mini" data-mini="${k}" aria-hidden="true" inert></div><div><h2>${esc(it[0])}</h2><p>${esc(it[1])}</p><p class="note">${T('print.pages',{n:withPdfLang(()=>pageCount(k))})}</p><p class="acts"><button class="btn r" type="button" data-pdf="${k}" aria-label="${T('print.pdf')}: ${esc(it[0])}">PDF</button><button class="btn" type="button" data-view="${k}">${T('print.view')}</button></p></div></li>`}).join('')}</ul>
   <p class="note" id="pdf-status" aria-live="polite" style="margin-top:12px"></p><div id="book" style="margin-top:20px"></div></div>`;
-  requestAnimationFrame(()=>{for(const m of $$('[data-mini]')){const w=m.clientWidth||260;const h=document.createElement('div');h.innerHTML=bookHtml(m.dataset.mini);const first=h.querySelector('.a4');if(first){first.style.transform=`scale(${w/794})`;m.replaceChildren(first);fitPages(m)}}});
+  requestAnimationFrame(()=>{for(const m of $$('[data-mini]')){const w=m.clientWidth||260;const h=document.createElement('div');h.innerHTML=withPdfLang(()=>bookHtml(m.dataset.mini));const first=h.querySelector('.a4');if(first){first.style.transform=`scale(${w/794})`;m.replaceChildren(first);fitPages(m)}}});
 }
 const PGN={"sk":{"kids":8,"adult":8,"onekg":1,"onezs":1,"onead":1,"fam":4},"cs":{"kids":8,"adult":8,"onekg":1,"onezs":1,"onead":1,"fam":4},"hu":{"kids":9,"adult":10,"onekg":1,"onezs":1,"onead":1,"fam":4},"rom":{"kids":9,"adult":8,"onekg":1,"onezs":1,"onead":1,"fam":4},"uk":{"kids":9,"adult":10,"onekg":1,"onezs":1,"onead":1,"fam":4},"ru":{"kids":9,"adult":10,"onekg":1,"onezs":1,"onead":1,"fam":4},"pl":{"kids":8,"adult":10,"onekg":1,"onezs":1,"onead":1,"fam":4},"de":{"kids":9,"adult":10,"onekg":1,"onezs":1,"onead":1,"fam":4},"en":{"kids":9,"adult":10,"onekg":1,"onezs":1,"onead":1,"fam":4},"es":{"kids":9,"adult":9,"onekg":1,"onezs":1,"onead":1,"fam":4},"hi":{"kids":8,"adult":8,"onekg":1,"onezs":1,"onead":1,"fam":4}};
 function pageCount(k){const n=PGN[LANG]?.[k];if(n)return n;const h=document.createElement('div');h.innerHTML=bookHtml(k);return h.querySelectorAll('.a4').length}
@@ -833,6 +841,14 @@ const fileName=k=>('bud-v-chille-'+k+'-'+LANG).replace(/[^a-z0-9-]/gi,'');
 /* dlhé zoznamy: skupiny ako rozbaľovacie sekcie, stav sa pamätá */
 const GOPEN={};function groupify(root,key){if(!root)return;const gs=[...root.querySelectorAll(':scope .grp')].filter(g=>!g.closest('details.gdet'));if(gs.length<3)return;gs.forEach((g,i)=>{const d=document.createElement('details');d.className='gdet';const id=key+':'+i;d.open=GOPEN[id]??(i===0);d.addEventListener('toggle',()=>{GOPEN[id]=d.open});const sm=document.createElement('summary');g.before(d);let n=g.nextElementSibling;const move=[];while(n&&!n.classList.contains('grp')){move.push(n);n=n.nextElementSibling}sm.append(g);d.append(sm,...move)})}
 new MutationObserver(()=>{groupify(document.querySelector('#g-list'),'g');const f=document.querySelector('#v-zasoby .grp');if(f)groupify(f.parentElement,'f')}).observe(document.getElementById('main'),{childList:true,subtree:true});
+
+/* výber jazyka: zoznam s vyhľadávaním (web aj PDF) */
+let LPICK=null;function openLangs(target){LPICK=target;const d=$('#langd');$('#langd-t').textContent=target==='pdf'?t('print.lang'):t('ui.lang');$('#langq').placeholder=t('ui.lang_search');$('#langq-l').textContent=t('ui.lang_search');$('#langd-x').setAttribute('aria-label',t('ui.close'));$('#langq').value='';fillLangs();d.showModal();$('#langq').focus()}
+function fillLangs(){const q=$('#langq').value.trim().toLowerCase(),cur=LPICK==='pdf'?(PDFLANG||LANG):LANG;$('#langl').innerHTML=LANGS.filter(([c,n,,e])=>!q||(c+' '+n+' '+(e||'')).toLowerCase().includes(q)).map(([c,n])=>`<li><button type="button" data-lang="${c}" lang="${c}" aria-current="${c===cur}"><b>${esc(n)}</b><span>${c.toUpperCase()}</span></button></li>`).join('')||`<li class="note">—</li>`}
+document.addEventListener('input',e=>{if(e.target.id==='langq')fillLangs()});
+document.addEventListener('click',async e=>{if(e.target.closest('#langb')){openLangs('web');return}if(e.target.closest('#langd-x')){$('#langd').close();return}if(e.target.closest('#pdflangb')){openLangs('pdf');return}const b=e.target.closest('[data-lang]');if(!b)return;const c=b.dataset.lang;$('#langd').close();if(LPICK==='pdf'){await getPack(c);PDFLANG=c;renderPrint();const x=$('#pdflangb');x&&x.focus()}else{await setLang(c);const x=$('#langb');x&&x.focus()}});
+const PACKS={};let PDFLANG=null;async function getPack(c){if(c==='sk')return SK;if(!PACKS[c]){try{PACKS[c]=merge(SK,await fetchJson(`i18n/${c}.json?v=${BUILD}`))}catch(e){return null}}needFont(c);return PACKS[c]}
+function withPdfLang(fn){const c=PDFLANG;if(!c||c===LANG)return fn();const p=c==='sk'?SK:PACKS[c];if(!p)return fn();const o=[L,LANG,LOC];L=p;LANG=c;LOC=(LANGS.find(l=>l[0]===c)||[])[2]||'sk-SK';try{return fn()}finally{[L,LANG,LOC]=o}}
 function zoomBook(){const z=$('#book .bkz');if(!z)return;const w=$('#book').clientWidth,k=Math.min(1,Math.max(.3,w/794));z.style.transform=`scale(${k})`;z.style.transformOrigin='0 0';z.parentElement.style.height=(z.offsetHeight*k)+'px';z.parentElement.style.overflow='hidden'}
 addEventListener('resize',()=>zoomBook());
 function standalone(k){const all=$$('style').map(s=>s.textContent).join('\n'),a=all.indexOf('/*P{*/'),b=all.indexOf('/*}P*/');const ff=all.match(/@font-face\{[^}]*\}/g)||[];const css=ff.join('').replace(/url\(fonts\//g,'url(https://vchille.sk/fonts/')+(a>=0&&b>a?all.slice(a,b):all)+pageCss(k).replace(/<\/?style>/g,'');return `<!DOCTYPE html><html lang="${LANG}"><head><meta charset="utf-8"><title>${esc(titleOf(k))}</title><style>${css}\nbody{background:#ddd;padding:20px 0}@media print{body{background:#fff;padding:0}.noprint{display:none}}</style></head><body><p class="noprint" style="text-align:center">${T('print.hint')}</p>${bookHtml(k)}<script>(${fitPages.toString()})(document);document.fonts&&document.fonts.ready.then(()=>(${fitPages.toString()})(document))<\/script></body></html>`}
@@ -847,7 +863,7 @@ async function makePdf(k){
 function detectLang(){try{const s=localStorage.getItem(LKEY);if(s&&LANGS.some(l=>l[0]===s))return s}catch(e){}const list=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'sk']).map(x=>String(x).toLowerCase());for(const x of list){const p=x.split('-')[0];if(['rom','rmy','rmc','rmn'].includes(p))return 'rom';if(LANGS.some(l=>l[0]===p))return p;if(['be','rue'].includes(p))return 'uk'}return 'sk'}
 async function fetchJson(u){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json()}
 let fontsAdded={};
-function needFont(code){const m={ka:'Noto+Sans+Georgian'}[code];if(!m||fontsAdded[m])return;fontsAdded[m]=1;const l=document.createElement('link');l.rel='stylesheet';l.href=`https://fonts.googleapis.com/css2?family=${m}:wght@400;600;700;800&display=swap`;document.head.appendChild(l)}
+function needFont(code){const m={}[code];if(!m||fontsAdded[m])return;fontsAdded[m]=1;const l=document.createElement('link');l.rel='stylesheet';l.href=`https://fonts.googleapis.com/css2?family=${m}:wght@400;600;700;800&display=swap`;document.head.appendChild(l)}
 async function setLang(code){
   if(!LANGS.some(l=>l[0]===code))code='sk';
   let pack=SK;if(code!=='sk'){try{pack=merge(SK,await fetchJson(`i18n/${code}.json?v=${BUILD}`))}catch(e){pack=SK;code='sk'}}
@@ -885,9 +901,9 @@ document.addEventListener('click',async e=>{
   if(ds.cp!=null){copy(ds.cp);return}
   if(ds.copy){const m={shop:()=>t('food.shop_t')+'\n'+FOOD.filter(f=>S.food.buy[f[0]]).map(f=>`- ${S.food.buy[f[0]]} × ${fname(f[0])} (${fpack(f[0])})`).join('\n'),gear:()=>t('gear.copy_t')+'\n'+gearItems().filter(g=>(S.gear[g.id]||0)<g.q).map(g=>`- ${g.q-(S.gear[g.id]||0)} × ${t('gi.'+g.id)}`).join('\n'),bag:()=>t('bag.copy_t')+'\n'+bagItems().map(x=>`[${S.bag[x[0]]?'x':' '}] ${bagName(x[0])}`).join('\n'),plan:planText};if(m[ds.copy])copy(m[ds.copy]());return}
   if(ds.html){saveFile(fileName(ds.html)+'.html',standalone(ds.html),'text/html');return}
-  if(ds.pdf){makePdf(ds.pdf);return}
+  if(ds.pdf){withPdfLang(()=>makePdf(ds.pdf));return}
   if(ds.cardpdf){const id=ds.cardpdf;if(id!=='*'&&!CARDS.includes(id))return;CARD_ONLY=id;try{openPrint('cards')}finally{CARD_ONLY=null}return}
-  if(ds.view){const bk=$('#book');if(!bk)return;if(ds.view==='close'){const k=bk.dataset.open;bk.innerHTML='';bk.dataset.open='';if(k&&PRINTS.includes(k))document.querySelector(`button[data-view="${k}"]`)?.focus();return}bk.dataset.open=ds.view;bk.innerHTML=`<p><button class="btn" type="button" data-view="close">${T('print.close')}</button></p><div class="bkw"><div class="bkz">${bookHtml(ds.view)}</div></div>`;fitPages(bk);zoomBook();bk.scrollIntoView();return}
+  if(ds.view){return withPdfLang(()=>{const bk=$('#book');if(!bk)return;if(ds.view==='close'){const k=bk.dataset.open;bk.innerHTML='';bk.dataset.open='';if(k&&PRINTS.includes(k))document.querySelector(`button[data-view="${k}"]`)?.focus();return}bk.dataset.open=ds.view;bk.innerHTML=`<p><button class="btn" type="button" data-view="close">${T('print.close')}</button></p><div class="bkw"><div class="bkz">${bookHtml(ds.view)}</div></div>`;fitPages(bk);zoomBook();bk.scrollIntoView()})}
   if(ds.more){openMore();return}
   switch(b.id){
   case 'hh-done':S.done.hh=true;save();location.hash='audit';return;
@@ -907,7 +923,6 @@ document.addEventListener('click',async e=>{
   }
 });
 document.addEventListener('change',e=>{const x=e.target,ds=x.dataset;
-  if(x.id==='lang'){setLang(x.value).then(()=>{const l=$('#lang');l&&l.focus({preventScroll:true})});return}
   if(x.id==='nt'){NF.topic=x.value;renderNews();return}
   if(ds.sel){const k=ds.sel.split('.')[1];if(ENUM[k]?.includes(x.value)){setP(ds.sel,x.value);save()}return}
   if(ds.bool){setP(ds.bool,x.checked);save();if(route()==='zasoby')renderFood();return}

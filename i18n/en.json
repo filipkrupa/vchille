@@ -57,7 +57,8 @@
 "print_hint": "In the print window, choose Save as PDF.",
 "read": "Readability",
 "sp": "More spacing",
-"calm": "Calm background"
+"calm": "Calm background",
+"lang_search": "Search language"
 },
 "home": {
 "pill": "Totally free · no sign-up · your data stays with you",
@@ -1460,7 +1461,8 @@ null,
 "Made from your calculators: shopping lists, gear, go-bag and tasks to tick off and fill in."
 ]
 },
-"list_pdf": "Download list (PDF)"
+"list_pdf": "Download list (PDF)",
+"lang": "PDF language"
 },
 "kids": {
 "foot": "Mission: Buď v chille",

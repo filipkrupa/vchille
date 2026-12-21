@@ -57,7 +57,8 @@
 "print_hint": "A nyomtatási ablakban válaszd a Mentés PDF-ként lehetőséget.",
 "read": "Olvashatóság",
 "sp": "Nagyobb térköz",
-"calm": "Nyugodt háttér"
+"calm": "Nyugodt háttér",
+"lang_search": "Nyelv keresése"
 },
 "home": {
 "pill": "Teljesen ingyenes · regisztráció nélkül · az adatok nálad maradnak",
@@ -1460,7 +1461,8 @@ null,
 "A kalkulátoraid alapján: bevásárlólisták, felszerelés, hátizsák és feladatok kipipáláshoz és kiegészítéshez."
 ]
 },
-"list_pdf": "Lista letöltése (PDF)"
+"list_pdf": "Lista letöltése (PDF)",
+"lang": "PDF nyelve"
 },
 "kids": {
 "foot": "Küldetés: Buď v chille",

@@ -57,7 +57,8 @@
 "print_hint": "Andre tlač le „Uložiť ako PDF“.",
 "read": "Lokeder te genel",
 "sp": "Bareder than maškar",
-"calm": "Pokojno farba"
+"calm": "Pokojno farba",
+"lang_search": "Rode čhib"
 },
 "home": {
 "pill": "Savoro bi love · bi registrácia · o dáta ačhen paš tu",
@@ -1460,7 +1461,8 @@ null,
 "Kerdo pal tire kalkulačky: zoznamy vaš nákup, veci, batohos the buťi te označines the te pisines."
 ]
 },
-"list_pdf": "Stiahnin zoznamos (PDF)"
+"list_pdf": "Stiahnin zoznamos (PDF)",
+"lang": "Čhib PDF"
 },
 "kids": {
 "foot": "Misia: Buď v chille",

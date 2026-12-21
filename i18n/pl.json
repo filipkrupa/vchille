@@ -57,7 +57,8 @@
 "print_hint": "W oknie drukowania wybierz Zapisz jako PDF.",
 "read": "Czytelność",
 "sp": "Większe odstępy",
-"calm": "Spokojne tło"
+"calm": "Spokojne tło",
+"lang_search": "Szukaj języka"
 },
 "home": {
 "pill": "Całkiem za darmo · bez rejestracji · dane zostają u ciebie",
@@ -1460,7 +1461,8 @@ null,
 "Na miarę z twoich kalkulatorów: listy zakupów, wyposażenie, plecak i zadania do odhaczania i dopisywania."
 ]
 },
-"list_pdf": "Pobierz listę (PDF)"
+"list_pdf": "Pobierz listę (PDF)",
+"lang": "Język PDF"
 },
 "kids": {
 "foot": "Misja: Buď v chille",
