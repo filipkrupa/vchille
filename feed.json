@@ -112,62 +112,6 @@
  ],
  "items": [
   {
-   "src": "gdacs",
-   "title": "Green forest fire notification in South Sudan",
-   "date": "2026-12-21",
-   "url": "https://www.gdacs.org/",
-   "sum": "On 19/12/2026, a forest fire started in South Sudan, until 20/12/2026.",
-   "auto": true
-  },
-  {
-   "src": "gdacs",
-   "title": "Green forest fire notification in Ethiopia, South Sudan",
-   "date": "2026-12-21",
-   "url": "https://www.gdacs.org/",
-   "sum": "On 18/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-   "auto": true
-  },
-  {
-   "src": "gdacs",
-   "title": "Green forest fire notification in Chad",
-   "date": "2026-12-21",
-   "url": "https://www.gdacs.org/",
-   "sum": "On 16/12/2026, a forest fire started in Chad, until 20/12/2026.",
-   "auto": true
-  },
-  {
-   "src": "gdacs",
-   "title": "Green flood alert in Bolivia",
-   "date": "2026-12-21",
-   "url": "https://www.gdacs.org/",
-   "sum": "On 15/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "auto": true
-  },
-  {
-   "src": "gdacs",
-   "title": "Green forest fire notification in Ghana",
-   "date": "2026-12-21",
-   "url": "https://www.gdacs.org/",
-   "sum": "On 15/12/2026, a forest fire started in Ghana, until 20/12/2026.",
-   "auto": true
-  },
-  {
-   "src": "gdacs",
-   "title": "Green forest fire notification in Cameroon",
-   "date": "2026-12-21",
-   "url": "https://www.gdacs.org/",
-   "sum": "On 14/12/2026, a forest fire started in Cameroon, until 17/12/2026.",
-   "auto": true
-  },
-  {
-   "src": "gdacs",
-   "title": "Green forest fire notification in Senegal, Gambia",
-   "date": "2026-12-21",
-   "url": "https://www.gdacs.org/",
-   "sum": "On 14/12/2026, a forest fire started in Senegal, Gambia, until 17/12/2026.",
-   "auto": true
-  },
-  {
    "src": "usgs",
    "title": "M 7.1 - East of Hokkaido, Japan",
    "date": "2026-12-21",
