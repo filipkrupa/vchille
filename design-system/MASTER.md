@@ -51,7 +51,7 @@ Jeden systém pre všetky PDF. Nové materiály sa skladajú len z týchto dielo
 | Rodina, osobné | čierna #1b1f24 | Rodinný list, zošit, karty, zoznamy, plán |
 
 ### Diely
-- **Obálka** (`COVER`, viacstranové brožúry): značka hore (logo + „Buď v chille“ + vchille.sk), veľký farebný panel s jedným piktogramom, názov 52 px, podnadpis, poznámka o zdroji dole.
+- **Obálka** (`COVER`, viacstranové brožúry): pruh 10 px v akcentovej farbe, značka (logo + „Buď v chille“ + vchille.sk), jedna veľká linková ikona, názov 52 px, podnadpis, poznámka o zdroji dole. Žiadny farebný panel.
 - **Prvá strana** (`TOP`, jednostranové materiály, karty, zoznamy, zošit): pruh 10 px v akcentovej farbe, značka, nadpis 34 px.
 - **Ďalšie strany** (`HD`): malé logo + nadpis, čiara pod ním.
 - **Päta**: „Buď v chille · názov · vchille.sk“ vľavo, „strana / počet“ vpravo (okraje strany v tlači).
@@ -59,3 +59,9 @@ Jeden systém pre všetky PDF. Nové materiály sa skladajú len z týchto dielo
 
 ### Jednostranové materiály
 Musia sa zmestiť na 1 A4 v každom jazyku. `fitPages` postupne zhusťuje medzery a v krajnom prípade zmenší písmo na 15 px (11,25 pt). Ak sa ani tak nezmestia, dokument dostane druhú stranu, obsah sa nikdy neoreže.
+
+### Šetrenie atramentom (pravidlo od 21. 12. 2026)
+- Žiadne veľké plochy sýtych farieb. Farba len ako tenký pruh, rámik, čiara ikony alebo text.
+- Žiadne geometrické ilustrácie (štvorec/kruh/trojuholník, geometrický maskot). Ilustrácie = linkové ikony Tabler Icons (MIT), hrúbka 1,2–1,6, cez `ICO(názov, veľkosť, farba)`.
+- Zvýraznenia (112, dôležité upozornenia) sú orámované, nie vyplnené. Signálne karty do okna: biely papier, hrubý farebný rám, veľké farebné slovo.
+- Svetlo-sivé podklady (#f6f7f8) len pre malé boxy.
