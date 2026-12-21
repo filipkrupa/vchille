@@ -1580,7 +1580,8 @@ null,
 "date": "Datum:",
 "sign": "Unterschrift:",
 "know": "weiß ich ohne Zettel",
-"escape": "Mal unsere Wohnung oder unser Haus und zwei Wege nach draußen:"
+"escape": "Mal unsere Wohnung oder unser Haus und zwei Wege nach draußen:",
+"mnemo": "Merk dir: Die 0 ist ein See, aus dem die Feuerwehr Wasser holt. Die 5 ist ein Mensch im Rollstuhl, dem der Rettungsdienst hilft. Die 8 sind die Handschellen der Polizei."
 },
 "adult": {
 "foot": "Handbuch für den Haushalt",

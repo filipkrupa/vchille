@@ -1580,7 +1580,8 @@ null,
 "date": "Dátum:",
 "sign": "Podpis:",
 "know": "viem bez papiera",
-"escape": "Nakresli náš byt alebo dom a dve cesty von:"
+"escape": "Nakresli náš byt alebo dom a dve cesty von:",
+"mnemo": "Zapamätaj si: 0 je jazero, odkiaľ hasiči berú vodu. 5 je vozíčkar, ktorému pomôže záchranka. 8 sú putá policajta."
 },
 "adult": {
 "foot": "Príručka pre domácnosť",

@@ -65,3 +65,23 @@ Musia sa zmestiť na 1 A4 v každom jazyku. `fitPages` postupne zhusťuje medzer
 - Žiadne geometrické ilustrácie (štvorec/kruh/trojuholník, geometrický maskot). Ilustrácie = linkové ikony Tabler Icons (MIT), hrúbka 1,2–1,6, cez `ICO(názov, veľkosť, farba)`.
 - Zvýraznenia (112, dôležité upozornenia) sú orámované, nie vyplnené. Signálne karty do okna: biely papier, hrubý farebný rám, veľké farebné slovo.
 - Svetlo-sivé podklady (#f6f7f8) len pre malé boxy.
+
+### Mnemotechnické obrázky pre deti (zoznam, používať všade rovnako)
+| Čo si zapamätať | Obrázok | Kde |
+|---|---|---|
+| 150 hasiči | 0 je jazero s vlnkami (odtiaľ berú vodu), modrá čiara | Misia s. 2–3, A4 škola |
+| 155 záchranka | 5 je vozíčkar (Tabler wheelchair), červená čiara | Misia, A4 škola |
+| 158 polícia | 8 sú putá (dva krúžky so zámkom), modrá čiara | Misia, A4 škola |
+| 112 | veľké červené číslo v rámiku + telefón | všade |
+| Keď niečo húka / zhasne svetlo | zvonček (bell-ringing) | A4 škôlka |
+| Číslo pomoci | telefón (phone-call) | A4 škôlka |
+| Moje meno a adresa | menovka (id-badge-2) | A4 škôlka |
+| Cudzí človek | ruka stop (hand-stop) | A4 škôlka, pravidlá |
+| Dym | plameň (flame), ísť dole pri zemi | A4 škôlka |
+| Veľká voda | schody hore (stairs-up), nie do pivnice | A4 škôlka |
+| Strach | balón = nafúknem papričku (balloon) | A4 škôlka, Keď mám strach |
+| Hračka a kartička | hračka (horse-toy) | A4 škôlka |
+| Zastav sa / Počúvaj / Pomôž | ruka, ucho, srdce | Moje tri zlaté pravidlá |
+| Maskot Čili | linková paprička (Tabler pepper), červená | celá Misia |
+
+Číslice sú v `NUMPIC(číslo, výška)`, ikony v `ICO(názov, veľkosť, farba)`.

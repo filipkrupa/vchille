@@ -1580,7 +1580,8 @@ null,
 "date": "Dátum:",
 "sign": "Aláírás:",
 "know": "papír nélkül tudom",
-"escape": "Rajzold le a lakásunkat vagy házunkat, és két kivezető utat:"
+"escape": "Rajzold le a lakásunkat vagy házunkat, és két kivezető utat:",
+"mnemo": "Jegyezd meg: a 0 egy tó, ahonnan a tűzoltók vizet visznek. Az 5 egy kerekesszékes ember, akinek a mentő segít. A 8 a rendőr bilincse."
 },
 "adult": {
 "foot": "Kézikönyv a háztartásnak",

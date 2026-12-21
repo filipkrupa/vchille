@@ -1580,7 +1580,8 @@ null,
 "date": "Fecha:",
 "sign": "Firma:",
 "know": "me lo sé sin papel",
-"escape": "Dibuja tu casa y dos salidas:"
+"escape": "Dibuja tu casa y dos salidas:",
+"mnemo": "Recuerda: el 0 es un lago de donde los bomberos sacan agua. El 5 es una persona en silla de ruedas a la que ayuda la ambulancia. El 8 son las esposas de la policía."
 },
 "adult": {
 "foot": "Guía para el hogar",

@@ -1580,7 +1580,8 @@ null,
 "date": "Date:",
 "sign": "Signature:",
 "know": "I know it by heart",
-"escape": "Draw our flat or house and two ways out:"
+"escape": "Draw our flat or house and two ways out:",
+"mnemo": "Remember: 0 is a lake where firefighters get water. 5 is a person in a wheelchair the ambulance helps. 8 is a pair of police handcuffs."
 },
 "adult": {
 "foot": "Household guide",

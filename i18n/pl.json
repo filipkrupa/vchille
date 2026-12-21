@@ -1580,7 +1580,8 @@ null,
 "date": "Data:",
 "sign": "Podpis:",
 "know": "wiem bez kartki",
-"escape": "Narysuj nasze mieszkanie albo dom i dwie drogi na zewnątrz:"
+"escape": "Narysuj nasze mieszkanie albo dom i dwie drogi na zewnątrz:",
+"mnemo": "Zapamiętaj: 0 to jezioro, z którego strażacy biorą wodę. 5 to osoba na wózku, której pomoże karetka. 8 to kajdanki policjanta."
 },
 "adult": {
 "foot": "Poradnik dla domu",
