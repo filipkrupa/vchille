@@ -121,6 +121,30 @@
   },
   {
    "src": "usgs",
+   "title": "M 7.4 - 274 km ESE of Attu Station, Alaska",
+   "date": "2026-12-21",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+   "sum": "",
+   "auto": true
+  },
+  {
+   "src": "reliefweb",
+   "title": "Ukraine — Displacement and Return Report — General Population Survey Round 26 (October–December 2026)",
+   "date": "2026-12-21",
+   "url": "https://reliefweb.int/report/ukraine/ukraine-displacement-and-return-report-general-population-survey-round-26-october-december-2026",
+   "sum": "",
+   "auto": true
+  },
+  {
+   "src": "reliefweb",
+   "title": "Italy weekly sea arrivals update - 21 December 2026",
+   "date": "2026-12-21",
+   "url": "https://reliefweb.int/report/italy/italy-weekly-sea-arrivals-update-21-december-2026",
+   "sum": "",
+   "auto": true
+  },
+  {
+   "src": "usgs",
    "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
    "date": "2026-12-20",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
@@ -299,7 +323,8 @@
    "title": "Horských záchranárov od 15. decembra privoláte aj na čísle 153",
    "date": "2026-12-15",
    "url": "https://www.minv.sk/?tlacove-spravy&sprava=horskych-zachranarov-od-15-decembra-privolate-aj-na-cisle-153",
-   "sum": "Horská záchranná služba má nové bezplatné tiesňové číslo 153; číslo 18 300 aj linka 112 naďalej fungujú."
+   "sum": "Horská záchranná služba má od 15. decembra 2026 nové tiesňové číslo 153. Volanie je bezplatné. Doterajšie číslo 18 300 aj linka 112 fungujú naďalej. Pomoc si môžete privolať aj cez",
+   "auto": true
   },
   {
    "src": "minv",
@@ -316,6 +341,14 @@
    "sum": "23. a 31. decembra budú klientske centrá a úrady MV SR otvorené iba dopoludnia – doklady vybavte radšej skôr."
   },
   {
+   "src": "minv",
+   "title": "Nové verejné obstarávanie na pokrývky hlavy pre policajtov a hasičov prinieslo úsporu trištvrte milióna eur",
+   "date": "2026-12-14",
+   "url": "https://www.minv.sk/?tlacove-spravy&sprava=nove-verejne-obstaravanie-na-pokryvky-hlavy-pre-policajtov-a-hasicov-prinieslo-usporu-tristvrte-miliona-eur",
+   "sum": "Rozhodnutie ministra vnútra SR Matúša Šutaja Eštoka z mája 2025 vypovedať pôvodné rámcové dohody so spoločnosťou Rempo na dodávku pokrývok hlavy pre policajtov a hasičov a následne vo februári 2026",
+   "auto": true
+  },
+  {
    "src": "skcert",
    "title": "Mimoriadne varovanie pred zvýšeným rizikom kybernetických útokov",
    "date": "2026-12-14",
@@ -327,7 +360,7 @@
    "title": "EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designated",
    "date": "2026-12-11",
    "url": "https://www.ecdc.europa.eu/en/news-events/eus-ability-respond-health-threats-increase-three-new-eu-reference-laboratories-public",
-   "sum": "A significant step has been taken towards reinforcing the European Union’s capacity to respond to serious cross-border health threats after the European Commission has designated three new EU Reference Laboratories (EURLs) for Public Health.",
+   "sum": "A significant step has been taken towards reinforcing the European Union’s capacity to respond to serious cross-border health threats after the European Commission has designated three new EU Reference Laboratories (EUR…",
    "auto": true
   },
   {
@@ -343,6 +376,30 @@
    "date": "2026-12-10",
    "url": "https://www.ecdc.europa.eu/en/news-events/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu",
    "sum": "Salmonella in eggs and egg products accounted for most foodborne outbreaks and hospitalisations in 2025, according to the latest EU One Health Zoonoses Report.",
+   "auto": true
+  },
+  {
+   "src": "minv",
+   "title": "Vláda schválila 1,5 milióna eur na núdzové ubytovanie obyvateľov Kolačkova",
+   "date": "2026-12-09",
+   "url": "https://www.minv.sk/?tlacove-spravy&sprava=vlada-schvalila-1-5-miliona-eur-na-nudzove-ubytovanie-obyvatelov-kolackova",
+   "sum": "Vláda SR schválila použitie 1,5 milióna eur z rezervy na riešenie krízových situácií na opatrenia civilnej ochrany po požiari v Kolačkove v okrese Stará Ľubovňa. Peniaze sú určené najmä na dočasné",
+   "auto": true
+  },
+  {
+   "src": "minv",
+   "title": "Vláda schválila úhradu viac ako 3,6 milióna eur za záchranné práce pri 63 mimoriadnych situáciách",
+   "date": "2026-12-09",
+   "url": "https://www.minv.sk/?tlacove-spravy&sprava=vlada-schvalila-uhradu-viac-ako-3-6-miliona-eur-za-zachranne-prace-pri-63-mimoriadnych-situaciach",
+   "sum": "Vláda SR schválila návrh ministra vnútra na úhradu výdavkov vo výške 3 617 641,81 eura za záchranné práce a ďalšie opatrenia civilnej ochrany počas 63 vyhlásených mimoriadnych situácií v 25 okresoch.",
+   "auto": true
+  },
+  {
+   "src": "minv",
+   "title": "Vďaka finančnej podpore EÚ posilnia záchranné kapacity Slovenska dva nové vrtuľníky",
+   "date": "2026-12-09",
+   "url": "https://www.minv.sk/?tlacove-spravy&sprava=vdaka-financnej-podpore-eu-posilnia-zachranne-kapacity-slovenska-dva-nove-vrtulniky",
+   "sum": "Ministerstvo vnútra Slovenskej republiky pokračuje v modernizácii svojej leteckej flotily. Na základe rámcovej dohody so spoločnosťou Airbus Helicopters záväzne objednáva dva nové viacúčelové",
    "auto": true
   },
   {
@@ -364,7 +421,7 @@
    "title": "Košice získali protipovodňovú ochranu pred storočnou vodou",
    "date": "2026-12-07",
    "url": "https://www.svp.sk/2026/12/07/kosice-ziskali-protipovodnovu-ochranu-pred-storocnou-vodou/",
-   "sum": "Košice získali protipovodňovú ochranu pred storočnou vodou Bezmála dva kilometre spevnených protipovodňových pásov, brehov riek, jazier a mobilných hradení, ako aj ďalšie protipovodňové opatrenia v Košiciach zvýšia ochranu mesta a jeho obyvateľov pred povodňami na rieke Hornád.…",
+   "sum": "Košice získali protipovodňovú ochranu pred storočnou vodou Bezmála dva kilometre spevnených protipovodňových pásov, brehov riek, jazier a mobilných hradení, ako aj ďalšie protipovodňové opatrenia v Košiciach zvýšia ochr…",
    "auto": true
   },
   {
@@ -372,7 +429,7 @@
    "title": "Nevyhovujúci výrobok – K-Classic sleďové filety à la Matjes v repkovom oleji, 250 g",
    "date": "2026-12-04",
    "url": "https://svps.sk/nevyhovujuci-vyrobok-k-classic-sledove-filety-a-la-matjes-v-repkovom-oleji-250-g/",
-   "sum": "Spoločnosť Kaufland Slovenská republika, v. o. s., oznámila Štátnej veterinárnej a potravinovej správe Slovenskej republiky a príslušným RVPS nebezpečnú potravinu Výrobok Zistenie Na základe dodatočnej úradnej kontroly vykonanej v distribučnom centre Kaufland Ilava – Klobušice b…",
+   "sum": "Spoločnosť Kaufland Slovenská republika, v. o. s., oznámila Štátnej veterinárnej a potravinovej správe Slovenskej republiky a príslušným RVPS nebezpečnú potravinu Výrobok Zistenie Na základe dodatočnej úradnej kontroly…",
    "auto": true
   },
   {
@@ -401,6 +458,14 @@
    "src": "minv",
    "title": "Pre hroziaci zosuv pôdy v Kolačkove v okrese Stará Ľubovňa zasadal Ústredný krízový štáb",
    "date": "2026-12-02",
+   "url": "https://www.minv.sk/?tlacove-spravy&sprava=pre-hroziaci-zosuv-pody-v-kolackove-v-okrese-stara-lubovna-zasadal-ustredny-krizovy-stab",
+   "sum": "Témou zasadnutia Ústredného krízového štábu v stredu 2. decembra 2026 v Bratislave bolo riešenie mimoriadnej situácie v obci Kolačkov v okrese Stará Ľubovňa. Na základe odborných stanovísk geológov a",
+   "auto": true
+  },
+  {
+   "src": "minv",
+   "title": "Pre hroziaci zosuv pôdy v Kolačkove v okrese Stará Ľubovňa zasadal Ústredný krízový štáb",
+   "date": "2026-12-02",
    "url": "https://www.minv.sk/?tlacove-spravy&sprava=pre-hroziaci-zosuv-pody-v-kolackove-v-okrese-stara-lubovna-zasadal-ustredny-kri",
    "sum": "Ústredný krízový štáb riešil mimoriadnu situáciu v Kolačkove, kde po požiari hrozí aj zosuv pôdy."
   },
@@ -423,7 +488,7 @@
    "title": "SVP dnes začína s odstraňovaním kontaminovaných sedimentov zo Zolnej. Cieľom je znížiť povodňové riziko.",
    "date": "2026-11-18",
    "url": "https://www.svp.sk/2026/11/18/svp-zacina-s-odstranovanim-kontaminovanych-sedimentov-zo-zolnej/",
-   "sum": "Bratislava, 18. 11. 2026 SLOVENSKÝ VODOHOSPODÁRSKY PODNIK, štátny podnik, začína s realizáciou odstránenia sedimentov z vodného toku Zolná v lokalite Dolná kolónia vo Zvolene, v úseku riečnych kilometrov 0,000 až 0,625. Sedimenty znižujú projektovanú prietokovú kapacitu koryta,…",
+   "sum": "Bratislava, 18. 11. 2026 SLOVENSKÝ VODOHOSPODÁRSKY PODNIK, štátny podnik, začína s realizáciou odstránenia sedimentov z vodného toku Zolná v lokalite Dolná kolónia vo Zvolene, v úseku riečnych kilometrov 0,000 až 0,625.…",
    "auto": true
   },
   {
@@ -431,7 +496,8 @@
    "title": "Nevyhovujúci výrobok – Gaštany jedlé voľné",
    "date": "2026-11-12",
    "url": "https://svps.sk/nevyhovujuci-vyrobok-gastany-volne/",
-   "sum": "Jedlé gaštany z predajne BILLA v Novom Meste nad Váhom boli plesnivé a napadnuté škodcami – nevhodné na konzumáciu."
+   "sum": "RVPS Nové Mesto nad Váhom odobrala na základe sťažnosti zákazníka v prevádzkarni spoločnosti BILLA s. r. o., BILLA, filiálka č. 216, na adrese Štefánikova 34, 915 01 Nové Mesto nad Váhom, úradnú vzorku potraviny: Identi…",
+   "auto": true
   },
   {
    "src": "skcert",
