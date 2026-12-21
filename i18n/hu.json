@@ -517,7 +517,7 @@ null,
 },
 "food": {
 "h1": "Készletkalkulátor",
-"lead": "Az energia, a fehérje és a víz kiszámítása aszerint, ki él veletek, és hány napra készülsz. A víz felnőttenként napi 4 liter (gyerekeknek kevesebb) (2 l ivásra, 2 l főzésre és tisztálkodásra), ahogy az MV SR áramszünetre ajánlja. A mintakészlet és a teljes katalógus ingyenes.",
+"lead": "Az energia, a fehérje és a víz kiszámítása aszerint, ki él veletek, és hány napra készülsz. A víz felnőttenként napi 4 liter (2 l ivásra, 2 l főzésre és tisztálkodásra; gyerekeknek kevesebb), ahogy az MV SR áramszünetre ajánlja. A mintakészlet és a teljes katalógus ingyenes.",
 "cook": "Főzés",
 "c_var": "Tudok főzni",
 "c_voda": "Csak forró víz",
@@ -1514,7 +1514,7 @@ null,
 ],
 [
 "Úúúú egyenletesen (2 perc)",
-"Vége, már minden rendben. Vagy próba, minden második pénteken 12:00-kor."
+"Vége, már minden rendben. Vagy próba, a hónap második péntekén 12:00-kor."
 ]
 ],
 "p4_g": "Játék: Utánozd a szirénát, ami azt jelenti, hogy „valami történik”. Most azt, hogy „vége”. Melyik volt hosszabb?",

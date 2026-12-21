@@ -517,7 +517,7 @@ null,
 },
 "food": {
 "h1": "Kalkulačka zásob",
-"lead": "Prepočet energie, bielkovín a vody podľa toho, kto u vás žije a na koľko dní sa chystáš. Voda sa počíta 4 litre na dospelého a deň (deti menej) (2 l pitie, 2 l varenie a hygiena), ako odporúča MV SR pre výpadok elektriny. Vzorová zásoba a celý katalóg sú zadarmo.",
+"lead": "Prepočet energie, bielkovín a vody podľa toho, kto u vás žije a na koľko dní sa chystáš. Voda sa počíta 4 litre na dospelého a deň (2 l pitie, 2 l varenie a hygiena, deti menej), ako odporúča MV SR pre výpadok elektriny. Vzorová zásoba a celý katalóg sú zadarmo.",
 "cook": "Varenie",
 "c_var": "Môžem variť",
 "c_voda": "Len horúca voda",
@@ -1189,7 +1189,7 @@ null,
 "Zvyčajne druhý piatok v mesiaci o 12:00, vopred ohlásená."
 ]
 ],
-"sir_note": "Po signáloch nasleduje hovorená informácia v rozhlase, TV a obecnom rozhlase. Pri chemickom úniku sa neukrývaj v pivnici ani v nízkom teréne.",
+"sir_note": "Po signáloch nasleduje hovorená informácia v rádiu, televízii a obecnom rozhlase. Pri chemickom úniku sa neukrývaj v pivnici ani v nízkom teréne.",
 "cards": {
 "h1": "Núdzové karty a čísla",
 "nums": "Dôležité čísla",
@@ -1438,7 +1438,7 @@ null,
 ],
 "adult": [
 "Príručka pre domácnosť",
-"Brand verzia odporúčaní MV SR: 6 krokov, zásoby, sirény, úkryt a evakuácia, mimoriadne udalosti, výpadok prúdu, kontakty a tvoje čísla."
+"Prehľadné spracovanie odporúčaní MV SR: 6 krokov, zásoby, sirény, úkryt a evakuácia, mimoriadne udalosti, výpadok prúdu, kontakty a tvoje čísla."
 ],
 "onekg": [
 "A4 pre škôlku",
@@ -1514,7 +1514,7 @@ null,
 ],
 [
 "Húúúú rovno (2 minúty)",
-"Koniec, už je dobre. Alebo skúška, každý druhý piatok o 12:00."
+"Koniec, už je dobre. Alebo skúška, druhý piatok v mesiaci o 12:00."
 ]
 ],
 "p4_g": "Hra: Zahúkaj ako siréna pre „niečo sa deje“. Teraz ako „koniec“. Ktorá bola dlhšia?",
@@ -1554,7 +1554,7 @@ null,
 "secret": "Naše tajné rodinné heslo poznám naspamäť (nepíšem ho sem):",
 "p6_n": "Plán zaves na chladničku. Raz za čas si ho spolu prečítajte.",
 "p7_t": "Keď mám strach",
-"p7_b": "Strach je normálny. Majú ho aj dospelí aj hasiči. Pomáha o ňom hovoriť.",
+"p7_b": "Strach je normálny. Majú ho aj dospelí, aj hasiči. Pomáha o ňom hovoriť.",
 "bal_t": "Nafúkni papričku",
 "bal": "Nadýchni sa nosom, rátaj do 4. Bruško sa nafúkne ako paprička. Podrž, 4. Pomaly vyfúkni ústami, 4. Ešte 4-krát.",
 "g_t": "Hra 5-4-3-2-1",
@@ -1730,7 +1730,7 @@ null,
 ],
 [
 "Radiačná nehoda",
-"Vnútorná miestnosť, zatvorené okná. Oblečenie z vonku do vreca, osprchuj sa. Evakuácia len na pokyn."
+"Vnútorná miestnosť, zatvorené okná. Oblečenie zvonku daj do vreca, osprchuj sa. Evakuácia len na pokyn."
 ],
 [
 "Ozbrojený útok",
@@ -1822,9 +1822,9 @@ null,
 "zs_nums": "Čísla pomoci",
 "zs_sir": "Sirény",
 "zs_sir_l": [
-"Kolísavý tón 2 min: ideme dnu, okná zavrieť, počúvať.",
-"Rovný tón 6 min: voda, ideme vyššie.",
-"Rovný tón 2 min: koniec alebo skúška."
+"Kolísavý tón 2 min: ideme dnu, zatvoríme okná a počúvame.",
+"Stály tón 6 min: voda, ideme vyššie.",
+"Stály tón 2 min: koniec alebo skúška."
 ],
 "zs_do": "V škole robím toto",
 "zs_do_l": [

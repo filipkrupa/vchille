@@ -517,7 +517,7 @@ null,
 },
 "food": {
 "h1": "Kalkulator zapasów",
-"lead": "Przeliczenie energii, białka i wody według tego, kto z tobą mieszka i na ile dni się przygotowujesz. Woda liczona jest 4 litry na dorosłego na dzień (dzieci mniej) (2 l do picia, 2 l do gotowania i higieny), jak zaleca MV SR na wypadek braku prądu. Przykładowy zapas i cały katalog są za darmo.",
+"lead": "Przeliczenie energii, białka i wody według tego, kto z tobą mieszka i na ile dni się przygotowujesz. Woda liczona jest 4 litry na dorosłego na dzień (2 l do picia, 2 l do gotowania i higieny; dzieci mniej), jak zaleca MV SR na wypadek braku prądu. Przykładowy zapas i cały katalog są za darmo.",
 "cook": "Gotowanie",
 "c_var": "Mogę gotować",
 "c_voda": "Tylko gorąca woda",
@@ -1514,7 +1514,7 @@ null,
 ],
 [
 "Uuuuu równo (2 minuty)",
-"Koniec, już dobrze. Albo próba, w każdy drugi piątek o 12:00."
+"Koniec, już dobrze. Albo próba, w drugi piątek miesiąca o 12:00."
 ]
 ],
 "p4_g": "Zabawa: Zawyj jak syrena „coś się dzieje”. Teraz jak „koniec”. Który był dłuższy?",

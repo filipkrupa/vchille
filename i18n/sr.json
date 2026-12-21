@@ -517,7 +517,7 @@ null,
 },
 "food": {
 "h1": "Kalkulator zaliha",
-"lead": "Proračun energije, proteina i vode prema tome ko živi kod vas i za koliko dana se pripremaš. Voda se računa 4 litra po odraslom dnevno (deca manje) (2 l za piće, 2 l za kuvanje i higijenu), kako preporučuje MV SR za nestanak struje. Primer zalihe i ceo katalog su besplatni.",
+"lead": "Proračun energije, proteina i vode prema tome ko živi kod vas i za koliko dana se pripremaš. Voda se računa 4 litra po odraslom dnevno (2 l za piće, 2 l za kuvanje i higijenu; deca manje), kako preporučuje MV SR za nestanak struje. Primer zalihe i ceo katalog su besplatni.",
 "cook": "Kuvanje",
 "c_var": "Mogu da kuvam",
 "c_voda": "Samo vrela voda",
@@ -1514,7 +1514,7 @@ null,
 ],
 [
 "Uuuu ravno (2 minuta)",
-"Kraj, sad je dobro. Ili proba, svakog drugog petka u 12:00."
+"Kraj, sad je dobro. Ili proba, drugog petka u mesecu u 12:00."
 ]
 ],
 "p4_g": "Igra: Zavijaj kao sirena za „nešto se dešava“. Sad kao „kraj“. Koja je bila duža?",

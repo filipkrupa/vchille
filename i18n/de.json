@@ -517,7 +517,7 @@ null,
 },
 "food": {
 "h1": "Vorratsrechner",
-"lead": "Berechnung von Energie, Eiweiß und Wasser je nachdem, wer bei euch wohnt und für wie viele Tage du planst. Wasser rechnen wir mit 4 Litern pro Erwachsenem und Tag (Kinder weniger) (2 l Trinken, 2 l Kochen und Hygiene), wie es das MV SR für Stromausfall empfiehlt. Mustervorrat und ganzer Katalog sind kostenlos.",
+"lead": "Berechnung von Energie, Eiweiß und Wasser je nachdem, wer bei euch wohnt und für wie viele Tage du planst. Wasser rechnen wir mit 4 Litern pro Erwachsenem und Tag (2 l Trinken, 2 l Kochen und Hygiene; Kinder weniger), wie es das MV SR für Stromausfall empfiehlt. Mustervorrat und ganzer Katalog sind kostenlos.",
 "cook": "Kochen",
 "c_var": "Ich kann kochen",
 "c_voda": "Nur heißes Wasser",
@@ -1514,7 +1514,7 @@ null,
 ],
 [
 "Huuuu gleich (2 Minuten)",
-"Ende, alles ist gut. Oder ein Test, jeden zweiten Freitag um 12:00."
+"Ende, alles ist gut. Oder ein Test, am zweiten Freitag im Monat um 12:00."
 ]
 ],
 "p4_g": "Spiel: Heul wie die Sirene für „etwas passiert“. Jetzt wie für „Ende“. Welche war länger?",

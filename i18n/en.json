@@ -517,7 +517,7 @@ null,
 },
 "food": {
 "h1": "Supply calculator",
-"lead": "It works out energy, protein and water based on who lives with you and how many days you prepare for. Water is counted as 4 litres per adult per day (less for children) (2 l for drinking, 2 l for cooking and hygiene), as MV SR advises for a power cut. The sample supply and the full catalogue are free.",
+"lead": "It works out energy, protein and water based on who lives with you and how many days you prepare for. Water is counted as 4 litres per adult per day (2 l for drinking, 2 l for cooking and hygiene; less for children), as MV SR advises for a power cut. The sample supply and the full catalogue are free.",
 "cook": "Cooking",
 "c_var": "I can cook",
 "c_voda": "Hot water only",
@@ -1514,7 +1514,7 @@ null,
 ],
 [
 "Woooo flat (2 minutes)",
-"It's over, all is fine. Or a test, every second Friday at 12:00."
+"It's over, all is fine. Or a test, the second Friday of the month at 12:00."
 ]
 ],
 "p4_g": "Game: Wail like a siren for “something is happening”. Now like “it's over”. Which one was longer?",

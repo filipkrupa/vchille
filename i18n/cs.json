@@ -1189,7 +1189,7 @@ null,
 "Obvykle druhý pátek v měsíci ve 12:00, předem ohlášená."
 ]
 ],
-"sir_note": "Po signálech následuje mluvená informace v rozhlase, TV a obecním rozhlase. Při chemickém úniku se neukrývej ve sklepě ani v nízkém terénu.",
+"sir_note": "Po signálech následuje mluvená informace v rádiu, televizi a obecním rozhlase. Při chemickém úniku se neukrývej ve sklepě ani v nízkém terénu.",
 "cards": {
 "h1": "Nouzové karty a čísla",
 "nums": "Důležitá čísla",
@@ -1514,7 +1514,7 @@ null,
 ],
 [
 "Huúúú rovně (2 minuty)",
-"Konec, už je dobře. Nebo zkouška, každý druhý pátek ve 12:00."
+"Konec, už je dobře. Nebo zkouška, druhý pátek v měsíci ve 12:00."
 ]
 ],
 "p4_g": "Hra: Zahoukej jako siréna pro „něco se děje“. Teď jako „konec“. Která byla delší?",
@@ -1822,9 +1822,9 @@ null,
 "zs_nums": "Čísla pomoci",
 "zs_sir": "Sirény",
 "zs_sir_l": [
-"Kolísavý tón 2 min: jdeme dovnitř, zavřít okna, poslouchat.",
-"Rovný tón 6 min: voda, jdeme výš.",
-"Rovný tón 2 min: konec nebo zkouška."
+"Kolísavý tón 2 min: jdeme dovnitř, zavřeme okna a posloucháme.",
+"Stálý tón 6 min: voda, jdeme výš.",
+"Stálý tón 2 min: konec nebo zkouška."
 ],
 "zs_do": "Ve škole dělám tohle",
 "zs_do_l": [

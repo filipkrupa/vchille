@@ -517,7 +517,7 @@ null,
 },
 "food": {
 "h1": "Calcul des réserves",
-"lead": "Calcul de l’énergie, des protéines et de l’eau selon qui vit chez vous et pour combien de jours tu te prépares. L’eau compte 4 litres par adulte et par jour (moins pour les enfants) (2 l à boire, 2 l pour cuisiner et l’hygiène), comme le recommande le MV SR en cas de coupure de courant. La réserve modèle et tout le catalogue sont gratuits.",
+"lead": "Calcul de l’énergie, des protéines et de l’eau selon qui vit chez vous et pour combien de jours tu te prépares. L’eau compte 4 litres par adulte et par jour (2 l à boire, 2 l pour cuisiner et l’hygiène ; moins pour les enfants), comme le recommande le MV SR en cas de coupure de courant. La réserve modèle et tout le catalogue sont gratuits.",
 "cook": "Cuisson",
 "c_var": "Je peux cuisiner",
 "c_voda": "Eau chaude seulement",
@@ -1514,7 +1514,7 @@ null,
 ],
 [
 "Houuuu droit (2 minutes)",
-"C’est fini, tout va bien. Ou c’est un test, chaque deuxième vendredi à 12:00."
+"C’est fini, tout va bien. Ou c’est un test, le deuxième vendredi du mois à 12:00."
 ]
 ],
 "p4_g": "Jeu : fais la sirène « il se passe quelque chose ». Maintenant « c’est fini ». Laquelle était la plus longue ?",
