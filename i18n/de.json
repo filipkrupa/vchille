@@ -1194,10 +1194,12 @@ null,
 "nums": "Wichtige Nummern",
 "sirens": "Wenn die Sirene heult",
 "print": "Karten zum Drucken",
-"lead": "Wähle die Karten, die du willst. Karten mit deinen Daten werden aus Plan und Haushalt ausgefüllt, leere Felder bleiben zum Ausfüllen von Hand.",
+"lead": "Jede Karte lädst du mit einem Tippen herunter. Deine Angaben kommen aus dem Plan, leere Felder füllst du mit dem Stift aus.",
 "all": "Alle wählen",
 "dl": "Auswahl zum Drucken laden",
-"pdf": "Auswahl als PDF laden"
+"pdf": "Auswahl als PDF laden",
+"more": "Weitere Nummern und Hilfetelefone",
+"all_pdf": "Alle Karten herunterladen (PDF)"
 },
 "ci": {
 "kon": [

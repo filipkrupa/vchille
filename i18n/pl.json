@@ -1194,10 +1194,12 @@ null,
 "nums": "Ważne numery",
 "sirens": "Kiedy zawyje syrena",
 "print": "Karty do druku",
-"lead": "Wybierz karty, które chcesz. Karty z twoimi danymi wypełnią się z planu i gospodarstwa, puste pola zostaną do uzupełnienia ręcznie.",
+"lead": "Każdą kartę pobierzesz jednym dotknięciem. Twoje dane uzupełnią się z planu, puste pola wypełnisz długopisem.",
 "all": "Wybierz wszystkie",
 "dl": "Pobierz wybrane do druku",
-"pdf": "Pobierz wybrane jako PDF"
+"pdf": "Pobierz wybrane jako PDF",
+"more": "Inne numery i linie pomocy",
+"all_pdf": "Pobierz wszystkie karty (PDF)"
 },
 "ci": {
 "kon": [

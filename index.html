@@ -257,6 +257,12 @@ h1,h2{overflow-wrap:break-word;hyphens:auto}
 .nowbox{border:2px solid var(--ink);border-left:8px solid var(--red);padding:var(--s4) var(--s4) var(--s3);margin:var(--s5) 0;background:var(--card)}.nowbox h2{font-size:var(--t5,24px);margin:0 0 var(--s3)}.nowbox ol{list-style:none;margin:0;padding:0;display:grid;gap:var(--s3)}.nowbox li{display:flex;gap:var(--s3);align-items:center}.nowbox .n112{flex:none;display:grid;place-items:center;min-width:64px;height:48px;background:var(--red);color:#fff;font-weight:800;font-size:22px;text-decoration:none}.nowbox .ni{flex:none;width:64px;display:grid;place-items:center}.nowbox .ni svg{width:28px;height:28px}.nowa{display:flex;flex-wrap:wrap;gap:var(--s2);margin:var(--s4) 0 0}
 @media (max-width:700px){.heroA .mk{display:none}}
 .bkz{width:794px;margin:0 auto}.bkz .a4{margin-bottom:16px}
+.call112{display:flex;align-items:center;gap:16px;background:var(--red);color:#fff;padding:14px 20px;text-decoration:none;border-radius:var(--r,6px);margin:8px 0}.call112 b{font-size:44px;font-weight:800;line-height:1}.call112 span{font-weight:700}
+.callgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:8px 0}.callgrid a{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:var(--bw,1px) solid var(--line);border-radius:var(--r,6px);color:var(--ink);text-decoration:none;background:var(--card)}.callgrid b{font-size:24px;font-weight:800}.callgrid.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.callgrid.c3 a{padding:10px}.callgrid span{font-size:var(--t2)}
+details.more{margin:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}details.more summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px;display:flex;align-items:center}details.more[open]{padding-bottom:12px}
+.cardl{list-style:none;padding:0;margin:8px 0 0;border-top:1px solid var(--line)}.cardl li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.cardl span{flex:1;display:flex;flex-direction:column;min-width:0}.cardl small{color:var(--mut)}.cardl .btn{flex:none;min-width:72px}
+.plist{list-style:none;padding:0;margin:16px 0;border-top:1px solid var(--line)}.plist>li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}.plist .mini{width:96px;height:136px;overflow:hidden;border:1px solid var(--line);position:relative;background:#fff;aspect-ratio:auto}.plist .mini>.a4{transform-origin:0 0;position:absolute;top:0;left:0;margin:0}.plist h2{font-size:var(--t3);margin:0 0 4px}.plist p{margin:0 0 6px;font-size:var(--t2)}.plist .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.plist .acts .btn{min-width:72px}
+.gdet{border-bottom:1px solid var(--line)}.gdet>summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center}.gdet>summary::-webkit-details-marker{display:none}.gdet>summary .grp{flex:1;margin:0;border:0}.gdet>summary::after{content:"+";font-weight:800;font-size:22px;padding:0 6px}.gdet[open]>summary::after{content:"−"}
 #printroot{display:none}
 </style>
 <style>
@@ -635,10 +641,15 @@ function planText(){const A=planAuto(),o=[`${t('plan.title')} · Buď v chille`,
 
 /* ---------- karty a čísla ---------- */
 function renderCards(){
-  const th={kon:['#c8102e','#fff','112 ☎'],pen:['#0b4f8a','#fff','ID'],die:['#f6c21a','#101418','◯ △ ▢'],sir:['#101418','#fff','~~~'],cis:['#c8102e','#fff','150 155 158'],vyp:['#101418','#f6c21a','60′'],sig:['#f6c21a','#101418','OK'],sti:['#0b4f8a','#fff','H₂O'],kal:['#fff','#101418','12×'],pla:['#c8102e','#fff','A4']};
-  $('#v-karty').innerHTML=`<div class="wrap"><h1>${T('cards.h1')}</h1><h2>${T('cards.nums')}</h2><div class="nums">${NUMS.map(n=>`<div><b>${n}</b>${T('nums.'+n)}</div>`).join('')}</div><h2 style="margin-top:28px">${T('cards.sirens')}</h2>${sirensHtml()}
-  <h2 style="margin-top:28px">${T('cards.print')}</h2><p>${T('cards.lead')}</p><p><button class="btn" type="button" id="c-all">${T('cards.all')}</button><button class="btn r" type="button" data-pdf="cards">${T('cards.pdf')}</button><button class="btn" type="button" data-html="cards">${T('cards.dl')}</button></p>
-  <div class="cards">${CARDS.map(id=>{const c=L.ci?.[id]||SK.ci[id];return `<div class="cardx"><div class="thumb" style="background:${th[id][0]};color:${th[id][1]}">${esc(th[id][2])}</div><div><label><input type="checkbox" data-card="${id}"${S.cards[id]?' checked':''} style="width:22px;height:22px;accent-color:var(--red)"> ${esc(c[0])}</label><small class="note">${esc(c[1])}</small></div></div>`}).join('')}</div></div>`;
+  const tel=n=>String(n).replace(/[^0-9+]/g,'');const nm=i=>(L.help?.[i]||SK.help[i])[0];
+  const more=[...['159','153'].map(n=>[n,T('nums.'+n)]),...HELPN.slice(0,5).map(([n],i)=>[n,esc(nm(i))])];
+  $('#v-karty').innerHTML=`<div class="wrap"><h1>${T('cards.h1')}</h1>
+  <a class="call112" href="tel:112"><b>112</b><span>${T('nums.112')}</span></a>
+  <div class="callgrid c3">${['150','155','158'].map(n=>`<a href="tel:${n}"><b>${n}</b><span>${T('nums.'+n)}</span></a>`).join('')}</div>
+  <details class="more"><summary>${T('cards.more')}</summary><div class="callgrid">${more.map(([n,l])=>`<a href="tel:${tel(n)}"><b>${esc(n)}</b><span>${l}</span></a>`).join('')}</div></details>
+  <h2 class="s">${T('cards.print')}</h2><p>${T('cards.lead')}</p><p><button class="btn r" type="button" data-cardpdf="*">${T('cards.all_pdf')}</button></p>
+  <ul class="cardl">${CARDS.map(id=>{const c=L.ci?.[id]||SK.ci[id];return `<li><span><b>${esc(c[0])}</b><small>${esc(c[1])}</small></span><button class="btn" type="button" data-cardpdf="${id}" aria-label="${T('print.pdf')}: ${esc(c[0])}">PDF</button></li>`}).join('')}</ul>
+  <details class="more"><summary>${T('cards.sirens')}</summary>${sirensHtml()}</details></div>`;
 }
 /* ---------- duša ---------- */
 const arr=(p)=>{const v=get(p);return Array.isArray(v)?v:p.split('.').reduce((o,k)=>o?.[k],SK)||[]};
@@ -652,7 +663,7 @@ function renderMind(){
 /* ---------- tlač ---------- */
 function renderPrint(){
   $('#v-tlac').innerHTML=`<div class="wrap"><h1>${T('print.h1')}</h1><p>${T('print.lead')} <a href="https://www.minv.sk/swift_data/source/images/co-robit-v-pripade-krizy-alebo-ozbrojeneho-konfliktu.pdf">${T('print.mv')}</a></p>
-  <div class="prev">${PRINTS.map(k=>{const it=L.print?.items?.[k]||SK.print.items[k];return `<div class="pv"><div class="mini" data-mini="${k}" aria-hidden="true" inert></div><div><h2 class="s">${esc(it[0])}</h2><p>${esc(it[1])}</p><p class="note">${T('print.pages',{n:pageCount(k)})}</p><button class="btn r" type="button" data-pdf="${k}">${T('print.pdf')}</button><button class="btn" type="button" data-view="${k}">${T('print.view')}</button><button class="btn" type="button" data-html="${k}">${T('print.html')}</button></div></div>`}).join('')}</div>
+  <ul class="plist">${PRINTS.map(k=>{const it=L.print?.items?.[k]||SK.print.items[k];return `<li><div class="mini" data-mini="${k}" aria-hidden="true" inert></div><div><h2>${esc(it[0])}</h2><p>${esc(it[1])}</p><p class="note">${T('print.pages',{n:pageCount(k)})}</p><p class="acts"><button class="btn r" type="button" data-pdf="${k}" aria-label="${T('print.pdf')}: ${esc(it[0])}">PDF</button><button class="btn" type="button" data-view="${k}">${T('print.view')}</button></p></div></li>`}).join('')}</ul>
   <p class="note" id="pdf-status" aria-live="polite" style="margin-top:12px"></p><div id="book" style="margin-top:20px"></div></div>`;
   requestAnimationFrame(()=>{for(const m of $$('[data-mini]')){const w=m.clientWidth||260;const h=document.createElement('div');h.innerHTML=bookHtml(m.dataset.mini);const first=h.querySelector('.a4');if(first){first.style.transform=`scale(${w/794})`;m.replaceChildren(first);fitPages(m)}}});
 }
@@ -669,9 +680,9 @@ function renderNews(){
   <p><button class="btn r" type="button" data-pdf="lnews">${T('print.list_pdf')}</button></p><div id="nlist"></div><h2 style="margin-top:32px">${T('news.src')}</h2><div class="help" id="nsrc"></div></div>`;v.dataset.built=1;v.dataset.lang=LANG}
   $('#nq').value=NF.q;$('#nt').value=NF.topic;$$('#v-archiv .seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===NF.scope));
   const q=NF.q.toLowerCase();
-  const items=FEED.items.filter(it=>{const s=FEED.sources.find(x=>x.id===it.src)||{};return (NF.scope==='all'||s.scope===NF.scope)&&(NF.topic==='all'||s.topic===NF.topic)&&(!q||(String(it.title)+' '+String(it.sum)+' '+String(s.name)).toLowerCase().includes(q))}).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  const all=FEED.items.filter(it=>{const s=FEED.sources.find(x=>x.id===it.src)||{};return (NF.scope==='all'||s.scope===NF.scope)&&(NF.topic==='all'||s.topic===NF.topic)&&(!q||(String(it.title)+' '+String(it.sum)+' '+String(s.name)).toLowerCase().includes(q))}).sort((a,b)=>String(b.date).localeCompare(String(a.date)));const items=all.slice(0,NF.n||20);
   const months={};for(const it of items){const m=String(it.date||'').slice(0,7)||'—';(months[m]=months[m]||[]).push(it)}
-  $('#nlist').innerHTML=items.length?Object.keys(months).map(m=>`<h2 class="s" style="margin-top:18px">${esc(monthName(m))}</h2><div class="newsl">${months[m].map(newsItem).join('')}</div>`).join(''):`<p>${T('news.none')}</p>`;
+  $('#nlist').innerHTML=items.length?Object.keys(months).map(m=>`<h2 class="s" style="margin-top:18px">${esc(monthName(m))}</h2><div class="newsl">${months[m].map(newsItem).join('')}</div>`).join(''):`<p>${T('news.none')}</p>`;if(all.length>items.length)$('#nlist').insertAdjacentHTML('beforeend',`<p><button class="btn" type="button" id="n-more">${T('ui.more')} (${all.length-items.length})</button></p>`);
   $('#nsrc').innerHTML=FEED.sources.map(s=>`<div><span class="tag ${scopeCls(s.scope)}">${esc(scopeCls(s.scope)||'—')}</span><b>${esc(s.name)}</b><br><small>${esc(s.why||'')}</small><br>${goodUrl(s.url)?`<a href="${esc(s.url)}">${T('news.web')}</a>`:''}${goodUrl(s.rss)?` · <a href="${esc(s.rss)}">${T('news.rss')}</a>`:''}</div>`).join('');
 }
 /* ---------- NOMAD, dáta ---------- */
@@ -801,17 +812,20 @@ function listBook(k){
   const body=(rows.length?rows:[['','']]).map(([a,b,c])=>`<li${c?' class="on"':''}><b>${esc(a)}</b>${b?`<br><small>${esc(b)}</small>`:''}</li>`).join('');
   return A4(`${TOP(T2)}<p class="p-lead">${esc(t('ct.hh'))}: ${esc(planAuto().ppl)}</p><ul class="p-check p-list">${body}${Array(3).fill('<li></li>').join('')}</ul>`,T2,1);
 }
-function bookHtml(k){if(/^l(shop|gear|bag|steps|news)$/.test(k))return listBook(k);switch(k){case 'kids':return kidsBook();case 'adult':return adultBook();case 'onekg':return oneKg();case 'onezs':return oneZs();case 'onead':return oneAd();case 'fam':return famSheet();case 'wb':return workbook();case 'plan':return planPage();case 'cards':return CARDS.filter(c=>S.cards[c]).map(cardPage).join('')}return ''}
-const titleOf=k=>({plan:t('plan.h1'),cards:t('cards.print')}[k]||(L.print?.items?.[k]||SK.print.items[k]||[k])[0]);
+function bookHtml(k){if(/^l(shop|gear|bag|steps|news)$/.test(k))return listBook(k);switch(k){case 'kids':return kidsBook();case 'adult':return adultBook();case 'onekg':return oneKg();case 'onezs':return oneZs();case 'onead':return oneAd();case 'fam':return famSheet();case 'wb':return workbook();case 'plan':return planPage();case 'cards':return (CARD_ONLY&&CARD_ONLY!=='*'?[CARD_ONLY]:CARDS).map(cardPage).join('')}return ''}
+const titleOf=k=>k==='cards'&&CARD_ONLY&&CARD_ONLY!=='*'?(L.ci?.[CARD_ONLY]||SK.ci[CARD_ONLY])[0]:titleOf0(k);const titleOf0=k=>({plan:t('plan.h1'),cards:t('cards.print')}[k]||(L.print?.items?.[k]||SK.print.items[k]||[k])[0]);
 const fileName=k=>('bud-v-chille-'+k+'-'+LANG).replace(/[^a-z0-9-]/gi,'');
+
+/* dlhé zoznamy: skupiny ako rozbaľovacie sekcie, stav sa pamätá */
+const GOPEN={};function groupify(root,key){if(!root)return;const gs=[...root.querySelectorAll(':scope .grp')].filter(g=>!g.closest('details.gdet'));if(gs.length<3)return;gs.forEach((g,i)=>{const d=document.createElement('details');d.className='gdet';const id=key+':'+i;d.open=GOPEN[id]??(i===0);d.addEventListener('toggle',()=>{GOPEN[id]=d.open});const sm=document.createElement('summary');g.before(d);let n=g.nextElementSibling;const move=[];while(n&&!n.classList.contains('grp')){move.push(n);n=n.nextElementSibling}sm.append(g);d.append(sm,...move)})}
+new MutationObserver(()=>{groupify(document.querySelector('#g-list'),'g');const f=document.querySelector('#v-zasoby .grp');if(f)groupify(f.parentElement,'f')}).observe(document.getElementById('main'),{childList:true,subtree:true});
 function zoomBook(){const z=$('#book .bkz');if(!z)return;const w=$('#book').clientWidth;z.style.zoom=String(Math.min(1,Math.max(.3,w/794)))}
 addEventListener('resize',()=>zoomBook());
 function standalone(k){const all=$$('style').map(s=>s.textContent).join('\n'),a=all.indexOf('/*P{*/'),b=all.indexOf('/*}P*/');const ff=all.match(/@font-face\{[^}]*\}/g)||[];const css=ff.join('').replace(/url\(fonts\//g,'url(https://vchille.sk/fonts/')+(a>=0&&b>a?all.slice(a,b):all)+pageCss(k).replace(/<\/?style>/g,'');return `<!DOCTYPE html><html lang="${LANG}"><head><meta charset="utf-8"><title>${esc(titleOf(k))}</title><style>${css}\nbody{background:#ddd;padding:20px 0}@media print{body{background:#fff;padding:0}.noprint{display:none}}</style></head><body><p class="noprint" style="text-align:center">${T('print.hint')}</p>${bookHtml(k)}<script>(${fitPages.toString()})(document);document.fonts&&document.fonts.ready.then(()=>(${fitPages.toString()})(document))<\/script></body></html>`}
 let DL=null;
 async function saveFile(name,data,type){if(!DL){toast(t('ui.dl_na'));return false}try{await DL.save({filename:name,data:new Blob([data],{type})});toast(t('ui.file_ready'));return true}catch(e){toast(t('ui.dl_cancel'));return false}}
-let busy=false;
+let busy=false;let CARD_ONLY=null;
 async function makePdf(k){
-  if(k==='cards'&&!CARDS.some(c=>S.cards[c])){toast(t('ui.pick_card'));return}
   openPrint(k);
 }
 
@@ -832,7 +846,7 @@ async function setLang(code){
 /* ---------- smerovanie ---------- */
 function route(){const h=location.hash.slice(1);return VIEWS.includes(h)?h:'domov'}
 const R={domov:renderHome,domacnost:renderHH,audit:renderAudit,zasoby:renderFood,vybava:renderGear,batoh:renderBag,rozhodovac:renderDec,plan:renderPlan,karty:renderCards,dusa:renderMind,tlac:renderPrint,archiv:renderNews,nomad:renderNomad,data:renderData};
-let firstShow=true;function show(){const r=route();$('#loading').hidden=true;for(const v of VIEWS){const el=$('#v-'+v);el.hidden=v!==r;if(v!==r&&el.firstChild)el.replaceChildren()}renderNav();R[r]();addNext(r);document.title=(r==='domov'?'':t('views.'+r)+' · ')+'Buď v chille';if(!firstShow){const h=$('#v-'+r+' h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}firstShow=false;enhanceRows()}
+let firstShow=true;function show(){const r=route();$('#loading').hidden=true;for(const v of VIEWS){const el=$('#v-'+v);el.hidden=v!==r;if(v!==r&&el.firstChild){el.replaceChildren();delete el.dataset.built}}renderNav();R[r]();addNext(r);document.title=(r==='domov'?'':t('views.'+r)+' · ')+'Buď v chille';if(!firstShow){const h=$('#v-'+r+' h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}firstShow=false;enhanceRows()}
 const FLOW=['domacnost','audit','zasoby','vybava','batoh','plan','tlac'];
 function addNext(r){const i=FLOW.indexOf(r);if(i<0||i===FLOW.length-1)return;const v=$('#v-'+r);if(!v||v.querySelector('.nextA'))return;const n=FLOW[i+1];const d=document.createElement('div');d.className='wrap';d.innerHTML=`<a class="nextA" href="#${n}">${icon(n)}<span><small>${T('ui.next')}</small><b>${T('views.'+n)}</b></span><span aria-hidden="true" class="arr">›</span></a>`;v.appendChild(d)}
 function enhanceRows(){for(const el of $$('.tools,.sir,.help,.prev,.cards,#home-news .newsl,.nums')){if(el.dataset.en)continue;el.dataset.en=1;if(!el.hasAttribute('tabindex'))el.tabIndex=0;el.setAttribute('role','region');el.setAttribute('aria-label',t('ui.row'));const upd=()=>el.classList.toggle('end',el.scrollLeft+el.clientWidth>=el.scrollWidth-4);el.addEventListener('scroll',upd,{passive:true});upd();el.addEventListener('keydown',e=>{if(e.target!==el)return;const w=(el.firstElementChild?.offsetWidth||200)+8;if(e.key==='ArrowRight'){el.scrollBy({left:w,behavior:'smooth'});e.preventDefault()}if(e.key==='ArrowLeft'){el.scrollBy({left:-w,behavior:'smooth'});e.preventDefault()}})}}
@@ -856,8 +870,9 @@ document.addEventListener('click',async e=>{
   if(ds.dd){const v=Number(ds.v);if(S.dec.d[ds.dd]===v)delete S.dec.d[ds.dd];else S.dec.d[ds.dd]=v;save();const y=scrollY;renderDec();scrollTo(0,y);return}
   if(ds.cp!=null){copy(ds.cp);return}
   if(ds.copy){const m={shop:()=>t('food.shop_t')+'\n'+FOOD.filter(f=>S.food.buy[f[0]]).map(f=>`- ${S.food.buy[f[0]]} × ${fname(f[0])} (${fpack(f[0])})`).join('\n'),gear:()=>t('gear.copy_t')+'\n'+gearItems().filter(g=>(S.gear[g.id]||0)<g.q).map(g=>`- ${g.q-(S.gear[g.id]||0)} × ${t('gi.'+g.id)}`).join('\n'),bag:()=>t('bag.copy_t')+'\n'+bagItems().map(x=>`[${S.bag[x[0]]?'x':' '}] ${bagName(x[0])}`).join('\n'),plan:planText};if(m[ds.copy])copy(m[ds.copy]());return}
-  if(ds.html){if(ds.html==='cards'&&!CARDS.some(c=>S.cards[c])){toast(t('ui.pick_card'));return}saveFile(fileName(ds.html)+'.html',standalone(ds.html),'text/html');return}
+  if(ds.html){saveFile(fileName(ds.html)+'.html',standalone(ds.html),'text/html');return}
   if(ds.pdf){makePdf(ds.pdf);return}
+  if(ds.cardpdf){const id=ds.cardpdf;if(id!=='*'&&!CARDS.includes(id))return;CARD_ONLY=id;try{openPrint('cards')}finally{CARD_ONLY=null}return}
   if(ds.view){const bk=$('#book');if(!bk)return;if(ds.view==='close'){const k=bk.dataset.open;bk.innerHTML='';bk.dataset.open='';if(k&&PRINTS.includes(k))document.querySelector(`button[data-view="${k}"]`)?.focus();return}bk.dataset.open=ds.view;bk.innerHTML=`<p><button class="btn" type="button" data-view="close">${T('print.close')}</button></p><div class="bkz">${bookHtml(ds.view)}</div>`;fitPages(bk);zoomBook();bk.scrollIntoView();return}
   if(ds.more){openMore();return}
   switch(b.id){
@@ -868,6 +883,7 @@ document.addEventListener('click',async e=>{
   case 'f-clear':S.food.buy={};save();renderFood();return;
   case 'aud-reset':if(await ask(t('audit.reset_q'))){S.audit={};save();renderAudit()}return;
   case 'd-reset':S.dec={q:{},d:{}};save();renderDec();return;
+  case 'n-more':NF.n=(NF.n||20)+20;renderNews();return;
   case 'c-all':{const all=CARDS.every(c=>S.cards[c]);S.cards={};if(!all)CARDS.forEach(c=>S.cards[c]=true);save();renderCards();return}
   case 'b-start':breath(true);return;case 'b-stop':breath(false);return;
   case 'x-dl':saveFile('bud-v-chille-zaloha.json',JSON.stringify(S,null,1),'application/json');return;
@@ -886,7 +902,7 @@ document.addEventListener('change',e=>{const x=e.target,ds=x.dataset;
   if(ds.num==='p.days'){const v=clampInt(x.value,1,365,S.p.days);S.p.days=v;save();renderHH();return}
   if(x.id==='x-file'){const f=x.files&&x.files[0];if(!f)return;if(f.size>500000){$('#x-msg').textContent=t('data.big');x.value='';return}const r=new FileReader();r.onload=()=>importText(String(r.result));r.readAsText(f);x.value=''}
 });
-let nqT;document.addEventListener('input',e=>{const x=e.target,ds=x.dataset;if(ds.plan&&PLANF.includes(ds.plan)){const v=clean(x.value).slice(0,600);if(v.trim())S.plan[ds.plan]=v;else delete S.plan[ds.plan];save();return}if(x.id==='nq'){clearTimeout(nqT);nqT=setTimeout(()=>{NF.q=x.value.slice(0,80);const pos=x.selectionStart;renderNews();const n=$('#nq');n.focus();try{n.setSelectionRange(pos,pos)}catch(z){}},250)}});
+let nqT;document.addEventListener('input',e=>{const x=e.target,ds=x.dataset;if(ds.plan&&PLANF.includes(ds.plan)){const v=clean(x.value).slice(0,600);if(v.trim())S.plan[ds.plan]=v;else delete S.plan[ds.plan];save();return}if(x.id==='nq'){clearTimeout(nqT);nqT=setTimeout(()=>{NF.q=x.value.slice(0,80);NF.n=20;const pos=x.selectionStart;renderNews();const n=$('#nq');n.focus();try{n.setSelectionRange(pos,pos)}catch(z){}},250)}});
 function importText(txt){const m=$('#x-msg');try{if(!txt||txt.length>500000)throw 0;const o=JSON.parse(txt);if(!isObj(o)||o.v!==1)throw 0;S=sanitize(o);$('#v-plan').dataset.built='';save();m.textContent=t('data.ok');$('#x-in').value=''}catch(err){m.textContent=t('data.bad')}}
 async function copy(txt){try{await navigator.clipboard.writeText(txt);toast(t('ui.copied'))}catch(e){const ta=document.createElement('textarea');ta.value=txt;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;left:-9999px';document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch(z){}ta.remove();toast(ok?t('ui.copied'):t('ui.copy_na'))}}
 let bT=null;function breath(on){clearTimeout(bT);bT=null;const b=$('#ball'),x=$('#bt');if(!b||!x)return;if(!on){b.classList.remove('in');x.textContent=t('mind.press');return}const ph=arr('mind.ph');let i=0;const tick=()=>{if(!$('#ball'))return;x.textContent=ph[i%4]||'';b.classList.toggle('in',i%4<2);i++;bT=setTimeout(tick,4000)};tick()}

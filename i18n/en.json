@@ -1194,10 +1194,12 @@ null,
 "nums": "Important numbers",
 "sirens": "When a siren sounds",
 "print": "Cards to print",
-"lead": "Choose the cards you want. Cards with your details are filled in from your plan and household, empty fields stay for writing by hand.",
+"lead": "Download any card with one tap. Your details are filled in from your plan; fill empty fields in with a pen.",
 "all": "Select all",
 "dl": "Download selected to print",
-"pdf": "Download selected as PDF"
+"pdf": "Download selected as PDF",
+"more": "More numbers and helplines",
+"all_pdf": "Download all cards (PDF)"
 },
 "ci": {
 "kon": [

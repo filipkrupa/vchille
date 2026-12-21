@@ -1194,10 +1194,12 @@ null,
 "nums": "Dôležité čísla",
 "sirens": "Keď zaznie siréna",
 "print": "Karty na tlač",
-"lead": "Vyber karty, ktoré chceš. Karty s tvojimi údajmi sa vyplnia z plánu a domácnosti, prázdne polia ostanú na ručné doplnenie.",
+"lead": "Každú kartu stiahneš jedným ťuknutím. Tvoje údaje sa doplnia z plánu, prázdne polia vyplníš perom.",
 "all": "Vybrať všetky",
 "dl": "Stiahnuť vybrané na tlač",
-"pdf": "Stiahnuť vybrané ako PDF"
+"pdf": "Stiahnuť vybrané ako PDF",
+"more": "Ďalšie čísla a linky pomoci",
+"all_pdf": "Stiahnuť všetky karty (PDF)"
 },
 "ci": {
 "kon": [

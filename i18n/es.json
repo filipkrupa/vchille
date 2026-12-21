@@ -1194,10 +1194,12 @@ null,
 "nums": "Números importantes",
 "sirens": "Cuando suena la sirena",
 "print": "Tarjetas para imprimir",
-"lead": "Elige las tarjetas que quieras. Las que llevan tus datos se rellenan con el plan y el hogar; los campos vacíos quedan para escribir a mano.",
+"lead": "Descarga cada tarjeta con un toque. Tus datos se completan desde el plan; los campos vacíos los rellenas a mano.",
 "all": "Elegir todas",
 "dl": "Descargar seleccionadas para imprimir",
-"pdf": "Descargar seleccionadas en PDF"
+"pdf": "Descargar seleccionadas en PDF",
+"more": "Más números y líneas de ayuda",
+"all_pdf": "Descargar todas las tarjetas (PDF)"
 },
 "ci": {
 "kon": [

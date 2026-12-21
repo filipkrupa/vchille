@@ -29,3 +29,33 @@ Tykanie, krátke vety, slovesá v rozkazovacom spôsobe, žiadna panika ani výp
 
 ## Pohyb
 240 ms, cubic-bezier(.2,.8,.2,1). Len transform a opacity: plnenie ukazovateľov, „pop“ dokončeného kroku, šípka pri „Ďalší krok“. Rešpektuje prefers-reduced-motion.
+
+## Tlačoviny (PDF) – šablóna a pravidlá (dec. 2026)
+
+Jeden systém pre všetky PDF. Nové materiály sa skladajú len z týchto dielov, nič sa nekreslí nanovo.
+
+### Typografia a čitateľnosť
+- Písmo: Atkinson Hyperlegible Next (latinka), Golos Text (azbuka), Noto Sans Devanagari (hindčina). Všetko uložené v `fonts/`, žiadne CDN.
+- Telo 16 px = 12 pt (deti 19 px), riadkovanie 1,5, mierne väčšie rozostupy písmen a slov.
+- Zarovnanie vľavo, žiadna kurzíva, žiadne bloky verzálkami, odseky max. 64 znakov.
+- Kontrast textu ≥ 8:1, informácia nikdy len farbou. Funguje aj čiernobielo.
+- Polia na písanie ≥ 12 mm, štvorčeky na zaškrtnutie 6 mm (dysgrafia).
+- PDF sa tlačí z prehliadača ako text s tagmi (čítačky obrazovky), nikdy ako obrázok.
+
+### Farba podľa publika (jediný akcent na dokument)
+| Publikum | Akcent | Použitie |
+|---|---|---|
+| Deti, škôlka | žltá #f6c21a (text čierny) | Misia, A4 pre škôlku |
+| Škola | modrá #0b4f8a | A4 pre školu |
+| Dospelí, domácnosť | červená #c8102e | Príručka, A4 zhrnutie |
+| Rodina, osobné | čierna #1b1f24 | Rodinný list, zošit, karty, zoznamy, plán |
+
+### Diely
+- **Obálka** (`COVER`, viacstranové brožúry): značka hore (logo + „Buď v chille“ + vchille.sk), veľký farebný panel s jedným piktogramom, názov 52 px, podnadpis, poznámka o zdroji dole.
+- **Prvá strana** (`TOP`, jednostranové materiály, karty, zoznamy, zošit): pruh 10 px v akcentovej farbe, značka, nadpis 34 px.
+- **Ďalšie strany** (`HD`): malé logo + nadpis, čiara pod ním.
+- **Päta**: „Buď v chille · názov · vchille.sk“ vľavo, „strana / počet“ vpravo (okraje strany v tlači).
+- Komponenty: `p-box`, `p-alert` (červený ľavý pruh), `p-sos` (112), `p-num` (čísla), `p-check`, `p-field`, `p-draw`, `p-bub` (deti).
+
+### Jednostranové materiály
+Musia sa zmestiť na 1 A4 v každom jazyku. `fitPages` postupne zhusťuje medzery a v krajnom prípade zmenší písmo na 15 px (11,25 pt). Ak sa ani tak nezmestia, dokument dostane druhú stranu, obsah sa nikdy neoreže.

@@ -1194,10 +1194,12 @@ null,
 "nums": "Fontos számok",
 "sirens": "Ha megszólal a sziréna",
 "print": "Nyomtatható kártyák",
-"lead": "Válaszd ki a kívánt kártyákat. A saját adataidat tartalmazó kártyák a tervből és a háztartásból töltődnek ki, az üres mezőket kézzel pótolhatod.",
+"lead": "Minden kártyát egy koppintással letölthetsz. Az adataid a tervből kerülnek bele, az üres mezőket tollal töltöd ki.",
 "all": "Összes kijelölése",
 "dl": "Kijelöltek letöltése nyomtatáshoz",
-"pdf": "Kijelöltek letöltése PDF-ként"
+"pdf": "Kijelöltek letöltése PDF-ként",
+"more": "További számok és segélyvonalak",
+"all_pdf": "Összes kártya letöltése (PDF)"
 },
 "ci": {
 "kon": [
