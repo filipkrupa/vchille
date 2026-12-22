@@ -1,0 +1,14 @@
+# Buď v chille
+
+> Bezplatná slovenská webová aplikácia o krízovej pripravenosti domácnosti. Vychádza z odporúčaní Ministerstva vnútra SR a civilnej ochrany. Bez registrácie, údaje ostávajú v prehliadači používateľa. 15 jazykov. Autor: Filip Krupa – IMMPIX. Nie je to oficiálna stránka štátu.
+
+## Témy
+- [Sirény: čo znamenajú varovné signály](https://vchille.sk/sireny/): všeobecné ohrozenie 2 min kolísavý tón, ohrozenie vodou 6 min stály tón, koniec ohrozenia 2 min stály tón, skúška.
+- [Tiesňové čísla na Slovensku](https://vchille.sk/tiesnove-cisla/): 112, 150, 155, 158, 159, 153.
+- [Evakuačná batožina](https://vchille.sk/evakuacna-batozina/): zoznam a limity 25 kg / 15 kg / 5 kg príručná, úkrytová 15 / 10 kg.
+- [Núdzové zásoby doma](https://vchille.sk/zasoby-na-krizu/): voda 3–5 l na osobu a deň (pri výpadku prúdu aspoň 4 l), zásoby aspoň na 14 dní.
+- [Čo robiť v prípade krízy](https://vchille.sk/co-robit-v-krize/): 6 krokov, úkryt, evakuácia.
+- [Materiály pre škôlky a školy](https://vchille.sk/pre-skoly/): PDF na tlač zadarmo.
+
+## Aplikácia
+- [Buď v chille](https://vchille.sk/): audit pripravenosti, kalkulačka zásob, evakuačný batoh, rozhodovač zostať/odísť, rodinný plán, karty a brožúry na tlač.
