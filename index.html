@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script>var BUILD='20261221e';if(/^(www\.)?vchille\.sk$|^localhost$|^127\.0\.0\.1$|\.github\.io$/.test(location.hostname)){const m=document.createElement('meta');m.httpEquiv='Content-Security-Policy';m.content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";document.head.prepend(m)}</script>
+<script>var BUILD='20261222a';if(/^(www\.)?vchille\.sk$|^localhost$|^127\.0\.0\.1$|\.github\.io$/.test(location.hostname)){const m=document.createElement('meta');m.httpEquiv='Content-Security-Policy';m.content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";document.head.prepend(m)}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='58' fill='%23c8102e'/%3E%3Cpath d='M62 24c17 0 28 12 28 28 0 14-7 22-14 29-6 6-8 12-10 19-2 8-12 12-20 7-4-3-4-8 1-11 6-4 8-9 7-16-1-6-6-10-11-16-5-6-7-12-6-19 2-13 12-21 25-21z' fill='white'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#101418">
@@ -173,7 +173,7 @@ textarea{width:100%;min-height:88px}
 table{border-collapse:collapse;width:100%}th,td{border:2px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--soft)}
 .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
 dialog{border:3px solid var(--line);padding:20px;max-width:480px;background:var(--card);color:var(--ink)}dialog::backdrop{background:rgba(0,0,0,.6)}
-footer{border-top:3px solid var(--line);padding:28px 0 40px;margin-top:20px}footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}footer a{font-weight:600}
+footer .byline{flex-basis:100%;margin:6px 0 0;font-size:1.0625rem;color:var(--ink)}footer{border-top:3px solid var(--line);padding:28px 0 40px;margin-top:20px}footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}footer a{font-weight:600}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;font-weight:700;z-index:50;display:none;max-width:90vw}
 .revbar{background:var(--yel);color:#101418;padding:6px 0;font-size:14px;font-weight:600}
 </style>
@@ -477,7 +477,7 @@ function renderChrome(){
   document.documentElement.lang=LANG==='rom'?'rom':LANG;
   $('#skip').textContent=t('ui.skip');$('#brand').setAttribute('aria-label',t('ui.home_aria'));$('#nav').setAttribute('aria-label',t('ui.nav_aria'));$('#lang-l').textContent=t('ui.lang');
   $('#langc').textContent=LANG.toUpperCase();$('#langb').setAttribute('aria-label',t('ui.lang')+': '+((LANGS.find(l=>l[0]===LANG)||[])[1]||''));
-  $('#foot').innerHTML=`<div><b>Buď v chille</b><br><span class="note">${T('ui.footer_t')}</span><br><span class="note">${T('ui.footer_by')} Filip Krupa – IMMPIX</span></div><div class="flinks"><a href="#data">${T('views.data')}</a><a href="#nomad">${T('views.nomad')}</a><a href="https://www.minv.sk/swift_data/source/images/co-robit-v-pripade-krizy-alebo-ozbrojeneho-konfliktu.pdf">${T('ui.footer_mv')}</a><a href="https://www.shmu.sk">${T('ui.footer_shmu')}</a></div>`;
+  $('#foot').innerHTML=`<div><b>Buď v chille</b><br><span class="note">${T('ui.footer_t')}</span></div><div class="flinks"><a href="#data">${T('views.data')}</a><a href="#nomad">${T('views.nomad')}</a><a href="https://www.minv.sk/swift_data/source/images/co-robit-v-pripade-krizy-alebo-ozbrojeneho-konfliktu.pdf">${T('ui.footer_mv')}</a><a href="https://www.shmu.sk">${T('ui.footer_shmu')}</a></div><p class="byline">${T('ui.footer_by')} <b>Filip Krupa</b> – <b>IMMPIX</b></p>`;
   const rv=L.meta?.review;$('#revbar').hidden=!rv;$('#revtext').textContent=rv?t('ui.review_note'):'';
 }
 const SH={circle:c=>`<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="9.5" fill="${c}" stroke="currentColor" stroke-width="2"/></svg>`,square:c=>`<svg viewBox="0 0 22 22" aria-hidden="true"><rect x="2" y="2" width="18" height="18" fill="${c}" stroke="currentColor" stroke-width="2"/></svg>`,triangle:c=>`<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 2L20.5 20H1.5Z" fill="${c}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>`,dots:()=>`<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="4" cy="11" r="2.5" fill="currentColor"/><circle cx="11" cy="11" r="2.5" fill="currentColor"/><circle cx="18" cy="11" r="2.5" fill="currentColor"/></svg>`};
@@ -888,9 +888,10 @@ async function setLang(code){
 }
 
 /* ---------- smerovanie ---------- */
-function route(){const h=location.hash.slice(1);return VIEWS.includes(h)?h:'domov'}
+function route(){const h=location.hash.slice(1);if(TELRE.test(h))return 'karty';return VIEWS.includes(h)?h:'domov'}
+const TELRE=/^tel-(112|150|155|158|159|153)$/;function telHash(){const m=location.hash.slice(1).match(TELRE);if(!m)return;history.replaceState(null,'','#karty');location.href='tel:'+m[1]}
 const R={domov:renderHome,domacnost:renderHH,audit:renderAudit,zasoby:renderFood,vybava:renderGear,batoh:renderBag,rozhodovac:renderDec,plan:renderPlan,karty:renderCards,dusa:renderMind,tlac:renderPrint,archiv:renderNews,nomad:renderNomad,data:renderData};
-let firstShow=true;function show(){const r=route();$('#loading').hidden=true;for(const v of VIEWS){const el=$('#v-'+v);el.hidden=v!==r;if(v!==r&&el.firstChild){el.replaceChildren();delete el.dataset.built}}renderNav();R[r]();addNext(r);document.title=(r==='domov'?'':t('views.'+r)+' · ')+'Buď v chille';if(!firstShow){const h=$('#v-'+r+' h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}firstShow=false;enhanceRows()}
+let firstShow=true;function show(){const r=route();$('#loading').hidden=true;for(const v of VIEWS){const el=$('#v-'+v);el.hidden=v!==r;if(v!==r&&el.firstChild){el.replaceChildren();delete el.dataset.built}}renderNav();R[r]();addNext(r);document.title=(r==='domov'?'':t('views.'+r)+' · ')+'Buď v chille';if(!firstShow){const h=$('#v-'+r+' h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}firstShow=false;enhanceRows();telHash()}
 const FLOW=['domacnost','audit','zasoby','vybava','batoh','plan','tlac'];
 function addNext(r){const i=FLOW.indexOf(r);if(i<0||i===FLOW.length-1)return;const v=$('#v-'+r);if(!v||v.querySelector('.nextA'))return;const n=FLOW[i+1];const d=document.createElement('div');d.className='wrap';d.innerHTML=`<a class="nextA" href="#${n}">${icon(n)}<span><small>${T('ui.next')}</small><b>${T('views.'+n)}</b></span><span aria-hidden="true" class="arr">›</span></a>`;v.appendChild(d)}
 function enhanceRows(){for(const el of $$('.tools,.sir,.help,.prev,.cards,#home-news .newsl,.nums')){if(el.dataset.en)continue;el.dataset.en=1;if(!el.hasAttribute('tabindex'))el.tabIndex=0;el.setAttribute('role','region');el.setAttribute('aria-label',t('ui.row'));const upd=()=>el.classList.toggle('end',el.scrollLeft+el.clientWidth>=el.scrollWidth-4);el.addEventListener('scroll',upd,{passive:true});upd();el.addEventListener('keydown',e=>{if(e.target!==el)return;const w=(el.firstElementChild?.offsetWidth||200)+8;if(e.key==='ArrowRight'){el.scrollBy({left:w,behavior:'smooth'});e.preventDefault()}if(e.key==='ArrowLeft'){el.scrollBy({left:-w,behavior:'smooth'});e.preventDefault()}})}}
