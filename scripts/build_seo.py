@@ -89,15 +89,15 @@ def page(slug, title, desc, h1, lead, body, faq=None, kind='WebPage'):
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#101418">
-<link rel="icon" href="/icon-180.png">
-<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="icon" href="/icon-180-v2.png">
+<link rel="apple-touch-icon" href="/icon-180-v2.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Buď v chille">
 <meta property="og:locale" content="sk_SK">
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
-<meta property="og:image" content="{BASE}/og.png">
+<meta property="og:image" content="{BASE}/og-v2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
