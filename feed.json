@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "sources": [
   {
    "id": "shmu",
@@ -111,6 +111,14 @@
   }
  ],
  "items": [
+  {
+   "src": "reliefweb",
+   "title": "“I hadn’t lived this peacefully in a long time”: In Ukraine, Olena’s story of finding support after abuse",
+   "date": "2026-12-23",
+   "url": "https://reliefweb.int/report/ukraine/i-hadnt-lived-peacefully-long-time-ukraine-olenas-story-finding-support-after-abuse",
+   "sum": "",
+   "auto": true
+  },
   {
    "src": "usgs",
    "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
