@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "sources": [
   {
    "id": "shmu",
@@ -113,6 +113,14 @@
  "items": [
   {
    "src": "usgs",
+   "title": "M 7.4 - 274 km ESE of Attu Station, Alaska",
+   "date": "2026-12-25",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+   "sum": "",
+   "auto": true
+  },
+  {
+   "src": "usgs",
    "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
    "date": "2026-12-23",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
@@ -124,14 +132,6 @@
    "title": "“I hadn’t lived this peacefully in a long time”: In Ukraine, Olena’s story of finding support after abuse",
    "date": "2026-12-23",
    "url": "https://reliefweb.int/report/ukraine/i-hadnt-lived-peacefully-long-time-ukraine-olenas-story-finding-support-after-abuse",
-   "sum": "",
-   "auto": true
-  },
-  {
-   "src": "usgs",
-   "title": "M 7.4 - 274 km ESE of Attu Station, Alaska",
-   "date": "2026-12-22",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
    "sum": "",
    "auto": true
   },
