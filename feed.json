@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "sources": [
   {
    "id": "shmu",
@@ -114,8 +114,16 @@
   {
    "src": "usgs",
    "title": "M 7.4 - 274 km ESE of Attu Station, Alaska",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+   "sum": "",
+   "auto": true
+  },
+  {
+   "src": "usgs",
+   "title": "M 7.1 - East of Hokkaido, Japan",
+   "date": "2026-12-25",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
    "sum": "",
    "auto": true
   },
@@ -132,14 +140,6 @@
    "title": "“I hadn’t lived this peacefully in a long time”: In Ukraine, Olena’s story of finding support after abuse",
    "date": "2026-12-23",
    "url": "https://reliefweb.int/report/ukraine/i-hadnt-lived-peacefully-long-time-ukraine-olenas-story-finding-support-after-abuse",
-   "sum": "",
-   "auto": true
-  },
-  {
-   "src": "usgs",
-   "title": "M 7.1 - East of Hokkaido, Japan",
-   "date": "2026-12-21",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
    "sum": "",
    "auto": true
   },
