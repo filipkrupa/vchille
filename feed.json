@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "sources": [
   {
    "id": "shmu",
@@ -114,8 +114,32 @@
   {
    "src": "usgs",
    "title": "M 7.1 - East of Hokkaido, Japan",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+   "sum": "",
+   "auto": true
+  },
+  {
+   "src": "reliefweb",
+   "title": "Ukraine Needs Assessment - Final Report (September-November 2026)",
+   "date": "2026-12-31",
+   "url": "https://reliefweb.int/report/ukraine/ukraine-needs-assessment-final-report-september-november-2026",
+   "sum": "",
+   "auto": true
+  },
+  {
+   "src": "reliefweb",
+   "title": "UNHCR Ukraine Operational Update - 11 December 2026",
+   "date": "2026-12-31",
+   "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026",
+   "sum": "",
+   "auto": true
+  },
+  {
+   "src": "reliefweb",
+   "title": "Poland: Economic Inclusion Working Group - Meeting Minutes (30 July 2026)",
+   "date": "2026-12-31",
+   "url": "https://reliefweb.int/report/poland/poland-economic-inclusion-working-group-meeting-minutes-30-july-2026",
    "sum": "",
    "auto": true
   },
