@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "sources": [
   {
    "id": "shmu",
@@ -116,6 +116,14 @@
    "title": "M 7.1 - East of Hokkaido, Japan",
    "date": "2026-12-31",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+   "sum": "",
+   "auto": true
+  },
+  {
+   "src": "reliefweb",
+   "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+   "date": "2026-12-31",
+   "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
    "sum": "",
    "auto": true
   },
